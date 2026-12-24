@@ -312,7 +312,7 @@ for (const file of files) {
         report(`${clause.name.text}: the package has no default export, so import {${clause.name.text}}`, statement)
       }
       const from = checker.getSymbolAtLocation(statement.moduleSpecifier)?.valueDeclaration?.getSourceFile().fileName
-      const match = Object.entries(importPaths).find(([key]) => from?.includes(`/${key.replace('*', '')}`))
+      const match = Object.entries(importPaths).find(([key]) => from?.includes(`/${key.replace(/\*$/, '')}`))
       const names = clause.namedBindings && ts.isNamedImports(clause.namedBindings) ? clause.namedBindings.elements : []
       for (const name of names) {
         if (name.isTypeOnly) continue
