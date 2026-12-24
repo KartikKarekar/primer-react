@@ -1,0 +1,57 @@
+# Work Order: Primer, Station 6 (Orchestration)
+
+_From inspection: `reports/2026-12-24-station-6-inspection.md` · Written: 2026-12-24_
+
+No reds. These are recommendations, in the order that helps most. All evidence is `[verified]`.
+
+## Schedule (yellows)
+
+### 1. Put Figma in the definition of done
+
+- **Evidence:** the pull request template and contributor guide never mention Figma
+- **First move:** add one line to the pull request template: "Figma updated, or not needed because…". Remove the old `docs/` instructions from the guide
+- **Done when:** every component change says what happened in Figma · **Effort:** S
+
+### 2. Make Label, StateLabel and Button look the same
+
+- **Evidence:** Label is 2px taller and bolder in Figma. StateLabel's small size is 28px in Figma and 24px in code. Button's label is bolder in Figma
+- **First move:** decide on Button's weight, then change Figma to match the code
+- **Done 2026-12-24:** Label is 20px and 24px high in Figma, as in code (20 variants; 26 placed copies followed). Restore point: "Before matching Label and StateLabel to the code"
+- **Blocked:** Label's weight and small StateLabel's text need the SF Pro Text font, which is not on this Mac or in the Figma connection. StateLabel is unchanged
+- **Done when:** heights, text sizes and weights match · **Effort:** S
+
+### 3. Add what Figma is missing
+
+- **Evidence:** StateLabel has no `archived`. Label has no button states
+- **First move:** add `archived` in Figma and to its Code Connect file
+- **Done when:** both exist in Figma, or are recorded as code only · **Effort:** M
+
+### 4. Compare Figma and code automatically
+
+- **Evidence:** nothing checks token values, sizes or missing variants
+- **First move:** extend the saved Figma list with values and variants, and compare it with the code on a schedule. Merge pull request 1 first
+- **Done when:** a changed token value or a new variant is reported without anyone looking · **Effort:** M
+
+### 5. Load tokens into Figma from the package
+
+- **Evidence:** the package ships Figma files, but this copy lacks 292 color and shadow tokens and has 24 different values
+- **First move:** try importing one theme file into a copy of the library
+- **Careful:** the import could overwrite this course's edits. Save a restore point first
+- **Done when:** the token diff shows no different values · **Effort:** M
+
+### 6. Publish Code Connect
+
+- **Evidence:** the mappings are ready, but Figma shows none of them
+- **First move:** create a Figma access token, then follow `scripts/README.md`
+- **Done when:** a Button in Figma shows its React code · **Effort:** S
+
+### 7. Relink instances of deleted components
+
+- **Evidence:** at least 217, including 107 of `FormControl.Label`
+- **First move:** swap them to the current component, as was done for RadioGroup
+- **Done when:** none are left on current pages · **Effort:** M
+
+## Cadence
+
+- Re-inspect: 2027-03-24
+- Stations 1 and 4 still have open items in their own work orders
