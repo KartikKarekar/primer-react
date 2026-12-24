@@ -12,6 +12,7 @@ figma.connect(
       children: figma.children('*'),
       selectionVariant: figma.enum('selectionVariant', {
         single: 'single',
+        radio: 'radio',
         multiple: 'multiple',
         none: undefined,
       }),
@@ -256,6 +257,27 @@ figma.connect(
     },
     example: ({text, selected, currentSelection, leadingVisual}) => (
       <ActionList.Item selected={selected} active={currentSelection} loading>
+        {leadingVisual}
+        {text}
+      </ActionList.Item>
+    ),
+  },
+)
+
+/** Radio Select ITEM */
+figma.connect(
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=7956-101243',
+  {
+    props: {
+      selected: figma.boolean('selected?'),
+      currentSelection: figma.boolean('currentSelection'),
+      disabled: figma.enum('state', {disabled: true}),
+      text: figma.children('label and description'),
+      leadingVisual: figma.children('leadingVisual'),
+    },
+    example: ({text, selected, currentSelection, disabled, leadingVisual}) => (
+      <ActionList.Item selected={selected} active={currentSelection} disabled={disabled}>
         {leadingVisual}
         {text}
       </ActionList.Item>

@@ -149,7 +149,7 @@
         "dropdown?": "BOOLEAN",
         "trailingVisual?": "BOOLEAN",
         "trailingVisual": "INSTANCE_SWAP",
-        "variant": "primary|secondary|danger|invisible",
+        "variant": "primary|secondary|danger|invisible|link",
         "size": "small|medium|large",
         "state": "rest|focus|hover|pressed|disabled|inactive",
         "alignContent": "center|start"
@@ -916,6 +916,29 @@
         "label": {}
       }
     },
+    "7956:101243": {
+      "name": "ActionList.Item/RadioSelect",
+      "props": {
+        "description": "INSTANCE_SWAP",
+        "leadingVisual": "INSTANCE_SWAP",
+        "trailingVisual?": "BOOLEAN",
+        "leadingVisual?": "BOOLEAN",
+        "divider?": "BOOLEAN",
+        "trailingVisual": "INSTANCE_SWAP",
+        "currentSelection": "BOOLEAN",
+        "size": "small|medium|large",
+        "state": "rest|hover|pressed|focus|disabled",
+        "selected?": "false|true"
+      },
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "leadingVisual": {},
+        "label and description": {},
+        "label": {}
+      }
+    },
     "15614:56203": {
       "name": "ActionList.Item/MultiSelect",
       "props": {
@@ -1091,7 +1114,7 @@
     "39883:5896": {
       "name": "ActionList",
       "props": {
-        "selectionVariant": "single|multiple|none"
+        "selectionVariant": "single|multiple|none|radio"
       },
       "layers": {
         "ActionList.GroupHeading": {

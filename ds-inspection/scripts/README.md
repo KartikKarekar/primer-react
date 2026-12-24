@@ -25,7 +25,15 @@ To compare Figma's token values with the ones in `@primer/primitives`, in all ni
 
 It reads `evidence/figma-tokens.json`, a list saved from Figma. Save it again after changing variables in Figma: the steps are at the top of `export-figma-tokens.js`.
 
-The same workflow runs this check. The gaps that already existed are allowed, and listed in `known-figma-gaps.json`. After closing some, run either script with `--update` to save the ones that are left. Run them one at a time, because both write to that file.
+To compare the heights, corners, text sizes and text weights of components with their CSS:
+
+    node ds-inspection/scripts/check-figma-sizes.mts
+
+It covers Button, LoadingButton, IconButton, Label, StateLabel, CounterLabel and BranchName, in their resting state. It reads `evidence/figma-sizes.json`, a list saved from Figma. Save it again after changing one of these in Figma: the steps are at the top of `export-figma-sizes.js`. To cover another component, add it to both scripts.
+
+It doesn't compare widths, padding or line heights. It fails if it can't work out a size, so a component is never skipped without anyone knowing.
+
+The same workflow runs both checks. The gaps that already existed are allowed, and listed in `known-figma-gaps.json`. After closing some, run any of the three scripts with `--update` to save the ones that are left. Run them one at a time, because both write to that file.
 
 To check that no new prop breaks Primer's naming guide:
 

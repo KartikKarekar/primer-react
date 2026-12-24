@@ -26,7 +26,7 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 - **Evidence:** StateLabel has no `archived`. Label has no button states
 - **First move:** add `archived` in Figma and to its Code Connect file
 - **Done 2026-12-24:** StateLabel has `archived`, `not planned` (`issueClosedNotPlanned` in code) and a new `alert` variant with `open`, `fixed`, `dismissed` and `closed`. That is 14 new variants, all mapped in Code Connect
-- **Still to decide:** Button's and IconButton's `link` style, and ActionList's `radio`
+- **Done 2026-12-24:** Button has a `link` style in six states. ActionList has `radio`, with a new `ActionList.Item/RadioSelect` component in 30 variants. Both are mapped in Code Connect. IconButton's `link` is recorded as code only. Restore point: "Before adding Button link and ActionList radio"
 - **Recorded as code only:** Label's button states, StateLabel's plain `open` and `closed`, and UnderlineNav's `aria-current` values. See `WORD-LIST.md`
 - **Done when:** both exist in Figma, or are recorded as code only · **Effort:** M
 
@@ -34,7 +34,9 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 
 - **Evidence:** nothing checks token values, sizes or missing variants
 - **First move:** extend the saved Figma list with values and variants, and compare it with the code on a schedule. Merge pull request 1 first
-- **Built 2026-12-24:** `check-figma-tokens.mts` compares token values, and `check-figma-names.mts` now reports options missing in Figma. Known gaps when built: 309 tokens missing, 24 different, 16 options missing. After items 3 and 5, 10 options are left: 7 are code only and 3 are still to decide. Not compared: sizes and text styles of components. Both run on pull requests
+- **Built 2026-12-24:** `check-figma-tokens.mts` compares token values, and `check-figma-names.mts` now reports options missing in Figma. Known gaps when built: 309 tokens missing, 24 different, 16 options missing. After items 3 and 5, 8 options are left, all code only. Both run on pull requests
+- **Added 2026-12-24:** `check-figma-sizes.mts` compares heights, corners, text sizes and weights of seven components with their CSS. One known difference: Button's `link` is 1px shorter in Figma. Its results match the live Storybook
+- **Limit:** the checks read lists saved from Figma. A change made only in Figma shows up after the lists are saved again
 - **Done when:** a changed token value or a new variant is reported without anyone looking · **Effort:** M
 
 ### 5. Load tokens into Figma from the package

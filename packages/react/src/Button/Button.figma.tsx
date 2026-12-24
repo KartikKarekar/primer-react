@@ -32,6 +32,14 @@ const sharedProps = {
 figma.connect(Button, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30258-5582', {
   props: {
     ...sharedProps,
+    // LoadingButton has no link variant in Figma
+    variant: figma.enum('variant', {
+      primary: 'primary',
+      secondary: 'default',
+      danger: 'danger',
+      invisible: 'invisible',
+      link: 'link',
+    }),
     disabled: figma.enum('state', {disabled: true}),
     inactive: figma.enum('state', {inactive: true}),
     leadingVisual: figma.boolean('leadingVisual?', {

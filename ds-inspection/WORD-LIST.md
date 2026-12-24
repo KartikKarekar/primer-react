@@ -29,7 +29,10 @@ These exist in code but don't need a match in Figma. Recorded 2026-12-24.
 | :-------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------- |
 | Label's hover, pressed and other states | They only appear when a developer turns a Label into a button. Label has no option for it, and drawing them would multiply its 20 variants |
 | StateLabel's plain `open` and `closed`  | The same label without an icon. Figma has the issue and pull request versions                                                              |
+| IconButton's `link` style               | IconButton accepts it because it shares Button's options. A link needs words, so designers should use Button's `link`                      |
 | UnderlineNav's `aria-current` values    | They tell screen readers what kind of item is current. Nothing looks different                                                             |
+
+**Button's `link` style in Figma:** one size, `medium`, because in code the text takes its size from the text around it. It is 20px high in Figma and 21px in code, because Figma's 14px text has a 20px line.
 
 ## Words for "something is wrong"
 
