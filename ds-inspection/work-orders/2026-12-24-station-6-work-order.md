@@ -57,11 +57,22 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 
 ### 7. Relink instances of deleted components
 
+- **Status: postponed 2026-12-24**, by the file's owner. Not started; nothing was changed in Figma
 - **Evidence:** at least 217, including 107 of `FormControl.Label`
+- **Counted again 2026-12-24:** 356 instances. The largest groups are `FormControl.Label` (107), LoadingButton (72) and DataTable's text cells (57). A second count, by layer name, found more labels inside placed copies, so count again before starting
+- **Do these first:** 92 labels inside the main TextInput (54), Select (30) and Textarea (8) components. They affect published code: Textarea's eight variants with a deleted label show no label in Code Connect, and the two with the current one do. TextInput and Select probably have the same problem, but weren't checked
+- **Can wait:** instances of components marked `[DEPRECATED]`
+- **Before changing anything:** list what each instance should point to, get the list approved, and save a restore point
 - **First move:** swap them to the current component, as was done for RadioGroup
 - **Done when:** none are left on current pages · **Effort:** M
+
+### 8. Fix Textarea's placeholder in Code Connect
+
+- **Found 2026-12-24, in the re-inspection:** the placeholder variants show `value="Placeholder"`. The example should use the `placeholder` prop
+- **Done when:** Figma shows `placeholder="…"` for those variants, after publishing again · **Effort:** S
 
 ## Cadence
 
 - Re-inspect: 2027-03-24
 - Stations 1 and 4 still have open items in their own work orders
+- Re-inspected 2026-12-24: 7/10, was 6/10. See `reports/2026-12-24-stations-4-and-6-reinspection.md`

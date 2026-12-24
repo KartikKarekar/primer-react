@@ -65,9 +65,12 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 ### 7. Fix the two mismatches from the re-inspection
 
 - **Found 2026-12-24:** Figma's SegmentedControl button says `leadingIcon?` where code says `leadingVisual`. StateLabel says `normal` where code says `medium`. See `reports/2026-12-24-reinspection.md`
+- **Still open 2026-12-24, second re-inspection:** neither is renamed, and StateLabel's `status` isn't on the word list
+- **Also found then:** ToggleSwitch says `label position` where code says `statusLabelPosition`. Token says `selected?` where code says `isSelected`, and one of its properties is named `❌ remove?`
 - **Done when:** both use the code's name in Figma and in Code Connect, and StateLabel's `status` is in the word list
 
 ## Cadence
 
 - Re-inspect: 2027-03-24
 - Yesterday's Station 1 work order is still open: `work-orders/2026-12-23-work-order.md`
+- Re-inspected 2026-12-24, second time: 7/10, no change. See `reports/2026-12-24-stations-4-and-6-reinspection.md`
