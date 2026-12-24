@@ -9,4 +9,6 @@ To check that the values Code Connect passes to components exist in the code:
 
     node ds-inspection/scripts/check-figma-names.mts
 
-It reads the `*.figma.tsx` files, not the live Figma file. It fails if a value doesn't exist, and lists translated names. The accepted ones are in `accepted-differences.json`, explained in `WORD-LIST.md`.
+It also checks that the property and layer names those files look up are in `evidence/figma-names.json`, a list saved from Figma. It doesn't read the live file, so export the list again after renaming anything in Figma: the steps are at the top of `export-figma-names.js`. Files that link to another Figma file are skipped.
+
+It fails if a value or name doesn't exist, and lists translated names. The accepted ones are in `accepted-differences.json`, explained in `WORD-LIST.md`.

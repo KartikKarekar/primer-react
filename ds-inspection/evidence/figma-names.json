@@ -1,0 +1,817 @@
+{
+  "fileKey": "ff0wNELMnZwlXjXGNhSjES",
+  "exported": "2026-12-24",
+  "nodes": {
+    "15341:46504": {
+      "name": "TextInput",
+      "props": {
+        "label?": "BOOLEAN",
+        "caption?": "BOOLEAN",
+        "leadingVisual?": "BOOLEAN",
+        "trailingAction?": "BOOLEAN",
+        "trailingAction": "INSTANCE_SWAP",
+        "inputTextType": "INSTANCE_SWAP",
+        "icon": "INSTANCE_SWAP",
+        "trailingActionDisabled": "INSTANCE_SWAP",
+        "inputTextDisabled": "INSTANCE_SWAP",
+        "size": "small|medium|large",
+        "state": "rest|focus|disabled|read-only",
+        "validation": "none|success|error",
+        "inset?": "true|false",
+        "fullWidth?": "false|true"
+      },
+      "layers": {
+        "FormControl.Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "Text Input": {
+          "text": "TEXT",
+          "size": "default|small"
+        },
+        "FormControl.Caption": {
+          "Text": "TEXT"
+        },
+        "FormControl.Validation": {
+          "validationMessage": "TEXT",
+          "variant": "error|success"
+        },
+        "Label": {},
+        "Caption": {},
+        "icon": {},
+        "text": {}
+      }
+    },
+    "15341:46907": {
+      "name": "Select",
+      "props": {
+        "label?": "BOOLEAN",
+        "caption?": "BOOLEAN",
+        "menu?": "BOOLEAN",
+        "size": "medium|small|large",
+        "state": "rest|focus|disabled",
+        "validation": "none|success|error",
+        "fullWidth?": "false|true"
+      },
+      "layers": {
+        "FormControl.Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN"
+        },
+        "Caption": {
+          "Text": "TEXT"
+        },
+        "FormControl.Validation": {
+          "validationMessage": "TEXT",
+          "variant": "error|success"
+        },
+        "Label": {},
+        "icon": {},
+        "text": {}
+      }
+    },
+    "15341:47232": {
+      "name": "FormControl.Caption",
+      "props": {
+        "Text": "TEXT"
+      },
+      "layers": {
+        "Caption": {}
+      }
+    },
+    "16593:65798": {
+      "name": "Dialog",
+      "props": {
+        "size": "small|medium|large|full|xlarge|large-portrait|medium-portrait|960px",
+        "position": "center|fullscreen|bottom|left|right"
+      },
+      "layers": {
+        "Body": {
+          "customContent?": "BOOLEAN",
+          "textContent?": "BOOLEAN",
+          "padding": "default|condensed|none",
+          "type": "menu|dialog"
+        },
+        "Button": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "FormControl.Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN"
+        }
+      }
+    },
+    "25702:1394": {
+      "name": "Tooltip",
+      "props": {
+        "text": "TEXT"
+      },
+      "layers": {}
+    },
+    "30094:1958": {
+      "name": "LoadingButton",
+      "props": {
+        "counter?": "BOOLEAN",
+        "dropdown?": "BOOLEAN",
+        "trailingVisual": "INSTANCE_SWAP",
+        "variant": "secondary|primary|danger|invisible",
+        "alignContent": "center|start",
+        "visualPosition": "none|leading|trailing|both",
+        "size": "small|medium|large"
+      },
+      "layers": {
+        "Button": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "30258:5582": {
+      "name": "Button",
+      "props": {
+        "leadingVisual": "INSTANCE_SWAP",
+        "leadingVisual?": "BOOLEAN",
+        "counter?": "BOOLEAN",
+        "dropdown?": "BOOLEAN",
+        "trailingVisual?": "BOOLEAN",
+        "trailingVisual": "INSTANCE_SWAP",
+        "variant": "primary|secondary|danger|invisible",
+        "size": "small|medium|large",
+        "state": "rest|focus|hover|pressed|disabled|inactive",
+        "alignContent": "center|start"
+      },
+      "layers": {
+        "Button": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "30468:5843": {
+      "name": "IconButton",
+      "props": {
+        "icon": "INSTANCE_SWAP",
+        "aria-label": "TEXT",
+        "variant": "primary|secondary|danger|invisible",
+        "size": "small|medium|large",
+        "state": "rest|focus|hover|pressed|disabled|loading|inactive"
+      },
+      "layers": {
+        "icon": {}
+      }
+    },
+    "30948:151237": {
+      "name": "Textarea",
+      "props": {
+        "caption?": "BOOLEAN",
+        "label?": "BOOLEAN",
+        "text": "TEXT",
+        "contrast": "BOOLEAN",
+        "state": "default|focus|disabled",
+        "validation": "none|error|success",
+        "text type": "Value|Placeholder"
+      },
+      "layers": {
+        "FormControl.Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "FormControl.Caption": {
+          "Text": "TEXT"
+        },
+        "FormControl.Validation": {
+          "validationMessage": "TEXT",
+          "variant": "error|success"
+        },
+        "Label": {},
+        "Caption": {},
+        "icon": {},
+        "text": {}
+      }
+    },
+    "34303:2712": {
+      "name": "Banner",
+      "props": {
+        "primaryAction?": "BOOLEAN",
+        "leadingVisual": "INSTANCE_SWAP",
+        "secondaryAction?": "BOOLEAN",
+        "variant": "warning|critical|success|info|upsell",
+        "title?": "false|true",
+        "dismissible?": "true|false",
+        "narrow?": "false|true"
+      },
+      "layers": {
+        "Body": {},
+        "Secondary": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "Primary": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "Title": {},
+        "Button": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "34334:68158": {
+      "name": "_ProgressBar.item",
+      "props": {
+        "color": "green|blue|purple|red|orange|yellow|pink|gray"
+      },
+      "layers": {}
+    },
+    "34428:2171": {
+      "name": "FormControl.Validation",
+      "props": {
+        "validationMessage": "TEXT",
+        "variant": "error|success"
+      },
+      "layers": {
+        "icon": {},
+        "text": {}
+      }
+    },
+    "34462:69137": {
+      "name": "FormControl.Label",
+      "props": {
+        "text": "TEXT",
+        "required": "BOOLEAN",
+        "disabled": "false|true"
+      },
+      "layers": {
+        "Label": {}
+      }
+    },
+    "34607:94621": {
+      "name": "Pagination",
+      "props": {
+        "showPages": "true|false"
+      },
+      "layers": {
+        "Pages": {
+          "currentPage": "1|2|3|4|5|6|7|8|9|10",
+          "pageCount": "10|9|8|7|6|5|4|3|2"
+        },
+        "text": {}
+      }
+    },
+    "34727:143491": {
+      "name": "ProgressBar",
+      "props": {
+        "size": "large|default|small",
+        "items": "1|2|3|4|5|6|7|8|9|empty"
+      },
+      "layers": {
+        "_ProgressBar.item": {
+          "color": "green|blue|purple|red|orange|yellow|pink|gray"
+        }
+      }
+    },
+    "35020:46073": {
+      "name": "TreeView.Item",
+      "props": {
+        "hasFocus": "BOOLEAN",
+        "type": "Parent|Item"
+      },
+      "layers": {
+        "Type": {
+          "leadingVisual?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "leadingAction?": "BOOLEAN",
+          "expanded": "false|true",
+          "state": "rest|hovered|current",
+          "leadingVisual": "INSTANCE_SWAP"
+        },
+        "Label": {},
+        "label": {}
+      }
+    },
+    "35998:100935": {
+      "name": "_Autocomplete.Input",
+      "props": {},
+      "layers": {
+        "TextInput": {
+          "label?": "BOOLEAN",
+          "caption?": "BOOLEAN",
+          "leadingVisual?": "BOOLEAN",
+          "trailingAction?": "BOOLEAN",
+          "trailingAction": "INSTANCE_SWAP",
+          "inputTextType": "INSTANCE_SWAP",
+          "icon": "INSTANCE_SWAP",
+          "trailingActionDisabled": "INSTANCE_SWAP",
+          "inputTextDisabled": "INSTANCE_SWAP",
+          "size": "small|medium|large",
+          "state": "rest|focus|disabled|read-only",
+          "validation": "none|success|error",
+          "inset?": "true|false",
+          "fullWidth?": "false|true"
+        },
+        "FormControl.Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "Label": {},
+        "Text Input": {
+          "text": "TEXT",
+          "size": "default|small"
+        },
+        "FormControl.Caption": {
+          "Text": "TEXT"
+        },
+        "FormControl.Validation": {
+          "validationMessage": "TEXT",
+          "variant": "error|success"
+        },
+        "Caption": {},
+        "icon": {},
+        "text": {}
+      }
+    },
+    "35998:101114": {
+      "name": "Autocomplete",
+      "props": {
+        "menu?": "true|false",
+        "menuState": "empty|populated|add-new|loading"
+      },
+      "layers": {
+        "Autocomplete.Input": {},
+        "TextInput": {
+          "label?": "BOOLEAN",
+          "caption?": "BOOLEAN",
+          "leadingVisual?": "BOOLEAN",
+          "trailingAction?": "BOOLEAN",
+          "trailingAction": "INSTANCE_SWAP",
+          "inputTextType": "INSTANCE_SWAP",
+          "icon": "INSTANCE_SWAP",
+          "trailingActionDisabled": "INSTANCE_SWAP",
+          "inputTextDisabled": "INSTANCE_SWAP",
+          "size": "small|medium|large",
+          "state": "rest|focus|disabled|read-only",
+          "validation": "none|success|error",
+          "inset?": "true|false",
+          "fullWidth?": "false|true"
+        },
+        "FormControl.Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "Label": {},
+        "Text Input": {
+          "text": "TEXT",
+          "size": "default|small"
+        },
+        "FormControl.Caption": {
+          "Text": "TEXT"
+        },
+        "FormControl.Validation": {
+          "validationMessage": "TEXT",
+          "variant": "error|success"
+        },
+        "Button": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "Caption": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "icon": {},
+        "text": {}
+      }
+    },
+    "38286:5208": {
+      "name": "CheckboxGroup",
+      "props": {
+        "label?": "BOOLEAN",
+        "caption?": "BOOLEAN",
+        "validation?": "BOOLEAN"
+      },
+      "layers": {
+        "FormControl.Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "Caption": {
+          "Text": "TEXT"
+        },
+        "Items": {
+          "Items": "2|3|4|5|6|7|8|9|10"
+        },
+        "Validation": {
+          "validationMessage": "TEXT",
+          "variant": "error|success"
+        },
+        "Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "icon": {},
+        "text": {}
+      }
+    },
+    "38325:1047": {
+      "name": "RadioGroup",
+      "props": {
+        "label?": "BOOLEAN",
+        "caption?": "BOOLEAN",
+        "validation?": "BOOLEAN"
+      },
+      "layers": {
+        "Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "Caption": {
+          "Text": "TEXT"
+        },
+        "Items": {
+          "Items": "2|3|4|5|6|7|8|9|10"
+        },
+        "Validation": {
+          "Validation message": "TEXT"
+        },
+        "icon": {},
+        "text": {}
+      }
+    },
+    "38380:2874": {
+      "name": "_PageHeader.ContextArea",
+      "props": {
+        "hasParentLink": "BOOLEAN",
+        "hasContextBar": "BOOLEAN",
+        "hasContextAreaActions": "BOOLEAN"
+      },
+      "layers": {
+        "Label": {},
+        "label": {},
+        "Button": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "icon": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "38380:2885": {
+      "name": "_PageHeader.Navigation",
+      "props": {},
+      "layers": {
+        "UnderlineNav": {
+          "menu?": "BOOLEAN",
+          "overflow?": "false|true",
+          "Type": "other|team|user|organization|repository"
+        },
+        "Label": {},
+        "icon": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "38380:2888": {
+      "name": "_PageHeader.Title",
+      "props": {
+        "title": "TEXT"
+      },
+      "layers": {}
+    },
+    "38380:2894": {
+      "name": "_PageHeader.Description",
+      "props": {
+        "variant": "metadata|text|commit"
+      },
+      "layers": {
+        "Button": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "Label": {
+          "text": "TEXT",
+          "size": "small|large",
+          "variant": "default|primary|secondary|accent|success|attention|severe|danger|done|sponsors"
+        },
+        "icon": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "38380:2931": {
+      "name": "_PageHeader.TitleArea",
+      "props": {
+        "hasActions?": "BOOLEAN",
+        "hasTrailingAction": "BOOLEAN",
+        "hasTrailingVisual": "BOOLEAN",
+        "hasLeadingAction": "BOOLEAN",
+        "hasLeadingVisual": "BOOLEAN",
+        "titleSize": "medium|subtitle|large"
+      },
+      "layers": {
+        "_PageHeader.LeadingAction": {},
+        "_PageHeader.LeadingVisual": {},
+        "_PageHeader.Title": {
+          "title": "TEXT"
+        },
+        "_PageHeader.TrailingVisual": {},
+        "_PageHeader.TrailingAction": {},
+        "_PageHeader.Actions": {},
+        "Label": {
+          "text": "TEXT",
+          "size": "small|large",
+          "variant": "default|primary|secondary|accent|success|attention|severe|danger|done|sponsors"
+        },
+        "icon": {},
+        "Button": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "39970:89643": {
+      "name": "_PageHeader.Actions",
+      "props": {},
+      "layers": {
+        "Button": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "icon": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "40002:2161": {
+      "name": "PageHeader",
+      "props": {
+        "hasContextArea": "BOOLEAN",
+        "hasBorder?": "BOOLEAN",
+        "hasDescription": "false|true",
+        "hasNavigation": "false|true"
+      },
+      "layers": {
+        "_PageHeader.ContextArea": {
+          "hasParentLink": "BOOLEAN",
+          "hasContextBar": "BOOLEAN",
+          "hasContextAreaActions": "BOOLEAN"
+        },
+        "_PageHeader.TitleArea": {
+          "hasActions?": "BOOLEAN",
+          "hasTrailingAction": "BOOLEAN",
+          "hasTrailingVisual": "BOOLEAN",
+          "hasLeadingAction": "BOOLEAN",
+          "hasLeadingVisual": "BOOLEAN",
+          "titleSize": "medium|subtitle|large"
+        },
+        "_PageHeader.Description": {
+          "variant": "metadata|text|commit"
+        },
+        "_PageHeader.Navigation": {},
+        "Label": {
+          "text": "TEXT",
+          "size": "small|large",
+          "variant": "default|primary|secondary|accent|success|attention|severe|danger|done|sponsors"
+        },
+        "label": {},
+        "Button": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "icon": {},
+        "_PageHeader.LeadingAction": {},
+        "_PageHeader.LeadingVisual": {},
+        "_PageHeader.Title": {
+          "title": "TEXT"
+        },
+        "_PageHeader.TrailingVisual": {},
+        "_PageHeader.TrailingAction": {},
+        "_PageHeader.Actions": {},
+        "UnderlineNav": {
+          "menu?": "BOOLEAN",
+          "overflow?": "false|true",
+          "Type": "other|team|user|organization|repository"
+        },
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "40102:162217": {
+      "name": "_PageHeader.LeadingAction",
+      "props": {},
+      "layers": {
+        "icon": {}
+      }
+    },
+    "40102:162780": {
+      "name": "_PageHeader.TrailingAction",
+      "props": {},
+      "layers": {
+        "icon": {}
+      }
+    },
+    "40102:163412": {
+      "name": "_PageHeader.TrailingVisual",
+      "props": {},
+      "layers": {
+        "Label": {
+          "text": "TEXT",
+          "size": "small|large",
+          "variant": "default|primary|secondary|accent|success|attention|severe|danger|done|sponsors"
+        }
+      }
+    },
+    "40102:163620": {
+      "name": "_PageHeader.LeadingVisual",
+      "props": {},
+      "layers": {}
+    },
+    "40102:164554": {
+      "name": "_PageHeader.ContextAreaActions",
+      "props": {},
+      "layers": {
+        "Button": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "icon": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "40491:3841": {
+      "name": "_BlankSlate.PrimaryAction",
+      "props": {
+        "LeadingVisual": "false|true"
+      },
+      "layers": {
+        "Primary action": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "Button": {},
+        "icon": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "4398:2383": {
+      "name": "Blankslate",
+      "props": {
+        "primaryAction?": "BOOLEAN",
+        "secondaryAction?": "BOOLEAN",
+        "border": "BOOLEAN",
+        "size": "small|medium|large",
+        "spacious": "false|true"
+      },
+      "layers": {
+        "Text: Heading": {},
+        "Text: Description": {},
+        "_BlankSlate.PrimaryAction": {
+          "LeadingVisual": "false|true"
+        },
+        "Secondary action link": {},
+        "Primary action": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "Button": {},
+        "icon": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    }
+  }
+}

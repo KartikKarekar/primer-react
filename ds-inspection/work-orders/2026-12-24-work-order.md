@@ -28,7 +28,9 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 - **Done 2026-12-24:** six centered Dialog sizes renamed so each name means the same width as in code, and position `full` is now `fullscreen`. All 20 placed copies unchanged. `Dialog.figma.tsx` now passes `width`. Restore point: "Before renaming Dialog sizes and fullscreen"
 - **Still to do by hand:** seven stickers in the Dialog page's guide show the old names. They use SF Mono, which Figma's server doesn't have
 - **Done 2026-12-24:** state `active` is now `pressed` on ToggleSwitch (8 variants, 2 captions) and NavList's sub-item (1), and `current` on TreeView's parts (3). `TreeViewItem.figma.tsx` updated and pointed to this file. Restore point: "Before renaming active to pressed and current"
-- **Next move:** the capitalised properties on other components, and SelectPanel's message `type`, which is `variant` in code
+- **Done 2026-12-24:** the 14 capitalised properties Code Connect reads, and SelectPanel's message `type`, now `variant`. Seven Code Connect files updated. Restore point: "Before renaming capitalised properties read by Code Connect"
+- **Next move:** link RadioGroup's validation message to the current FormControl.Validation, and fix Blankslate's visual lookup
+- **Optional:** 29 capitalised properties on 13 components that Code Connect doesn't read
 - **Careful:** Code Connect looks properties up by name. Change its files in the same pass, and save a version in Figma first
 - **Done when:** the five traced components agree in all three places, or the difference is on the word list · **Effort:** M
 
@@ -45,7 +47,7 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 ### 6. Catch drift before merge
 - **Evidence:** [verified] the prop check is not a merge gate; nothing compares Figma with code
 - **First move:** run `NAMES-DEFAULTS` on changed components in CI, with today's 14 as known exceptions
-- **Written 2026-12-24, not in CI:** `scripts/check-figma-names.mts` checks that Code Connect values exist in the code. It found four bad values: three ProgressBar typos and Dialog's `position="bottom"`. All are fixed and it now passes
+- **Written 2026-12-24, not in CI:** `scripts/check-figma-names.mts` checks that Code Connect values exist in the code. It found four bad values: three ProgressBar typos and Dialog's `position="bottom"`. All are fixed. It now also checks the names Code Connect looks up against a list saved from Figma, and fails on four older problems, listed in the naming log
 - **Done when:** a new prop that breaks the guide fails the pull request · **Effort:** M
 
 ## Cadence

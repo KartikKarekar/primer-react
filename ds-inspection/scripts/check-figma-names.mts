@@ -1,6 +1,7 @@
 // Checks that every value Code Connect hands to a component exists in the code.
 // Run from the repo root: node ds-inspection/scripts/check-figma-names.mts
-// Exits with 1 if a value does not exist. Translated names are listed, not failed.
+// Also checks that the names it looks up are in evidence/figma-names.json, a saved list from Figma.
+// Exits with 1 if a value or name does not exist. Translated names are listed, not failed.
 import fs from 'node:fs'
 import path from 'node:path'
 import ts from 'typescript'
@@ -143,6 +144,128 @@ for (const file of files) {
   check(source)
 }
 
+// Second check: every property and layer name Code Connect looks up is in the saved list of Figma names
+type FigmaNode = {name: string; props: Record<string, string>; layers: Record<string, Record<string, string>>}
+const figmaNames: {fileKey: string; exported: string; nodes: Record<string, FigmaNode>} = JSON.parse(
+  fs.readFileSync(path.join(root, 'ds-inspection/evidence/figma-names.json'), 'utf8'),
+)
+const wrongNames: string[] = []
+const linked = new Set<string>()
+const lookedUpLayers = new Set<string>()
+let lookups = 0
+let otherFile = 0
+
+for (const file of files) {
+  const source = program.getSourceFile(file)!
+  const constants = new Map<string, ts.Expression>()
+  for (const statement of source.statements) {
+    if (!ts.isVariableStatement(statement)) continue
+    for (const declaration of statement.declarationList.declarations) {
+      if (ts.isIdentifier(declaration.name) && declaration.initializer) {
+        constants.set(declaration.name.text, declaration.initializer)
+      }
+    }
+  }
+
+  for (const statement of source.statements) {
+    if (!ts.isExpressionStatement(statement) || !ts.isCallExpression(statement.expression)) continue
+    const call = statement.expression
+    if (call.expression.getText(source) !== 'figma.connect') continue
+    const link = call.arguments.find(ts.isStringLiteralLike)
+    const settings = call.arguments.find(ts.isObjectLiteralExpression)
+    const id = link?.text.match(/node-id=(\d+)(?:-|%3A)(\d+)/)
+    if (!link || !id || !link.text.includes(figmaNames.fileKey)) {
+      otherFile++
+      continue
+    }
+    const nodeId = `${id[1]}:${id[2]}`
+    linked.add(nodeId)
+    const node = figmaNames.nodes[nodeId]
+    const report = (text: string, at: ts.Node) => {
+      const line = source.getLineAndCharacterOfPosition(at.getStart(source)).line + 1
+      const entry = `${node?.name ?? nodeId}: ${text}\n    ${path.relative(root, file)}:${line}`
+      if (!wrongNames.includes(entry)) wrongNames.push(entry)
+    }
+    if (!node) {
+      report('not in the saved list, so export the names again', link)
+      continue
+    }
+
+    const checkOptions = (prop: string, values: string[], props: Record<string, string>, at: ts.Node) => {
+      const options = props[prop]
+      if (!options.includes('|')) return
+      for (const value of values) {
+        if (!options.split('|').includes(value)) report(`"${prop}" has no option "${value}"`, at)
+      }
+    }
+    const keyOf = (property: ts.ObjectLiteralElementLike) =>
+      property.name && ts.isStringLiteralLike(property.name)
+        ? property.name.text
+        : (property.name?.getText(source) ?? '')
+
+    const visit = (current: ts.Node, props: Record<string, string>, where: string) => {
+      const reference = ts.isShorthandPropertyAssignment(current)
+        ? current.name.text
+        : ts.isSpreadAssignment(current) && ts.isIdentifier(current.expression)
+          ? current.expression.text
+          : ts.isPropertyAssignment(current) && ts.isIdentifier(current.initializer)
+            ? current.initializer.text
+            : ''
+      const constant = constants.get(reference)
+      if (constant) return visit(constant, props, where)
+
+      const method = ts.isCallExpression(current) ? current.expression.getText(source).match(/^figma\.(\w+)$/)?.[1] : ''
+      if (method && ts.isCallExpression(current)) {
+        const [first, second] = current.arguments
+        const given = first && ts.isArrayLiteralExpression(first) ? [...first.elements] : [first]
+        const names = given
+          .filter(item => item && ts.isStringLiteralLike(item))
+          .map(item => (item as ts.StringLiteral).text)
+        if (['enum', 'boolean', 'string', 'instance'].includes(method)) {
+          for (const name of names) {
+            lookups++
+            if (!(name in props)) report(`no property "${name}"${where}`, current)
+            else if (method === 'enum' && second && ts.isObjectLiteralExpression(second)) {
+              checkOptions(name, second.properties.map(keyOf), props, current)
+            }
+          }
+        } else if (['children', 'textContent', 'nestedProps'].includes(method)) {
+          for (const name of names) {
+            if (name === '*') continue
+            lookups++
+            lookedUpLayers.add(name)
+            const layer = node.layers[name]
+            if (!layer) report(`no layer "${name}"`, current)
+            else if (method === 'nestedProps' && second) visit(second, layer, ` on layer "${name}"`)
+          }
+          if (method === 'nestedProps') return
+        }
+      }
+      ts.forEachChild(current, child => visit(child, props, where))
+    }
+
+    for (const property of settings?.properties ?? []) {
+      const key = keyOf(property)
+      if (key === 'props') visit(property, node.props, '')
+      if (
+        key === 'variant' &&
+        ts.isPropertyAssignment(property) &&
+        ts.isObjectLiteralExpression(property.initializer)
+      ) {
+        for (const filter of property.initializer.properties) {
+          const name = keyOf(filter)
+          lookups++
+          if (!(name in node.props)) report(`no property "${name}"`, filter)
+          else if (ts.isPropertyAssignment(filter)) {
+            const value = filter.initializer
+            checkOptions(name, [ts.isStringLiteralLike(value) ? value.text : value.getText(source)], node.props, filter)
+          }
+        }
+      }
+    }
+  }
+}
+
 const out = (text: string) => process.stdout.write(`${text}\n`)
 out(
   `${files.length} Code Connect files, ${checked} values checked, ${unchecked} not checkable (the prop accepts any text)`,
@@ -151,8 +274,17 @@ out(`\nTranslated names (${translated.length}):`)
 for (const line of translated.sort()) out(`  ${line}`)
 out(`\nValues that do not exist in code (${missing.length}):`)
 for (const line of missing) out(`  ${line}`)
+out(`\nNames looked up in Figma: ${lookups} checked against the list from ${figmaNames.exported}`)
+out(`  ${otherFile} connections link to another Figma file and were not checked`)
+out(`\nNames that are not in Figma (${wrongNames.length}):`)
+for (const line of wrongNames) out(`  ${line}`)
+if (process.argv.includes('--lookups')) {
+  out(`\nPaste into export-figma-names.js:`)
+  out(`const ids = ${JSON.stringify([...linked].sort())}`)
+  out(`const layerNames = ${JSON.stringify([...lookedUpLayers].sort())}`)
+}
 if (checked === 0) {
   out('Nothing was checked, so this result means nothing. Is the repo installed?')
   process.exitCode = 1
 }
-if (missing.length > 0) process.exitCode = 1
+if (missing.length > 0 || wrongNames.length > 0) process.exitCode = 1
