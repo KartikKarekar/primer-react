@@ -1,4 +1,4 @@
-import AvatarStack from '.'
+import {AvatarStack} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

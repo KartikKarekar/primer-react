@@ -11,6 +11,8 @@ figma.connect(
     props: {
       label: figma.textContent('label'),
     },
+    // Only text, so there is nothing to import
+    imports: [],
     example: ({label}) => <>{label}</>,
   },
 )
@@ -58,6 +60,8 @@ figma.connect(
     props: {
       label: figma.textContent('label'),
     },
+    // Only text, so there is nothing to import
+    imports: [],
     example: ({label}) => <>{label}</>,
   },
 )

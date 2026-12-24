@@ -1,6 +1,6 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck
-import Overlay from '.'
+import {Overlay} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

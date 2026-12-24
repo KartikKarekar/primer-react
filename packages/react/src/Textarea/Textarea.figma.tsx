@@ -1,6 +1,5 @@
 import figma from '@figma/code-connect'
-import Textarea from './Textarea'
-import FormControl from '../FormControl'
+import {FormControl, Textarea} from '..'
 
 figma.connect(
   Textarea,

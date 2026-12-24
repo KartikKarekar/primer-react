@@ -1,4 +1,4 @@
-import StateLabel from '.'
+import {StateLabel} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

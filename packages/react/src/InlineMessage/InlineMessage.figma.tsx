@@ -1,5 +1,5 @@
 import figma from '@figma/code-connect'
-import {InlineMessage} from './InlineMessage'
+import {InlineMessage} from '../experimental'
 
 figma.connect(
   InlineMessage,

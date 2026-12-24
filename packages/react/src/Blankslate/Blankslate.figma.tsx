@@ -1,4 +1,4 @@
-import {Blankslate} from '../Blankslate'
+import {Blankslate} from '../experimental'
 import figma from '@figma/code-connect'
 
 const props = {

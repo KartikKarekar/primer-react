@@ -1,4 +1,4 @@
-import {SkeletonAvatar} from '../SkeletonAvatar'
+import {SkeletonAvatar} from '../experimental'
 import figma from '@figma/code-connect'
 
 figma.connect(

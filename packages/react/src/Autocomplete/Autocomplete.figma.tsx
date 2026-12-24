@@ -1,7 +1,6 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck
-import Autocomplete from '.'
-import FormControl from '../FormControl'
+import {Autocomplete, FormControl} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

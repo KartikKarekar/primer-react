@@ -1,4 +1,4 @@
-import Heading from './Heading'
+import {Heading} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

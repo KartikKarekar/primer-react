@@ -1,4 +1,4 @@
-import Label from '.'
+import {Label} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(Label, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=18959-65008', {

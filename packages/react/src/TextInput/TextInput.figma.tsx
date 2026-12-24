@@ -1,6 +1,5 @@
 import figma from '@figma/code-connect'
-import TextInput from './TextInput'
-import FormControl from '../FormControl'
+import {FormControl, TextInput} from '..'
 
 figma.connect(
   TextInput,

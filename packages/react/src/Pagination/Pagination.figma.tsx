@@ -1,4 +1,4 @@
-import Pagination from '.'
+import {Pagination} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

@@ -1,5 +1,4 @@
-import Select from '.'
-import FormControl from '../FormControl'
+import {FormControl, Select} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

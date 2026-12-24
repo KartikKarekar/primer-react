@@ -1,4 +1,4 @@
-import Avatar from '.'
+import {Avatar} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(Avatar, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=3805-11', {

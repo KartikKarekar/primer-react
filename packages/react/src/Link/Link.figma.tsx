@@ -1,4 +1,4 @@
-import Link from './Link'
+import {Link} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(Link, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=20953-78768', {

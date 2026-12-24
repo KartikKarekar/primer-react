@@ -1,5 +1,4 @@
-import FormControl from '../FormControl'
-import Radio from '.'
+import {FormControl, Radio} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(Radio, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15341-46367', {

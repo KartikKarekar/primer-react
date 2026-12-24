@@ -1,4 +1,4 @@
-import Spinner from '.'
+import {Spinner} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

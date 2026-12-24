@@ -1,4 +1,4 @@
-import {Banner} from '.'
+import {Banner} from '..'
 import figma from '@figma/code-connect'
 
 const componentProps = {

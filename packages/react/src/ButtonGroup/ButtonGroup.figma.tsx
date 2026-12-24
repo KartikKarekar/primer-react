@@ -1,4 +1,4 @@
-import ButtonGroup from '.'
+import {ButtonGroup} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

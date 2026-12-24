@@ -1,4 +1,4 @@
-import BranchName from './BranchName'
+import {BranchName} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

@@ -1,4 +1,4 @@
-import Breadcrumbs from './Breadcrumbs'
+import {Breadcrumbs} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(

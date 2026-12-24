@@ -1,4 +1,4 @@
-import {SkeletonText} from '../SkeletonText'
+import {SkeletonText} from '../experimental'
 import figma from '@figma/code-connect'
 
 const props = {

@@ -1,4 +1,4 @@
-import TabNav from './TabNav'
+import {TabNav} from '../deprecated'
 import figma from '@figma/code-connect'
 
 figma.connect(

@@ -1,6 +1,4 @@
-import Heading from '../Heading'
-import Popover from '.'
-import Text from '../Text'
+import {Heading, Popover, Text} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(
