@@ -21,6 +21,16 @@ _Started 2026-12-24. When Figma, code and docs use different words, this page sa
 
 **Dialog sizes are widths:** `small` 296px, `medium` 320px, `large` 480px, `xlarge` 640px, the same in Figma, code and docs. Before 2026-12-24, Figma's centered dialogs used each name one step too wide. Figma's 960px dialog has no name in code; use `width="960px"`.
 
+## In code only
+
+These exist in code but don't need a match in Figma. Recorded 2026-12-24.
+
+| Option                                  | Why Figma doesn't need it                                                                                                                  |
+| :-------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| Label's hover, pressed and other states | They only appear when a developer turns a Label into a button. Label has no option for it, and drawing them would multiply its 20 variants |
+| StateLabel's plain `open` and `closed`  | The same label without an icon. Figma has the issue and pull request versions                                                              |
+| UnderlineNav's `aria-current` values    | They tell screen readers what kind of item is current. Nothing looks different                                                             |
+
 ## Words for "something is wrong"
 
 These match across Figma and code. Each has its own job.

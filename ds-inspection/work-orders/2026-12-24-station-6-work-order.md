@@ -25,13 +25,16 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 
 - **Evidence:** StateLabel has no `archived`. Label has no button states
 - **First move:** add `archived` in Figma and to its Code Connect file
+- **Blocked 2026-12-24:** Figma won't add a StateLabel variant without the SF Pro Text font. Tested on a temporary copy, which was removed. The icons are ready in the Octicons library: `archive`, `skip`, `shield`, `shield-check`, `shield-slash` and `shield-x`
+- **Waiting for the font:** StateLabel's `archived`, `issueClosedNotPlanned` and four alert statuses. Then decide on Button's `link` style and ActionList's `radio`
+- **Recorded as code only:** Label's button states, StateLabel's plain `open` and `closed`, and UnderlineNav's `aria-current` values. See `WORD-LIST.md`
 - **Done when:** both exist in Figma, or are recorded as code only · **Effort:** M
 
 ### 4. Compare Figma and code automatically
 
 - **Evidence:** nothing checks token values, sizes or missing variants
 - **First move:** extend the saved Figma list with values and variants, and compare it with the code on a schedule. Merge pull request 1 first
-- **Built 2026-12-24:** `check-figma-tokens.mts` compares token values, and `check-figma-names.mts` now reports options missing in Figma. Known gaps: 309 tokens missing, 24 different, 16 options missing. Not compared: sizes and text styles of components. Both run on pull requests
+- **Built 2026-12-24:** `check-figma-tokens.mts` compares token values, and `check-figma-names.mts` now reports options missing in Figma. Known gaps when built: 309 tokens missing, 24 different, 16 options missing. After item 5, only the 16 options are left. Not compared: sizes and text styles of components. Both run on pull requests
 - **Done when:** a changed token value or a new variant is reported without anyone looking · **Effort:** M
 
 ### 5. Load tokens into Figma from the package
@@ -39,6 +42,7 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 - **Evidence:** the package ships Figma files, but this copy lacks 292 color and shadow tokens and has 24 different values
 - **First move:** try importing one theme file into a copy of the library
 - **Careful:** the import could overwrite this course's edits. Save a restore point first
+- **Done 2026-12-24:** 309 variables added and 24 corrected, without importing a file, so nothing else was overwritten. They link to the base colors where Figma's base library has them. All 1,108 tokens match in all nine themes. Restore point: "Before adding missing tokens and StateLabel statuses"
 - **Done when:** the token diff shows no different values · **Effort:** M
 
 ### 6. Publish Code Connect
