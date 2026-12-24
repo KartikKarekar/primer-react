@@ -3,7 +3,7 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   ConfirmationDialog,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=16593%3A65794',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=16593-65794',
   {
     props: {
       headerProps: figma.nestedProps('Header', {

@@ -1,6 +1,6 @@
 import Header from '.'
 import figma from '@figma/code-connect'
 
-figma.connect(Header, 'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=26738%3A6196', {
+figma.connect(Header, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=26738-6196', {
   example: () => <Header />,
 })

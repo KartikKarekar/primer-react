@@ -3,7 +3,7 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   AvatarStack,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=3805-24&t=eMfIgDUcIkVQzl79-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=3805-24',
   {
     props: {
       children: figma.children('*'),
