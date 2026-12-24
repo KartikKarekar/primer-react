@@ -31,6 +31,7 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 
 - **Evidence:** nothing checks token values, sizes or missing variants
 - **First move:** extend the saved Figma list with values and variants, and compare it with the code on a schedule. Merge pull request 1 first
+- **Built 2026-12-24:** `check-figma-tokens.mts` compares token values, and `check-figma-names.mts` now reports options missing in Figma. Known gaps: 309 tokens missing, 24 different, 16 options missing. Not compared: sizes and text styles of components. Both run on pull requests
 - **Done when:** a changed token value or a new variant is reported without anyone looking · **Effort:** M
 
 ### 5. Load tokens into Figma from the package

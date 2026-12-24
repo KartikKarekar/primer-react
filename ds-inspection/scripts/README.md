@@ -17,6 +17,16 @@ It fails if a value, name or import doesn't exist, and lists translated names. T
 
 On GitHub, `.github/workflows/check_figma_names.yml` runs it on pull requests that change component code, Code Connect files or this folder.
 
+It also fails if the code allows an option that Figma doesn't have, such as a new `StateLabel` status. This covers the props Code Connect maps to a fixed list of values.
+
+To compare Figma's token values with the ones in `@primer/primitives`, in all nine themes:
+
+    node ds-inspection/scripts/check-figma-tokens.mts
+
+It reads `evidence/figma-tokens.json`, a list saved from Figma. Save it again after changing variables in Figma: the steps are at the top of `export-figma-tokens.js`.
+
+The same workflow runs this check. The gaps that already existed are allowed, and listed in `known-figma-gaps.json`. After closing some, run either script with `--update` to save the ones that are left. Run them one at a time, because both write to that file.
+
 To check that no new prop breaks Primer's naming guide:
 
     npm run build --workspace @primer/doc-gen

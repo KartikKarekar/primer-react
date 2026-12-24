@@ -2,6 +2,8 @@
 // Run from the repo root: node ds-inspection/scripts/check-figma-names.mts
 // Also checks that the names it looks up are in evidence/figma-names.json, a saved list from Figma.
 // Also checks that the import line it suggests works.
+// Also checks that Figma has every option the code allows, for the props Code Connect maps.
+// Gaps in known-figma-gaps.json are allowed. Add --update to save the current ones there.
 // Exits with 1 if a value, name or import does not exist. Translated names are listed, not failed.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -70,6 +72,8 @@ function literals(type: ts.Type): Set<string> | null {
 
 const missing: string[] = []
 const translated: string[] = []
+const codeOptions = new Map<string, Set<string>>()
+const figmaOptions = new Map<string, Set<string>>()
 let checked = 0
 let unchecked = 0
 
@@ -119,6 +123,14 @@ for (const file of files) {
       const prop = node.name.getText(source)
       const type = value && used.length > 0 ? checker.getContextualType(value) : undefined
       const allowed = type ? literals(type) : null
+
+      if (allowed) {
+        const option = `${component} ${prop}`
+        codeOptions.set(option, allowed)
+        const mapped = figmaOptions.get(option) ?? new Set()
+        for (const pair of used.flatMap(mapping => mapping.pairs)) mapped.add(pair.code)
+        figmaOptions.set(option, mapped)
+      }
 
       for (const pair of used.flatMap(mapping => mapping.pairs)) {
         const line = source.getLineAndCharacterOfPosition(pair.node.getStart(source)).line + 1
@@ -340,6 +352,20 @@ for (const file of files) {
   }
 }
 
+// Fourth check: options the code allows that no Figma option leads to
+const gapsPath = path.join(root, 'ds-inspection/known-figma-gaps.json')
+const knownGaps: {tokens: unknown; options: string[]} = JSON.parse(fs.readFileSync(gapsPath, 'utf8'))
+const optionGaps = [...codeOptions]
+  .flatMap(([option, values]) =>
+    [...values].filter(value => !figmaOptions.get(option)!.has(value)).map(value => `${option}="${value}"`),
+  )
+  .sort()
+if (process.argv.includes('--update')) {
+  knownGaps.options = optionGaps
+  fs.writeFileSync(gapsPath, `${JSON.stringify(knownGaps, null, 2)}\n`)
+}
+const newOptionGaps = optionGaps.filter(gap => !knownGaps.options.includes(gap))
+
 const out = (text: string) => process.stdout.write(`${text}\n`)
 out(
   `${files.length} Code Connect files, ${checked} values checked, ${unchecked} not checkable (the prop accepts any text)`,
@@ -354,6 +380,10 @@ out(`\nNames that are not in Figma (${wrongNames.length}):`)
 for (const line of wrongNames) out(`  ${line}`)
 out(`\nSuggested imports that don't work (${wrongImports.length} of ${importsChecked}):`)
 for (const line of wrongImports) out(`  ${line}`)
+out(
+  `\nOptions missing in Figma: ${optionGaps.length} across ${codeOptions.size} mapped props, ${newOptionGaps.length} new:`,
+)
+for (const line of newOptionGaps) out(`  ${line}`)
 if (process.argv.includes('--lookups')) {
   out(`\nPaste into export-figma-names.js:`)
   out(`const ids = ${JSON.stringify([...linked].sort())}`)
@@ -363,4 +393,6 @@ if (checked === 0) {
   out('Nothing was checked, so this result means nothing. Is the repo installed?')
   process.exitCode = 1
 }
-if (missing.length > 0 || wrongNames.length > 0 || wrongImports.length > 0) process.exitCode = 1
+if (missing.length > 0 || wrongNames.length > 0 || wrongImports.length > 0 || newOptionGaps.length > 0) {
+  process.exitCode = 1
+}

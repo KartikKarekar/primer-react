@@ -1,5 +1,5 @@
 # Checks that the names, values and imports in the Code Connect files match the code
-# and the list saved from Figma, and that no new prop breaks the naming guide. See ds-inspection/scripts/README.md.
+# and the lists saved from Figma, that Figma has the same tokens and options, and that no new prop breaks the naming guide. See ds-inspection/scripts/README.md.
 name: Check Figma names
 on:
   pull_request:
@@ -36,6 +36,8 @@ jobs:
         run: npm ci
       - name: Check Code Connect names, values and imports
         run: node ds-inspection/scripts/check-figma-names.mts
+      - name: Check token values
+        run: node ds-inspection/scripts/check-figma-tokens.mts
       - name: Build doc-gen
         run: npm run build --workspace @primer/doc-gen
       - name: Check prop names
