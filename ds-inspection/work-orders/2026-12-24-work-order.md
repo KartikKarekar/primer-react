@@ -6,7 +6,7 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 
 ## 🟡 Schedule (yellows)
 
-### 1. Agree on a shared word list
+### 1. Agree on a shared word list (done 2026-12-24)
 
 - **Evidence:** [verified] secondary/default, warning/attention, pressed/active; danger, critical and error follow a pattern that no page explains as a whole
 - **Started 2026-12-24:** `WORD-LIST.md` covers secondary/default (accepted), danger, critical and error, warning/attention (keep both), and pressed/active/current
@@ -29,34 +29,36 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 - **Done 2026-12-24:** `Form.Validation` layers renamed to `FormControl.Validation` in TextInput, Select and Textarea (40 originals, 152 in placed copies). The TextInput, Textarea, Select, Autocomplete and FormControl Code Connect files use the new name and point to this Figma file. Restore point: "Before renaming Form.Validation to FormControl.Validation"
 - **Done 2026-12-24:** Banner's seven properties renamed to match the code (`Icon` is now `leadingVisual`, `Small` is now `narrow?`), plus 15 captions. All 36 placed copies kept their settings. `Banner.figma.tsx` updated and pointed to this file. `dismissible?` / `onDismiss` accepted on the word list. Restore point: "Before renaming Banner properties"
 - **Done 2026-12-24:** six centered Dialog sizes renamed so each name means the same width as in code, and position `full` is now `fullscreen`. All 20 placed copies unchanged. `Dialog.figma.tsx` now passes `width`. Restore point: "Before renaming Dialog sizes and fullscreen"
-- **Still to do by hand:** seven stickers in the Dialog page's guide show the old names. They use SF Mono, which Figma's server doesn't have
+- **Done 2026-12-24:** seven stickers in the Dialog page's guide show the new names. They use Roboto Mono now, because SF Mono isn't available to the connection. Restore point: "Before updating the Dialog guide's size labels"
 - **Done 2026-12-24:** state `active` is now `pressed` on ToggleSwitch (8 variants, 2 captions) and NavList's sub-item (1), and `current` on TreeView's parts (3). `TreeViewItem.figma.tsx` updated and pointed to this file. Restore point: "Before renaming active to pressed and current"
 - **Done 2026-12-24:** the 14 capitalised properties Code Connect reads, and SelectPanel's message `type`, now `variant`. Seven Code Connect files updated. Restore point: "Before renaming capitalised properties read by Code Connect"
 - **Done 2026-12-24:** RadioGroup's validation message uses the current FormControl.Validation. Lookups fixed for RadioGroup, Blankslate, Pagination and ProgressBar. Restore point: "Before swapping RadioGroup's validation message"
 - **Done 2026-12-24:** 33 more Code Connect files linked to this Figma file, nine of them with fixes. The name check covers 50 of the 51 files
 - **Done 2026-12-24:** every import line Code Connect suggests now works, and the check covers them
 - **Done 2026-12-24:** `.github/workflows/check_figma_names.yml` runs the check on pull requests
-- **Next move:** turn on Actions in the fork, and make the check required before merging
+- **Next move:** make the check required before merging, and publish Code Connect (see `scripts/README.md`)
 - **Optional:** 29 capitalised properties on 13 components that Code Connect doesn't read
 - **Careful:** Code Connect looks properties up by name. Change its files in the same pass, and save a version in Figma first
 - **Done when:** the five traced components agree in all three places, or the difference is on the word list · **Effort:** M
 
-### 4. Correct the docs
+### 4. Correct the docs (fixed here, ready to send)
 
 - **Evidence:** [verified] "secondary" in the Button guidelines; two pages teaching deprecated props; Dismissible and Dismissable; Banner's `error` in the prop guide; `fg.warning` on the degraded experiences page; five token examples that don't exist
+- **Done 2026-12-24:** the prop naming guide and three SegmentedControl stories are fixed in this fork. The corrections for primer.style are in `docs-corrections.md`, not sent
 - **Done when:** every prop, value and token named on those pages exists and is current · **Effort:** S
 
-### 5. Rename the remaining props that break the guide
+### 5. Rename the remaining props that break the guide (for Primer's team)
 
 - **Evidence:** [verified] `variant` for size on Heading, PageHeader.TitleArea and SelectPanel.Title; `variant` for appearance on UnderlineNav, Breadcrumbs and AvatarStack; `isSelected` on Token; `normal` on KeybindingHint
 - **First move:** add the new prop next to the old one and mark the old one deprecated, as TextInput already did
 - **Careful:** removing a prop breaks products that use it, so wait for a major version and ship a codemod
 - **Done when:** the naming check reports no gaps outside deprecated props · **Effort:** L
 
-### 6. Catch drift before merge
+### 6. Catch drift before merge (done 2026-12-24)
 
 - **Evidence:** [verified] the prop check is not a merge gate; nothing compares Figma with code
 - **First move:** run `NAMES-DEFAULTS` on changed components in CI, with today's 14 as known exceptions
+- **Done 2026-12-24:** `scripts/check-prop-names.mts` runs `NAMES-DEFAULTS` on pull requests and fails on a new break. `known-prop-names.json` lists the 14 that existed
 - **Written 2026-12-24, runs on pull requests:** `scripts/check-figma-names.mts` checks that Code Connect values exist in the code. It found four bad values: three ProgressBar typos and Dialog's `position="bottom"`. All are fixed. It now also checks the names Code Connect looks up against a list saved from Figma. The four older problems it found there are fixed, and it passes
 - **Done when:** a new prop that breaks the guide fails the pull request · **Effort:** M
 

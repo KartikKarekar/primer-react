@@ -16,3 +16,16 @@ It also checks that the import line Code Connect suggests is one the package exp
 It fails if a value, name or import doesn't exist, and lists translated names. The accepted ones are in `accepted-differences.json`, explained in `WORD-LIST.md`.
 
 On GitHub, `.github/workflows/check_figma_names.yml` runs it on pull requests that change component code, Code Connect files or this folder.
+
+To check that no new prop breaks Primer's naming guide:
+
+    npm run build --workspace @primer/doc-gen
+    node ds-inspection/scripts/check-prop-names.mts
+
+The breaks that already existed are allowed, and listed in `known-prop-names.json`. The same workflow runs this check.
+
+To publish Code Connect to the Primer Web (Community) file, first publish that file as a library in Figma, and create an access token with Code Connect write access and file content read access. Then, from `packages/react`, try it without publishing:
+
+    FIGMA_ACCESS_TOKEN=<token> npx figma connect publish --dry-run -c ../../ds-inspection/figma.publish.config.json
+
+Remove `--dry-run` to publish. The separate settings file leaves out the icons, which link to another Figma file. Never commit the token.

@@ -30,6 +30,7 @@ Each step has a restore point in Figma's version history. Restoring one also und
 | 7. Active                          | State `active` to `pressed` on ToggleSwitch (8 variants) and NavList sub-item (1), and to `current` on TreeView parts (3); 2 captions                                                                                                                                                                                                                         | Images identical; 79 placed copies unchanged                                                                                            | Before renaming active to pressed and current                   |
 | 8. Capitalised names               | 14 properties read by Code Connect: RadioGroup and CheckboxGroup (`label?`, `caption?`, `validation?`), Blankslate (`primaryAction?`, `secondaryAction?`), Pagination (`currentPage`, `pageCount`), PageHeader (`titleSize`), Tooltip (`text`), TreeView.Item (`type`), FormControl.Validation (`validationMessage`). SelectPanel message `type` to `variant` | Images identical; 53 placed copies unchanged                                                                                            | Before renaming capitalised properties read by Code Connect     |
 | 9. RadioGroup's validation message | Swapped from a deleted component to the current FormControl.Validation (`error`)                                                                                                                                                                                                                                                                              | Images of RadioGroup and its placed copy identical; the `validation?` switch works on a test copy; the message is 131px wide, was 126px | Before swapping RadioGroup's validation message                 |
+| 10. Dialog guide labels            | Seven stickers show the new size names and `fullscreen`, in Roboto Mono                                                                                                                                                                                                                                                                                       | Read back and checked by eye against the widths beside them                                                                             | Before updating the Dialog guide's size labels                  |
 
 ## Code changes
 
@@ -78,17 +79,17 @@ Only Code Connect files (`*.figma.tsx`) in `packages/react/src`:
 
 ## Checks
 
-- `scripts/check-figma-names.mts` compares Code Connect values with the code. It found four bad values and now passes. It also checks 539 property and layer names against `evidence/figma-names.json`, a list saved from Figma. It found four older problems there, now fixed, and passes. It also checks that every import line Code Connect suggests works. The workflow `check_figma_names.yml` runs it on pull requests, once Actions is turned on in the fork. The list has to be exported again after Figma changes.
+- `scripts/check-figma-names.mts` compares Code Connect values with the code. It found four bad values and now passes. It also checks 539 property and layer names against `evidence/figma-names.json`, a list saved from Figma. It found four older problems there, now fixed, and passes. It also checks that every import line Code Connect suggests works. The workflow `check_figma_names.yml` runs it on pull requests, with `check-prop-names.mts`, which fails on a new prop that breaks the naming guide. The list has to be exported again after Figma changes.
 - Linting and Code Connect's parser pass on the changed files. The type check has one error outside them: `@primer/doc-gen` is not built on this machine.
 - Every option used by the 50 Code Connect files linked to this Figma file was compared with the `*.docs.json` files. All are documented except `value` and `readOnly` on the text inputs and `style` on Heading, which are standard HTML attributes.
 - Generated code was tested with sample values or read through, not seen in Figma.
 
 ## Still open
 
-- Seven labels in the Dialog page's guide show the old names. They use SF Mono, which the Figma connection doesn't have, so they need changing by hand.
-- Dialog's overview has two sizes in its first row, labelled "medium (right: small)", for the same reason.
+- Dialog's overview has two sizes in its first row, labelled "medium (right: small)", because the frames contain SF Mono text, which can't be moved without the font.
+- The Dialog guide has a picture of an old size menu. It was out of date before this work.
 - 29 capitalised properties on 13 components that Code Connect doesn't read. Optional. 20 on internal parts and 1 on a deprecated one are left alone.
-- Docs corrections, which only Primer's team can publish.
+- Corrections for primer.style are written in `docs-corrections.md`, not sent.
 - Code Connect and the Figma library are not published.
 - `Octicon.figma.tsx` still links to a separate icon file. A script generates it, so it was left alone and is not checked.
 - In Figma, the inactive and loading single select items in ActionList keep their avatar hidden even when `leadingVisual?` is on.
