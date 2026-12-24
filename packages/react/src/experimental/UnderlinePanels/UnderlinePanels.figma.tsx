@@ -5,12 +5,16 @@ import {UnderlinePanels} from '../'
 import figma from '@figma/code-connect'
 import type {IconProps} from '@primer/octicons-react'
 
-figma.connect(UnderlinePanels, 'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=39456%3A2213', {
-  props: {
-    items: figma.children('UnderlinePanels.Tab*'),
+figma.connect(
+  UnderlinePanels,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=39456-2250',
+  {
+    props: {
+      items: figma.children('UnderlinePanels.Tab*'),
+    },
+    example: ({items}) => <UnderlinePanels>{items}</UnderlinePanels>,
   },
-  example: ({items}) => <UnderlinePanels>{items}</UnderlinePanels>,
-})
+)
 
 const UnderlinePanelsTabProps = {
   selected: figma.boolean('selected'),
@@ -27,7 +31,7 @@ const UnderlinePanelsTabProps = {
 
 figma.connect(
   UnderlinePanels.Tab,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=39456-2213&t=Ruhmu4yrZlzn11My-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=39456-2213',
   {
     props: UnderlinePanelsTabProps,
     example: ({label, selected}) => <UnderlinePanels.Tab aria-selected={selected}>{label}</UnderlinePanels.Tab>,
@@ -36,7 +40,7 @@ figma.connect(
 
 figma.connect(
   UnderlinePanels.Tab,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=39456-2213&t=Ruhmu4yrZlzn11My-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=39456-2213',
   {
     props: UnderlinePanelsTabProps,
     variant: {'leadingIcon?': true},
@@ -50,7 +54,7 @@ figma.connect(
 
 figma.connect(
   UnderlinePanels.Tab,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=39456-2213&t=Ruhmu4yrZlzn11My-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=39456-2213',
   {
     props: UnderlinePanelsTabProps,
     variant: {'leadingIcon?': true, 'counter?': true},
@@ -64,7 +68,7 @@ figma.connect(
 
 figma.connect(
   UnderlinePanels.Tab,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=39456-2213&t=Ruhmu4yrZlzn11My-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=39456-2213',
   {
     props: UnderlinePanelsTabProps,
     variant: {'leadingIcon?': false, 'counter?': true},

@@ -1,0 +1,107 @@
+{
+  "exported": "2026-12-24",
+  "components": {
+    "30258:5582": {
+      "name": "Button",
+      "variants": {
+        "variant=secondary, size=medium": ["height 32, radius 6, text 14, weight 500"],
+        "variant=secondary, size=large": ["height 40, radius 6, text 14, weight 500"],
+        "variant=secondary, size=small": ["height 28, radius 6, text 12, weight 500"],
+        "variant=primary, size=medium": ["height 32, radius 6, text 14, weight 500"],
+        "variant=primary, size=large": ["height 40, radius 6, text 14, weight 500"],
+        "variant=primary, size=small": ["height 28, radius 6, text 12, weight 500"],
+        "variant=danger, size=medium": ["height 32, radius 6, text 14, weight 500"],
+        "variant=danger, size=large": ["height 40, radius 6, text 14, weight 500"],
+        "variant=danger, size=small": ["height 28, radius 6, text 12, weight 500"],
+        "variant=invisible, size=medium": ["height 32, radius 6, text 14, weight 500"],
+        "variant=invisible, size=large": ["height 40, radius 6, text 14, weight 500"],
+        "variant=invisible, size=small": ["height 28, radius 6, text 12, weight 500"],
+        "variant=link, size=medium": ["height 20, radius 0, text 14, weight 500"]
+      }
+    },
+    "30094:1958": {
+      "name": "LoadingButton",
+      "variants": {
+        "variant=secondary, size=medium": ["height 32, radius 6, text 14, weight 500"],
+        "variant=secondary, size=large": ["height 40, radius 6, text 14, weight 500"],
+        "variant=secondary, size=small": ["height 28, radius 6, text 12, weight 500"],
+        "variant=primary, size=medium": ["height 32, radius 6, text 14, weight 500"],
+        "variant=primary, size=large": ["height 40, radius 6, text 14, weight 500"],
+        "variant=primary, size=small": ["height 28, radius 6, text 12, weight 500"],
+        "variant=danger, size=medium": ["height 32, radius 6, text 14, weight 500"],
+        "variant=danger, size=large": ["height 40, radius 6, text 14, weight 500"],
+        "variant=danger, size=small": ["height 28, radius 6, text 12, weight 500"],
+        "variant=invisible, size=medium": ["height 32, radius 6, text 14, weight 500"],
+        "variant=invisible, size=large": ["height 40, radius 6, text 14, weight 500"],
+        "variant=invisible, size=small": ["height 28, radius 6, text 12, weight 500"]
+      }
+    },
+    "30468:5843": {
+      "name": "IconButton",
+      "variants": {
+        "variant=secondary, size=medium": ["height 32, radius 6, text 12, weight 400"],
+        "variant=secondary, size=large": ["height 40, radius 6, text 12, weight 400"],
+        "variant=secondary, size=small": ["height 28, radius 6, text 12, weight 400"],
+        "variant=primary, size=medium": ["height 32, radius 6, text 12, weight 400"],
+        "variant=primary, size=large": ["height 40, radius 6, text 12, weight 400"],
+        "variant=primary, size=small": ["height 28, radius 6, text 12, weight 400"],
+        "variant=danger, size=medium": ["height 32, radius 6, text 12, weight 400"],
+        "variant=danger, size=large": ["height 40, radius 6, text 12, weight 400"],
+        "variant=danger, size=small": ["height 28, radius 6, text 12, weight 400"],
+        "variant=invisible, size=medium": ["height 32, radius 6, text 12, weight 400"],
+        "variant=invisible, size=large": ["height 40, radius 6, text 12, weight 400"],
+        "variant=invisible, size=small": ["height 28, radius 6, text 12, weight 400"]
+      }
+    },
+    "18959:65008": {
+      "name": "Label",
+      "variants": {
+        "variant=default, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=default, size=small": ["height 20, radius 100, text 12, weight 500"],
+        "variant=primary, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=primary, size=small": ["height 20, radius 100, text 12, weight 500"],
+        "variant=secondary, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=secondary, size=small": ["height 20, radius 100, text 12, weight 500"],
+        "variant=accent, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=accent, size=small": ["height 20, radius 100, text 12, weight 500"],
+        "variant=success, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=success, size=small": ["height 20, radius 100, text 12, weight 500"],
+        "variant=attention, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=attention, size=small": ["height 20, radius 100, text 12, weight 500"],
+        "variant=severe, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=severe, size=small": ["height 20, radius 100, text 12, weight 500"],
+        "variant=danger, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=danger, size=small": ["height 20, radius 100, text 12, weight 500"],
+        "variant=done, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=done, size=small": ["height 20, radius 100, text 12, weight 500"],
+        "variant=sponsors, size=large": ["height 24, radius 100, text 12, weight 500"],
+        "variant=sponsors, size=small": ["height 20, radius 100, text 12, weight 500"]
+      }
+    },
+    "18959:64962": {
+      "name": "StateLabel",
+      "variants": {
+        "variant=issue, size=normal": ["height 32, radius 100, text 14, weight 600"],
+        "variant=issue, size=small": ["height 24, radius 100, text 12, weight 600"],
+        "variant=pull request, size=normal": ["height 32, radius 100, text 14, weight 600"],
+        "variant=pull request, size=small": ["height 24, radius 100, text 12, weight 600"],
+        "variant=alert, size=normal": ["height 32, radius 100, text 14, weight 600"],
+        "variant=alert, size=small": ["height 24, radius 100, text 12, weight 600"]
+      }
+    },
+    "18959:64970": {
+      "name": "CounterLabel",
+      "variants": {
+        "variant=primary": ["height 18, radius 9999, text 12, weight 600"],
+        "variant=secondary": ["height 18, radius 9999, text 12, weight 600"]
+      }
+    },
+    "3655:7208": {
+      "name": "BranchName",
+      "variants": {
+        "type=link": ["height 20, radius 6, text 12, weight 400"],
+        "type=text": ["height 20, radius 6, text 12, weight 400"]
+      }
+    }
+  }
+}

@@ -1,0 +1,318 @@
+Every shared prop name, grouped by its values. * = experimental, [dep] = deprecated prop. Deprecated components excluded.
+Counter({'STABLE': 1222, 'EXP': 322, 'DEP': 181}) distinct 414
+
+## size
+   'small' | 'medium' | 'large' <- ActionBar, ActionBar.Button, ActionBar.IconButton, ActionBar.Menu, ActionList.Item, ActionList.LinkItem, Autocomplete.Input, Banner.PrimaryAction*, Banner.SecondaryAction*, Blankslate*, Button, ButtonBase, IconButton, LinkButton, Select, SelectPanel.CloseButton, SelectPanel.Item, SelectPanel.SearchInput, SelectPanel.Trigger, TextInput
+   'small' | 'medium' <- InlineMessage*, SegmentedControl, StateLabel, ToggleSwitch
+   'small' | 'normal' <- KeybindingHint*
+   'display' | 'titleLarge' | 'titleMedium' | 'titleSmall' | 'bodyLarge' | 'bodyMedium' | 'bodySmall' | 'subtitle' <- SkeletonText*
+   number | ResponsiveValue<number> <- Avatar, AvatarStack, SkeletonAvatar*
+   'small' | 'large' <- Label
+   "large" | "medium" | "small" <- Spinner
+   'small' | 'medium' | 'large' | 'xlarge' <- IssueLabelToken, Token
+   "full" | "inline" <- SelectPanel.Message
+   'inline' | 'full' <- SelectPanel.Loading
+   'large' | 'medium' | 'small' <- ActionList.Heading, NavList.GroupHeading, Text
+
+## variant
+   'critical' | 'info' | 'success' | 'upsell' | 'warning' <- Banner, Banner*, Banner.Root*
+   'small' | 'medium' | 'large' <- Autocomplete.Input [dep], SelectPanel.SearchInput [dep], TextInput [dep]
+   'error' | 'success' <- CheckboxGroup.Validation, FormControl.Validation, RadioGroup.Validation
+   ResponsiveValue<'anchored', 'anchored' | 'fullscreen'> <- ActionMenu.Overlay, AnchoredOverlay
+   'normal' | 'onEmphasis' | 'onPrimary' <- KeybindingHint*
+   'default' | 'primary' | 'invisible' | 'danger' <- TextInput.Action [dep]
+   'large' | 'medium' | 'small' <- Heading, SelectPanel.Title
+   LabelColorOptions <- Label
+   'subtitle' | 'medium' | 'large' | ResponsiveValue<'subtitle' | 'medium' | 'large'> <- PageHeader.TitleArea
+   'inset' | 'horizontal-inset' | 'full' <- ActionList, FilteredActionList*
+   "anchored" | "modal" <- SelectPanel
+   'empty' | 'error' | 'warning' <- SelectPanel.Message
+   'default' | 'primary' | 'invisible' | 'danger' | 'link' <- ActionBar.Menu, Button, ButtonBase, IconButton, LinkButton, SelectPanel.CloseButton, SelectPanel.Trigger
+   { regular?: 'anchored' | 'modal'; narrow?: 'anchored' | 'fullscreen' | 'bottom-sheet'; } <- SelectPanel.Overlay
+   'default' | 'danger' <- ActionList.Item, ActionList.LinkItem, SelectPanel.Item
+   'filled' | 'subtle' <- ActionList.Group, ActionList.GroupHeading, NavList.GroupHeading, SelectPanel.Group
+   'inline' | 'block' <- ActionList.Description, NavList.Description
+   'accent' | 'success' | 'attention' | 'severe' | 'danger' | 'done' | 'open' | 'closed' | 'sponsors' <- Timeline.Badge
+   'primary' | 'secondary' <- CounterLabel
+   'normal' | 'spacious' <- Breadcrumbs
+   'inset' | 'flush' <- UnderlineNav
+   'cascade' | 'stack' <- AvatarStack
+   'critical' | 'success' | 'unavailable' | 'warning' <- InlineMessage*
+   'default' | 'subtle' | Partial<Record<"narrow" | "regular" | "wide", 'hideLabels' | 'dropdown' | 'default' | 'subtle'>> <- SegmentedControl
+   'normal' | 'small' <- StateLabel [dep]
+   'auburn' | 'blue' | 'brown' | 'coral' | 'cyan' | 'gray' | 'green' | 'indigo' | 'lemon' | 'lime' | 'olive' | 'orange' | 'pine' | 'pink' | 'plum' | 'purple' | 'red' | 'teal' | 'yellow' <- IssueLabel*
+
+## onClose
+   (gesture: 'anchor-click' | 'click-outside' | 'escape' | 'close') => unknown <- AnchoredOverlay
+   (gesture: 'confirm' | 'close-button' | 'cancel' | 'escape') => void <- ConfirmationDialog
+   ((gesture: "anchor-click" | "click-outside" | "close" | "escape") => unknown) <- SelectPanel.Overlay
+   (gesture: 'close-button' | 'escape') => void <- Dialog
+   () => void <- Dialog.CloseButton
+
+## onDismiss
+   () => void <- Banner, Banner*, Banner.Root*, Table.ErrorDialog*, TreeView.ErrorDialog
+   (reason: SelectPanelDismissReason) => void <- SelectPanel.Root
+
+## onOpenChange
+   (open: boolean) => void <- Autocomplete.Menu
+   TooltipOpenChangeHandler <- Tooltip.Root
+   (open: boolean, reason: SelectPanelOpenChangeReason) => void <- SelectPanel.Root
+   (open: boolean, gesture: 'anchor-click' | 'anchor-key-press' | 'click-outside' | 'escape' | 'selection' | 'cancel') => void <- SelectPanel
+   (s: boolean) => void <- ActionMenu
+
+## onOpen
+   (gesture: 'anchor-click' | 'anchor-key-press', event?: React.KeyboardEvent<HTMLElement>) => unknown <- AnchoredOverlay
+   ((gesture: "anchor-click" | "anchor-key-press", event?: KeyboardEvent<HTMLElement> | undefined) => unknown) <- SelectPanel.Overlay
+
+## onChange
+   (state: { pageIndex: number; }) => void <- Table.Pagination*
+   (selected: string[], e?: ChangeEvent<HTMLInputElement>) => void <- CheckboxGroup
+   (checked: boolean) => void <- ToggleSwitch
+   (event: React.ChangeEvent) => void <- Checkbox, Radio
+   (selected: string | null, e?: ChangeEvent<HTMLInputElement>) => void <- RadioGroup
+   (selectedIndex: number) => void <- SegmentedControl
+   ({ value }: { value: string; }) => void <- UnderlinePanels*
+
+## onSelect
+   (event: React.MouseEvent<HTMLElement> | React.KeyboardEvent<HTMLElement>) => void <- ActionList.Item, SelectPanel.Item, TreeView.Item
+   (event: React.MouseEvent<HTMLAnchorElement> | React.KeyboardEvent<HTMLAnchorElement>) => void <- UnderlineNav.Item
+   (event: React.KeyboardEvent<HTMLButtonElement> | React.MouseEvent<HTMLButtonElement>) => void <- UnderlinePanels.Tab*
+
+## onSelectedChange
+   (item: T | T[]) => void <- Autocomplete.Menu
+   (selected: SelectPanelValue[]) => void <- SelectPanel.Root
+   ((selected: ItemInput | undefined) => void) | ((selected: ItemInput[]) => void) <- SelectPanel
+
+## onCancel
+   () => void <- SelectPanel, SelectPanel.Root
+
+## onSelectionChange
+   ({ selectedRows }: { selectedRows: Set<DataTableRowId>; }) => void <- DataTable*
+
+## onPageChange
+   (e: React.MouseEvent, n: number) => void <- Pagination
+
+## onExpandedChange
+   ({ expanded }: { expanded: boolean; }) => void <- Table.Group*
+   (expanded: boolean) => void <- TreeView.Item
+
+## selected
+   boolean <- ActionList.Item, Breadcrumbs.Item, SegmentedControl.Button, SegmentedControl.IconButton, SubNav.Link, Table.RowSelection*
+   SelectPanelValue[] <- SelectPanel.Root
+   ItemInput[] | ItemInput | undefined <- SelectPanel
+
+## checked
+   boolean <- Checkbox, Radio, ToggleSwitch
+
+## current
+   boolean <- TreeView.Item
+
+## aria-current
+   'page' | 'step' | 'location' | 'date' | 'time' | 'true' | 'false' | boolean <- NavList.Item, UnderlineNav.Item
+
+## active
+   boolean <- ActionList.Item, ActionList.LinkItem, SelectPanel.Item
+
+## open
+   boolean <- ActionMenu, AnchoredOverlay, Popover, SelectPanel, SelectPanel.Root, Tooltip.Root
+
+## defaultOpen
+   boolean <- NavList.Item, SelectPanel.Root, Tooltip.Root
+
+## leadingIcon
+   React.FunctionComponent<React.PropsWithChildren<IconProps>> | React.ReactElement<any> <- SegmentedControl.Button [dep]
+
+## leadingVisual
+   React.ReactNode <- Banner, Banner*
+   React.ElementType | React.ReactNode <- Autocomplete.Input, InlineMessage*, SelectPanel.SearchInput, TextInput
+   React.ElementType <- ButtonBase, LinkButton, Token
+   React.ElementType | React.ReactElement<any> | null <- ActionBar.Button, Banner.PrimaryAction*, Banner.SecondaryAction*, Button, SelectPanel.Trigger
+   React.ReactElement <- UnderlineNav.Item
+   React.FunctionComponent<React.PropsWithChildren<IconProps>> | React.ReactElement<any> <- SegmentedControl.Button
+
+## icon
+   React.ReactNode <- Banner [dep], Banner* [dep]
+   React.ElementType <- ActionList.TrailingAction, Autocomplete.Input [dep], ButtonBase, Card.Icon*, LinkButton, NavList.TrailingAction, SelectPanel.SearchInput [dep], TextInput [dep]
+   React.FunctionComponent<React.PropsWithChildren<IconProps>> <- TextInput.Action
+   React.ComponentType<IconProps> <- SelectPanel.Message
+   React.ReactNode | React.ComponentType<IconProps> | React.ExoticComponent<IconProps> <- ActionBar.Button, ActionBar.IconButton, Banner.PrimaryAction*, Banner.SecondaryAction*, IconButton, SelectPanel.Trigger
+   ExoticComponent<IconProps> | ComponentType<IconProps> | ReactNode <- ActionBar.Menu
+   React.FunctionComponent<IconProps> | React.ReactElement<any> <- UnderlineNav.Item [dep]
+   React.FunctionComponent<React.PropsWithChildren<IconProps>> | React.ReactElement<any> <- SegmentedControl.IconButton
+   ElementType <- SegmentedControl.Action
+   FC<IconProps> <- UnderlinePanels.Tab*
+
+## count
+   number <- TreeView.SubTree
+   number | string <- ActionBar.Button, Banner.PrimaryAction*, Banner.SecondaryAction*, Button, ButtonBase, LinkButton, SegmentedControl.Button, SelectPanel.Trigger
+
+## counter
+   number | string <- UnderlineNav.Item, UnderlinePanels.Tab*
+
+## position
+   'start' | 'end' | ResponsiveValue<'start' | 'end'> <- PageLayout.Pane, SplitPageLayout.Pane
+   'start' | 'end' <- PageLayout.Sidebar, SplitPageLayout.Sidebar
+   React.CSSProperties['position'] <- Overlay
+   'center' | 'left' | 'right' | ResponsiveValue<'left' | 'right' | 'bottom' | 'fullscreen' | 'center'> <- Dialog
+
+## align
+   CellAlignment <- Table.Cell*, Table.Header*
+   'start' | 'end' <- Column options*
+   'start' | 'center' | 'end' <- ActionMenu.Overlay, AnchoredOverlay, SelectPanel, SelectPanel.Overlay
+   'right' <- SubNav
+   'stretch' | 'start' | 'center' | 'end' | 'baseline' | ResponsiveValue<'stretch' | 'start' | 'center' | 'end' | 'baseline'> <- Stack
+   'top' | 'center' | 'bottom' <- Dialog
+
+## side
+   'inside-top' | 'inside-bottom' | 'inside-left' | 'inside-right' | 'inside-center' | 'outside-top' | 'outside-bottom' | 'outside-left' | 'outside-right' <- ActionMenu.Overlay, AnchoredOverlay, SelectPanel.Overlay
+
+## direction
+   TooltipDirection <- Tooltip, Tooltip.Popup
+   'horizontal' | 'vertical' | ResponsiveValue<'horizontal' | 'vertical'> <- Stack
+
+## width
+   'grow' | 'growCollapse' | 'auto' | React.CSSProperties['width'] <- Column options*
+   string | number <- Autocomplete.Input [dep], SelectPanel.SearchInput [dep], SkeletonBox, TextInput [dep]
+   'small' | 'medium' | 'large' | 'xlarge' | 'xxlarge' | 'auto' <- AnchoredOverlay, Overlay, SelectPanel
+   DialogWidth <- ConfirmationDialog, Dialog
+   "auto" | "large" | "medium" | "small" | "xlarge" | "xxlarge" <- SelectPanel.Overlay
+   'full' | 'medium' | 'large' | 'xlarge' <- PageLayout.Content, SplitPageLayout.Content
+   PaneWidthValue <- PageLayout.Pane, SplitPageLayout.Pane
+   PaneWidth | CustomWidthOptions <- PageLayout.Sidebar, SplitPageLayout.Sidebar
+   'xsmall' | 'small' | 'large' | 'medium' | 'auto' | 'xlarge' <- Popover.Content
+
+## height
+   'xsmall' | 'small' | 'medium' | 'large' | 'xlarge' | 'auto' | 'initial' | 'fit-content' <- AnchoredOverlay, Overlay, SelectPanel
+   string | number <- SkeletonBox
+   DialogHeight <- ConfirmationDialog, Dialog
+   number <- FilteredActionList.BodyLoader*
+   "auto" | "fit-content" | "initial" | "large" | "medium" | "small" | "xlarge" | "xsmall" <- SelectPanel.Overlay
+   'small' | 'large' | 'medium' | 'auto' | 'xlarge' | 'fit-content' <- Popover.Content
+
+## gap
+   'none' | 'condensed' <- ActionBar
+   'none' | 'tight' | 'condensed' | 'cozy' | 'normal' | 'spacious' | ResponsiveValue<'none' | 'tight' | 'condensed' | 'cozy' | 'normal' | 'spacious'> <- Stack
+
+## padding
+   'none' | 'condensed' | 'regular' | 'spacious' | 'normal' <- Card*
+   'none' | 'tight' | 'condensed' | 'cozy' | 'normal' | 'spacious' | ResponsiveValue<'none' | 'tight' | 'condensed' | 'cozy' | 'normal' | 'spacious'> <- Stack
+   'none' | 'condensed' | 'normal' <- PageLayout, PageLayout.Content, PageLayout.Footer, PageLayout.Header, PageLayout.Pane, PageLayout.Sidebar, SplitPageLayout.Content, SplitPageLayout.Footer, SplitPageLayout.Header, SplitPageLayout.Pane, SplitPageLayout.Sidebar
+
+## block
+   boolean <- ActionBar.Button, ActionBar.IconButton, ActionBar.Menu, Autocomplete.Input, Banner.PrimaryAction*, Banner.SecondaryAction*, Button, ButtonBase, LinkButton, Select, SelectPanel.CloseButton, SelectPanel.SearchInput, SelectPanel.Trigger, TextInput, Textarea
+
+## fullWidth
+   boolean | ResponsiveValue<boolean> <- SegmentedControl
+
+## full
+   boolean <- Header.Item, SubNav
+
+## visuallyHidden
+   boolean <- ActionList.Heading, CheckboxGroup.Label, FormControl.Label, NavList.GroupHeading, NavList.Heading, RadioGroup.Label
+
+## hideTitle
+   boolean <- Banner, Banner*, Banner.Root*
+
+## selectionVariant
+   'single' | 'multiple' <- Autocomplete.Menu
+   'single' | 'multiple' | 'radio' <- FilteredActionList*
+   "multiple" | "radio" | "single" | false <- ActionList.Group, SelectPanel.Group
+   'single' | 'radio' | 'multiple' <- ActionList
+
+## validationStatus
+   'error' | 'success' <- Autocomplete.Input, Checkbox, Select, SelectPanel.SearchInput, TextInput, Textarea
+
+## status
+   "alertClosed" | "alertDismissed" | "alertFixed" | "alertOpened" | "archived" | "closed" | "draft" | "issueClosed" | "issueClosedNotPlanned" | "issueDraft" | "issueOpened" | "open" | "pullClosed" | "pullMerged" | "pullOpened" | "pu <- StateLabel
+
+## state
+   'initial' | 'loading' | 'done' | 'error' <- TreeView.SubTree
+
+## responsiveVariant
+   'default' | 'fullscreen' <- PageLayout.Sidebar, SplitPageLayout.Sidebar
+   'fullscreen' <- Overlay
+
+## loaderText
+   string <- Autocomplete.Input, SelectPanel.SearchInput, TextInput
+
+## loadingLabel
+   string <- ToggleSwitch
+
+## loadingAnnouncement
+   string <- ActionBar.Button, ActionBar.IconButton, ActionBar.Menu, Banner.PrimaryAction*, Banner.SecondaryAction*, Button, ButtonBase, IconButton, LinkButton, SelectPanel.CloseButton, SelectPanel.Trigger
+
+## statusLabelPosition
+   'start' | 'end' <- ToggleSwitch
+
+## type
+   'button' | 'submit' | 'reset' <- Card.Button*
+   'label' | 'description' <- Tooltip, Tooltip.Root
+
+## color
+   string <- BaseStyles
+
+## bg
+   string <- ProgressBar, ProgressBar.Item
+
+## spacious
+   boolean <- Blankslate*
+
+## flush
+   boolean <- ActionBar, Banner, Banner*, Banner.Root*
+
+## label
+   string <- ActionList.TrailingAction, NavList.GroupExpand, NavList.TrailingAction, SegmentedControl.Action, SelectPanel.Group, SubNav, Table.Group*, TreeView.LeadingAction, TreeView.LeadingVisual, TreeView.TrailingVisual
+
+## title
+   string <- ActionList.Group [dep], NavList.Group, SelectPanel.Group [dep], SelectPanel.Message, Table.ErrorDialog*, TreeView.ErrorDialog, Truncate
+   React.ReactNode <- Banner, Banner*, ConfirmationDialog, Dialog
+   string | React.ReactElement<any> <- SelectPanel
+
+## text
+   string <- Tooltip
+   React.ReactNode <- IssueLabelToken, Token
+
+## subtitle
+   string | React.ReactElement<any> <- SelectPanel
+   React.ReactNode <- Dialog
+
+## description
+   React.ReactNode <- Banner, Banner*
+   string <- ActionBar.IconButton, ActionBar.Menu, IconButton, SegmentedControl.IconButton, SelectPanel.CloseButton
+
+## weight
+   'light' | 'normal' | 'medium' | 'semibold' <- Text
+
+## layout
+   'default' | 'compact' <- Banner, Banner*, Banner.Root*, Card*
+   'horizontal' | 'vertical' <- FormControl
+
+## inline
+   boolean <- Link, ProgressBar, Truncate
+
+## overflow
+   'auto' | 'hidden' | 'scroll' | 'visible' <- Overlay, Popover.Content
+   'wrap' | 'menu' | 'menu-with-root' <- Breadcrumbs
+
+## placeholder
+   string <- Select, SelectPanel
+
+## placeholderText
+   string <- FilteredActionList*, FilteredActionList.Input*, SelectPanel
+
+## inputLabel
+   string <- SelectPanel
+
+## truncate
+   boolean <- ActionList.Description, NavList.Description, TreeView
+
+## minWidth
+   React.CSSProperties['minWidth'] <- Column options*
+   string | number <- Autocomplete.Input [dep], SelectPanel.SearchInput [dep], TextInput [dep]
+   number <- PageLayout.Pane, PageLayout.Sidebar, SplitPageLayout.Pane, SplitPageLayout.Sidebar
+
+## shape
+   'circle' | 'square' <- AvatarStack
+
+## square
+   boolean <- Avatar, SkeletonAvatar*

@@ -1,0 +1,47 @@
+# Checks that the names, values and imports in the Code Connect files match the code
+# and the lists saved from Figma, that Figma has the same tokens, options and sizes, and that no new prop breaks the naming guide. See ds-inspection/scripts/README.md.
+name: Check Figma names
+on:
+  pull_request:
+    paths:
+      - 'packages/react/src/**/*.ts'
+      - 'packages/react/src/**/*.tsx'
+      - 'packages/react/src/**/*.docs.json'
+      - 'packages/react/src/**/*.module.css'
+      - 'packages/react/figma.config.json'
+      - 'ds-inspection/**'
+      - 'package-lock.json'
+      - '.github/workflows/check_figma_names.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check-figma-names:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'npm'
+      - name: Install dependencies
+        run: npm ci
+      - name: Check Code Connect names, values and imports
+        run: node ds-inspection/scripts/check-figma-names.mts
+      - name: Check token values
+        run: node ds-inspection/scripts/check-figma-tokens.mts
+      - name: Check component sizes
+        run: node ds-inspection/scripts/check-figma-sizes.mts
+      - name: Build doc-gen
+        run: npm run build --workspace @primer/doc-gen
+      - name: Check prop names
+        run: node ds-inspection/scripts/check-prop-names.mts

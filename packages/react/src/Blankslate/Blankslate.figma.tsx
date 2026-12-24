@@ -1,9 +1,12 @@
-import {Blankslate} from '../Blankslate'
+import {Blankslate} from '../experimental'
 import figma from '@figma/code-connect'
 
 const props = {
-  leadingVisual: figma.nestedProps('_BlankslateVisual', {
-    item: figma.children('leadingVisual'),
+  // Figma has a separate visual layer for the small size
+  leadingVisual: figma.enum('size', {
+    small: figma.nestedProps('_BlankslateVisual/small', {item: figma.children('leadingVisual')}),
+    medium: figma.nestedProps('_BlankslateVisual/medium', {item: figma.children('leadingVisual')}),
+    large: figma.nestedProps('_BlankslateVisual/medium', {item: figma.children('leadingVisual')}),
   }),
   size: figma.enum('size', {
     small: 'small',
@@ -15,41 +18,49 @@ const props = {
   heading: figma.textContent('Text: Heading'),
   description: figma.textContent('Text: Description'),
   PrimaryAction: figma.children('_BlankSlate.PrimaryAction'),
-  SecondaryActionText: figma.boolean('SecondaryAction?', {
+  SecondaryActionText: figma.boolean('secondaryAction?', {
     true: figma.textContent('Secondary action link'),
     false: undefined,
   }),
 }
 
-figma.connect(Blankslate, 'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=4398-2383&m=dev', {
-  props,
-  variant: {'SecondaryAction?': 'true'},
-  example: ({leadingVisual, border, spacious, size, description, heading, SecondaryActionText, PrimaryAction}) => (
-    <Blankslate border={border} spacious={spacious} size={size}>
-      <Blankslate.Visual>{leadingVisual.item}</Blankslate.Visual>
-      <Blankslate.Heading>{heading}</Blankslate.Heading>
-      <Blankslate.Description>{description}</Blankslate.Description>
-      <Blankslate.SecondaryAction href="">{SecondaryActionText}</Blankslate.SecondaryAction>
-      {PrimaryAction}
-    </Blankslate>
-  ),
-})
-figma.connect(Blankslate, 'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=4398-2383&m=dev', {
-  props,
-  variant: {'SecondaryAction?': 'false'},
-  example: ({leadingVisual, border, spacious, size, description, heading, PrimaryAction}) => (
-    <Blankslate border={border} spacious={spacious} size={size}>
-      <Blankslate.Visual>{leadingVisual.item}</Blankslate.Visual>
-      <Blankslate.Heading>{heading}</Blankslate.Heading>
-      <Blankslate.Description>{description}</Blankslate.Description>
-      {PrimaryAction}
-    </Blankslate>
-  ),
-})
+figma.connect(
+  Blankslate,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=4398-2383',
+  {
+    props,
+    variant: {'secondaryAction?': 'true'},
+    example: ({leadingVisual, border, spacious, size, description, heading, SecondaryActionText, PrimaryAction}) => (
+      <Blankslate border={border} spacious={spacious} size={size}>
+        <Blankslate.Visual>{leadingVisual.item}</Blankslate.Visual>
+        <Blankslate.Heading>{heading}</Blankslate.Heading>
+        <Blankslate.Description>{description}</Blankslate.Description>
+        <Blankslate.SecondaryAction href="">{SecondaryActionText}</Blankslate.SecondaryAction>
+        {PrimaryAction}
+      </Blankslate>
+    ),
+  },
+)
+figma.connect(
+  Blankslate,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=4398-2383',
+  {
+    props,
+    variant: {'secondaryAction?': 'false'},
+    example: ({leadingVisual, border, spacious, size, description, heading, PrimaryAction}) => (
+      <Blankslate border={border} spacious={spacious} size={size}>
+        <Blankslate.Visual>{leadingVisual.item}</Blankslate.Visual>
+        <Blankslate.Heading>{heading}</Blankslate.Heading>
+        <Blankslate.Description>{description}</Blankslate.Description>
+        {PrimaryAction}
+      </Blankslate>
+    ),
+  },
+)
 
 figma.connect(
   Blankslate,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40491-3841&t=5mMfBZbhHgyouYtk-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40491-3841',
   {
     props: {
       PrimaryAction: figma.nestedProps('Primary action', {

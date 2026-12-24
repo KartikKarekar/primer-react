@@ -1,0 +1,88 @@
+Primer's own NAMES-DEFAULTS check, run 2026-12-24 against every component with a docs file
+ActionBar | PASS | Shared props on ActionBar match the naming guide and other components.
+ActionList | PASS | Shared props on ActionList match the naming guide and other components.
+ActionMenu | PASS | Shared props on ActionMenu match the naming guide and other components.
+AnchoredOverlay | UNRESOLVED | AnchoredOverlay pairs `open` with `onOpen`/`onClose` instead of `onOpenChange`. | A reviewer decides whether each difference is intended
+Announce | PASS | Shared props on Announce match the naming guide and other components.
+AriaAlert | PASS | Shared props on AriaAlert match the naming guide and other components.
+AriaStatus | PASS | Shared props on AriaStatus match the naming guide and other components.
+Autocomplete | GAP | Autocomplete.Input.variant uses size values (small, medium, large).
+Avatar | PASS | Shared props on Avatar match the naming guide and other components.
+AvatarStack | PASS | Shared props on AvatarStack match the naming guide and other components.
+Banner | PASS | Shared props on Banner match the naming guide and other components.
+BaseStyles | NOT RUN (no component folder of that name)
+Blankslate | PASS | Shared props on Blankslate match the naming guide and other components.
+BranchName | PASS | Shared props on BranchName match the naming guide and other components.
+Breadcrumbs | PASS | Shared props on Breadcrumbs match the naming guide and other components.
+Button | PASS | Shared props on Button match the naming guide and other components.
+ButtonBase | PASS | Shared props on ButtonBase match the naming guide and other components.
+ButtonGroup | PASS | Shared props on ButtonGroup match the naming guide and other components.
+Card | PASS | Shared props on Card match the naming guide and other components.
+Checkbox | PASS | Shared props on Checkbox match the naming guide and other components.
+CheckboxGroup | PASS | Shared props on CheckboxGroup match the naming guide and other components.
+CircleBadge | GAP | CircleBadge.variant uses size values (small, medium, large).
+ConfirmationDialog | PASS | Shared props on ConfirmationDialog match the naming guide and other components.
+CounterLabel | PASS | Shared props on CounterLabel match the naming guide and other components.
+DataTable | PASS | Shared props on DataTable match the naming guide and other components.
+Details | PASS | Shared props on Details match the naming guide and other components.
+Dialog | PASS | Shared props on Dialog match the naming guide and other components.
+DragHandle | PASS | Shared props on DragHandle match the naming guide and other components.
+FeatureFlags | PASS | Shared props on FeatureFlags match the naming guide and other components.
+FilteredActionList | GAP | FilteredActionList.Input.variant uses size values (small, medium, large).
+Flash | PASS | Shared props on Flash match the naming guide and other components.
+FormControl | PASS | Shared props on FormControl match the naming guide and other components.
+Header | PASS | Shared props on Header match the naming guide and other components.
+Heading | GAP | Heading.variant uses size values (large, medium, small).
+Hidden | PASS | Shared props on Hidden match the naming guide and other components.
+IconButton | PASS | Shared props on IconButton match the naming guide and other components.
+InlineMessage | PASS | Shared props on InlineMessage match the naming guide and other components.
+IssueLabel | PASS | Shared props on IssueLabel match the naming guide and other components.
+KeybindingHint | GAP | KeybindingHint.size uses 'normal' outside the size scale.
+Label | PASS | Shared props on Label match the naming guide and other components.
+LabelGroup | PASS | Shared props on LabelGroup match the naming guide and other components.
+Link | PASS | Shared props on Link match the naming guide and other components.
+LinkButton | PASS | Shared props on LinkButton match the naming guide and other components.
+NavList | PASS | Shared props on NavList match the naming guide and other components.
+Octicon | GAP | Octicon.size defaults to '16' instead of 'medium'.
+Overlay | PASS | Shared props on Overlay match the naming guide and other components.
+PageHeader | GAP | PageHeader.TitleArea.variant uses size values (medium, large, medium, large).
+PageLayout | PASS | Shared props on PageLayout match the naming guide and other components.
+Pagehead | PASS | Shared props on Pagehead match the naming guide and other components.
+Pagination | PASS | Shared props on Pagination match the naming guide and other components.
+Popover | PASS | Shared props on Popover match the naming guide and other components.
+Portal | PASS | Shared props on Portal match the naming guide and other components.
+ProgressBar | PASS | Shared props on ProgressBar match the naming guide and other components.
+Radio | PASS | Shared props on Radio match the naming guide and other components.
+RadioGroup | PASS | Shared props on RadioGroup match the naming guide and other components.
+RelativeTime | PASS | Shared props on RelativeTime match the naming guide and other components.
+ScrollableRegion | PASS | Shared props on ScrollableRegion match the naming guide and other components.
+SegmentedControl | PASS | Shared props on SegmentedControl match the naming guide and other components.
+Select | GAP | Select.isInputFocused uses an `is` prefix for state.
+SelectPanel.Root | PASS | Shared props on SelectPanel.Root match the naming guide and other components.
+SelectPanel | GAP | SelectPanel.Title.variant uses size values (large, medium, small), SelectPanel.SearchInput.variant uses size values (small, medium, large), SelectPanel.Loading.size uses 'inline', 'full' outside the size scale, SelectPanel.Message.size uses 'full', 'inline' outside the size scale.
+SideNav | NOT RUN (no component folder of that name)
+SkeletonAvatar | PASS | Shared props on SkeletonAvatar match the naming guide and other components.
+SkeletonBox | PASS | Shared props on SkeletonBox match the naming guide and other components.
+SkeletonText | GAP | SkeletonText.size uses 'display', 'titleLarge', 'titleMedium', 'titleSmall', 'bodyLarge', 'bodyMedium', 'bodySmall', 'subtitle' outside the size scale.
+Spinner | PASS | Shared props on Spinner match the naming guide and other components.
+SplitPageLayout | PASS | Shared props on SplitPageLayout match the naming guide and other components.
+Stack | PASS | Shared props on Stack match the naming guide and other components.
+StateLabel | GAP | StateLabel.variant uses size values (small).
+SubNav | PASS | Shared props on SubNav match the naming guide and other components.
+TabNav | PASS | Shared props on TabNav match the naming guide and other components.
+Tabs | PASS | Shared props on Tabs match the naming guide and other components.
+Text | PASS | Shared props on Text match the naming guide and other components.
+TextInput | GAP | TextInput.variant uses size values (small, medium, large).
+TextInputWithTokens | GAP | TextInputWithTokens.size defaults to 'xlarge' instead of 'medium', TextInputWithTokens.variant uses size values (small, medium, large).
+Textarea | PASS | Shared props on Textarea match the naming guide and other components.
+ThemeProvider | NOT RUN (no component folder of that name)
+Timeline | PASS | Shared props on Timeline match the naming guide and other components.
+ToggleSwitch | PASS | Shared props on ToggleSwitch match the naming guide and other components.
+Token | GAP | Token.isSelected uses an `is` prefix for state.
+Tooltip | PASS | Shared props on Tooltip match the naming guide and other components.
+TopicTag | PASS | Shared props on TopicTag match the naming guide and other components.
+TreeView | UNRESOLVED | TreeView.Item.expanded is `boolean | null`; other components use `boolean`. | A reviewer decides whether each difference is intended
+Truncate | PASS | Shared props on Truncate match the naming guide and other components.
+UnderlineNav | PASS | Shared props on UnderlineNav match the naming guide and other components.
+UnderlinePanels | PASS | Shared props on UnderlinePanels match the naming guide and other components.
+VisuallyHidden | PASS | Shared props on VisuallyHidden match the naming guide and other components.

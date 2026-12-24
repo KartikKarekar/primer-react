@@ -1,14 +1,15 @@
 import {figma} from '@figma/code-connect'
 import {IconButton} from '.'
 import type {VariantType} from './types'
-import type React from 'react'
+// Figma can't tell Code Connect which icon is used, because the icons come from a
+// library we can't publish mappings to. The developer has to replace this one.
+import {QuestionIcon as YourIcon} from '@primer/octicons-react'
 
 figma.connect(
   IconButton,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=30468-5843&t=eGzObFz2btFEDDNj-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30468-5843',
   {
     props: {
-      icon: figma.instance('icon').getProps<{name: string; fn: React.FC}>(),
       variant: figma.enum<VariantType>('variant', {
         primary: 'primary',
         secondary: 'default',
@@ -21,9 +22,20 @@ figma.connect(
         large: 'large',
       }),
       ariaLabel: figma.string('aria-label'),
+      disabled: figma.enum('state', {disabled: true}),
+      loading: figma.enum('state', {loading: true}),
+      inactive: figma.enum('state', {inactive: true}),
     },
-    example: ({icon, ariaLabel, variant, size}) => (
-      <IconButton variant={variant} icon={icon.fn} aria-label={ariaLabel} size={size} />
+    example: ({ariaLabel, variant, size, disabled, loading, inactive}) => (
+      <IconButton
+        variant={variant}
+        icon={YourIcon}
+        aria-label={ariaLabel}
+        size={size}
+        disabled={disabled}
+        loading={loading}
+        inactive={inactive}
+      />
     ),
   },
 )

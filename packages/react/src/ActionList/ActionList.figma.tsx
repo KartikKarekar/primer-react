@@ -1,111 +1,110 @@
-import {ActionList as ActionListComponent} from '.'
+// Each example is a fragment that Code Connect places inside an ActionList.Item
+/* eslint eslint-comments/no-use: off */
+/* eslint-disable primer-react/direct-slot-children */
+// Figma can't tell Code Connect which icon is used, because the icons come from a
+// library we can't publish mappings to. The developer has to replace this one.
+import {QuestionIcon as YourIcon} from '@primer/octicons-react'
+import {ActionList} from '.'
 import figma from '@figma/code-connect'
 
 figma.connect(
-  ActionListComponent,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=39883-5896&t=HMGAnO63EZZSdkly-4',
+  ActionList,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=39883-5896',
   {
     props: {
       children: figma.children('*'),
       selectionVariant: figma.enum('selectionVariant', {
         single: 'single',
+        radio: 'radio',
         multiple: 'multiple',
         none: undefined,
       }),
     },
-    example: ({children, selectionVariant}) => (
-      <ActionListComponent selectionVariant={selectionVariant}>{children}</ActionListComponent>
-    ),
+    example: ({children, selectionVariant}) => <ActionList selectionVariant={selectionVariant}>{children}</ActionList>,
   },
 )
 
 figma.connect(
-  ActionListComponent.Divider,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=6-38843&t=m8uYul4RVKTAkjzl-4',
+  ActionList.Divider,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=6-38843',
   {
     props: {},
-    example: () => <ActionListComponent.Divider />,
+    example: () => <ActionList.Divider />,
   },
 )
 
 figma.connect(
-  ActionListComponent.LeadingVisual,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15039-46399&t=YefUJRQj0NNo9Plz-4',
+  ActionList.LeadingVisual,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15039-46399',
   {
     props: {
       child: figma.children('*'),
     },
-    example: ({child}) => <ActionListComponent.LeadingVisual>{child}</ActionListComponent.LeadingVisual>,
+    example: ({child}) => <ActionList.LeadingVisual>{child}</ActionList.LeadingVisual>,
   },
 )
 
 figma.connect(
-  ActionListComponent.LeadingVisual,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15039-46400&t=YefUJRQj0NNo9Plz-4',
+  ActionList.LeadingVisual,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15039-46400',
   {
     props: {
       child: figma.children('*'),
     },
-    example: ({child}) => <ActionListComponent.LeadingVisual>{child}</ActionListComponent.LeadingVisual>,
+    example: ({child}) => <ActionList.LeadingVisual>{child}</ActionList.LeadingVisual>,
   },
 )
 
 figma.connect(
-  ActionListComponent.LeadingVisual,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=23595-96989&t=YefUJRQj0NNo9Plz-4',
+  ActionList.LeadingVisual,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=23595-96989',
   {
     example: () => (
-      <ActionListComponent.LeadingVisual>
+      <ActionList.LeadingVisual>
         <div
           style={{borderRadius: 'var(--borderRadius-full)', display: 'inline-block', height: '10px', width: '10px'}}
         ></div>
-      </ActionListComponent.LeadingVisual>
+      </ActionList.LeadingVisual>
     ),
   },
 )
 
 figma.connect(
-  ActionListComponent.TrailingAction,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15096-46632&m=dev',
+  ActionList.TrailingAction,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15096-46632',
   {
     props: {
       child: figma.children('*'),
     },
-    example: ({child}) => (
-      <ActionListComponent.TrailingAction label="Trailing Action">{child}</ActionListComponent.TrailingAction>
-    ),
+    example: ({child}) => <ActionList.TrailingAction label="Trailing Action">{child}</ActionList.TrailingAction>,
   },
 )
 
 figma.connect(
-  ActionListComponent.TrailingAction,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15096-52769&t=YefUJRQj0NNo9Plz-4',
+  ActionList.TrailingAction,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15096-52769',
   {
     props: {
       child: figma.children('*'),
     },
-    example: ({child}) => (
-      <ActionListComponent.TrailingAction label="Trailing Action">{child}</ActionListComponent.TrailingAction>
-    ),
+    example: ({child}) => <ActionList.TrailingAction label="Trailing Action">{child}</ActionList.TrailingAction>,
   },
 )
 
 figma.connect(
-  ActionListComponent.TrailingAction,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15096-46633&t=YefUJRQj0NNo9Plz-4',
+  ActionList.TrailingAction,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15096-46633',
   {
     props: {
       text: figma.textContent('Trailing text'),
     },
-    example: ({text}) => (
-      <ActionListComponent.TrailingAction label="Trailing Action">{text}</ActionListComponent.TrailingAction>
-    ),
+    example: ({text}) => <ActionList.TrailingAction label="Trailing Action">{text}</ActionList.TrailingAction>,
   },
 )
 
 figma.connect(
-  ActionListComponent.GroupHeading,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=6-38837&m=dev',
+  ActionList.GroupHeading,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=6-38837',
   {
     props: {
       variant: figma.enum('variant', {
@@ -114,15 +113,13 @@ figma.connect(
       }),
       title: figma.string('title'),
     },
-    example: ({variant, title}) => (
-      <ActionListComponent.GroupHeading variant={variant}>{title}</ActionListComponent.GroupHeading>
-    ),
+    example: ({variant, title}) => <ActionList.GroupHeading variant={variant}>{title}</ActionList.GroupHeading>,
   },
 )
 
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15096-47245&m=dev',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15096-47245',
   {
     props: {
       text: figma.children('label and description'),
@@ -131,18 +128,18 @@ figma.connect(
       trailingVisual: figma.instance('trailingVisual'),
     },
     example: ({text, selected, leadingVisual, trailingVisual}) => (
-      <ActionListComponent.Item variant="default" selected={selected}>
+      <ActionList.Item variant="default" selected={selected}>
         {leadingVisual}
         {text}
         {trailingVisual}
-      </ActionListComponent.Item>
+      </ActionList.Item>
     ),
   },
 )
 
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=29564-68229&m=dev',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=29564-68229',
   {
     props: {
       text: figma.children('label and description'),
@@ -151,18 +148,18 @@ figma.connect(
       trailingVisual: figma.instance('trailingVisual'),
     },
     example: ({text, selected, leadingVisual, trailingVisual}) => (
-      <ActionListComponent.Item variant="default" disabled selected={selected}>
+      <ActionList.Item variant="default" disabled selected={selected}>
         {leadingVisual}
         {text}
         {trailingVisual}
-      </ActionListComponent.Item>
+      </ActionList.Item>
     ),
   },
 )
 
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=30051-5381&m=dev',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30051-5381',
   {
     props: {
       text: figma.children('label and description'),
@@ -171,36 +168,36 @@ figma.connect(
       trailingVisual: figma.instance('trailingVisual'),
     },
     example: ({text, selected, leadingVisual, trailingVisual}) => (
-      <ActionListComponent.Item variant="default" loading selected={selected}>
+      <ActionList.Item variant="default" loading selected={selected}>
         {leadingVisual}
         {text}
         {trailingVisual}
-      </ActionListComponent.Item>
+      </ActionList.Item>
     ),
   },
 )
 
 /** DANGER ITEM */
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15614-56205&m=dev',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15614-56205',
   {
     props: {
       text: figma.children('label and description'),
       leadingVisual: figma.children('leadingVisualIcon'),
     },
     example: ({text, leadingVisual}) => (
-      <ActionListComponent.Item variant="danger">
+      <ActionList.Item variant="danger">
         {leadingVisual}
         {text}
-      </ActionListComponent.Item>
+      </ActionList.Item>
     ),
   },
 )
 /** Single Select ITEM */
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15614-56202&m=dev',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15614-56202',
   {
     props: {
       size: figma.enum('size', {
@@ -214,66 +211,87 @@ figma.connect(
       leadingVisual: figma.children('leadingVisual'),
     },
     example: ({text, selected, currentSelection, leadingVisual}) => (
-      <ActionListComponent.Item selected={selected} active={currentSelection}>
+      <ActionList.Item selected={selected} active={currentSelection}>
         {leadingVisual}
         {text}
-      </ActionListComponent.Item>
+      </ActionList.Item>
     ),
   },
 )
 
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=29564-70674&m=dev',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=29564-70674',
   {
     props: {
       size: figma.enum('size', {
-        small: 'small',
+        'small (default)': 'small',
         medium: 'medium',
         large: 'large',
       }),
       selected: figma.boolean('selected?'),
       currentSelection: figma.boolean('currentSelection'),
       text: figma.children('label and description'),
-      leadingVisual: figma.children('leadingVisual'),
+      leadingVisual: figma.children('leadingVisual/avatar'),
     },
     example: ({text, selected, currentSelection, leadingVisual}) => (
-      <ActionListComponent.Item selected={selected} active={currentSelection} disabled>
+      <ActionList.Item selected={selected} active={currentSelection} disabled>
         {leadingVisual}
         {text}
-      </ActionListComponent.Item>
+      </ActionList.Item>
     ),
   },
 )
 
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=30051-4912&m=dev',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30051-4912',
   {
     props: {
       size: figma.enum('size', {
-        small: 'small',
+        'small (default)': 'small',
         medium: 'medium',
         large: 'large',
       }),
       selected: figma.boolean('selected?'),
       currentSelection: figma.boolean('currentSelection'),
       text: figma.children('label and description'),
-      leadingVisual: figma.children('leadingVisual'),
+      leadingVisual: figma.children('leadingVisual/avatar'),
     },
     example: ({text, selected, currentSelection, leadingVisual}) => (
-      <ActionListComponent.Item selected={selected} active={currentSelection} loading>
+      <ActionList.Item selected={selected} active={currentSelection} loading>
         {leadingVisual}
         {text}
-      </ActionListComponent.Item>
+      </ActionList.Item>
+    ),
+  },
+)
+
+/** Radio Select ITEM */
+figma.connect(
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=7956-101243',
+  {
+    props: {
+      selected: figma.boolean('selected?'),
+      currentSelection: figma.boolean('currentSelection'),
+      disabled: figma.enum('state', {disabled: true}),
+      text: figma.children('label and description'),
+      leadingVisual: figma.children('leadingVisual'),
+    },
+    example: ({text, selected, currentSelection, disabled, leadingVisual}) => (
+      <ActionList.Item selected={selected} active={currentSelection} disabled={disabled}>
+        {leadingVisual}
+        {text}
+      </ActionList.Item>
     ),
   },
 )
 
 /** Multi Select ITEM */
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15614-56203&t=HMGAnO63EZZSdkly-4',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15614-56203',
   {
     props: {
       text: figma.children('label and description'),
@@ -282,17 +300,17 @@ figma.connect(
       trailingVisual: figma.instance('trailingVisual'),
     },
     example: ({text, selected, leadingVisual, trailingVisual}) => (
-      <ActionListComponent.Item selected={selected}>
+      <ActionList.Item selected={selected}>
         {leadingVisual}
         {text}
         {trailingVisual}
-      </ActionListComponent.Item>
+      </ActionList.Item>
     ),
   },
 )
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=29564-70145&t=HMGAnO63EZZSdkly-4',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=29564-70145',
   {
     props: {
       text: figma.children('label and description'),
@@ -301,17 +319,17 @@ figma.connect(
       trailingVisual: figma.instance('trailingVisual'),
     },
     example: ({text, selected, leadingVisual, trailingVisual}) => (
-      <ActionListComponent.Item selected={selected} disabled>
+      <ActionList.Item selected={selected} disabled>
         {leadingVisual}
         {text}
         {trailingVisual}
-      </ActionListComponent.Item>
+      </ActionList.Item>
     ),
   },
 )
 figma.connect(
-  ActionListComponent.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=30051-5141&m=dev',
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30051-5141',
   {
     props: {
       text: figma.children('label and description'),
@@ -320,11 +338,55 @@ figma.connect(
       trailingVisual: figma.instance('trailingVisual'),
     },
     example: ({text, selected, leadingVisual, trailingVisual}) => (
-      <ActionListComponent.Item selected={selected} loading>
+      <ActionList.Item selected={selected} loading>
         {leadingVisual}
         {text}
         {trailingVisual}
-      </ActionListComponent.Item>
+      </ActionList.Item>
+    ),
+  },
+)
+
+/** ITEM with a button at the end */
+figma.connect(
+  ActionList.TrailingAction,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15834-63080',
+  {
+    props: {
+      disabled: figma.enum('state', {disabled: true}),
+    },
+    // Figma has no label for this button, so the developer has to write one, and pick the icon
+    example: ({disabled}) => (
+      <ActionList.TrailingAction as="button" label="Describe the action" icon={YourIcon} disabled={disabled} />
+    ),
+  },
+)
+
+figma.connect(
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15836-62021',
+  {
+    props: {
+      text: figma.instance('description'),
+      active: figma.boolean('currentSelection'),
+      disabled: figma.enum('state', {disabled: true}),
+      leadingVisual: figma.boolean('leadingVisual?', {
+        true: figma.instance('leadingVisual'),
+        false: undefined,
+      }),
+      trailingVisual: figma.boolean('trailingVisual?', {
+        true: figma.instance('trailingVisual'),
+        false: undefined,
+      }),
+      trailingAction: figma.children('ActionList/ActionButton'),
+    },
+    example: ({text, active, disabled, leadingVisual, trailingVisual, trailingAction}) => (
+      <ActionList.Item active={active} disabled={disabled}>
+        {leadingVisual}
+        {text}
+        {trailingVisual}
+        {trailingAction}
+      </ActionList.Item>
     ),
   },
 )

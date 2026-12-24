@@ -1,0 +1,51 @@
+{
+  "name": "Primer design system",
+  "root": "..",
+  "sources": [
+    {
+      "category": "values",
+      "description": "Principles and expected behavior",
+      "include": ["contributor-docs/principles.md", ".github/CODE_OF_CONDUCT.md"]
+    },
+    {
+      "category": "policy",
+      "description": "Rules for security reports and contributions",
+      "include": [".github/SECURITY.md", "contributor-docs/CONTRIBUTING.md"]
+    },
+    {
+      "category": "governance",
+      "description": "Decision records, versioning, deprecation and agreed naming",
+      "include": [
+        "contributor-docs/adrs/adr-*.md",
+        "contributor-docs/versioning.md",
+        "contributor-docs/deprecating-components.md",
+        "ds-inspection/WORD-LIST.md",
+        "ds-inspection/accepted-differences.json",
+        "ds-inspection/known-figma-gaps.json"
+      ],
+      "exclude": ["contributor-docs/adrs/adr-000-template.md"]
+    },
+    {
+      "category": "component",
+      "description": "One document for each Primer React component",
+      "include": ["ds-inspection/component-docs/**/*.md"],
+      "exclude": ["ds-inspection/component-docs/README.md"]
+    },
+    {
+      "category": "guide",
+      "description": "How to write, style and test components",
+      "include": ["contributor-docs/*.md"]
+    },
+    {
+      "category": "inspection",
+      "description": "Dated inspection reports and work orders",
+      "snapshot": true,
+      "include": [
+        "ds-inspection/GARAGE.md",
+        "ds-inspection/docs-corrections.md",
+        "ds-inspection/reports/*.md",
+        "ds-inspection/work-orders/*.md"
+      ]
+    }
+  ]
+}

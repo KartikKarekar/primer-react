@@ -1,23 +1,27 @@
 import figma from '@figma/code-connect'
-import {InlineMessage} from './InlineMessage'
+import {InlineMessage} from '../experimental'
 
-figma.connect(InlineMessage, 'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=32109-348&m=dev', {
-  props: {
-    variant: figma.enum('variant', {
-      success: 'success',
-      warning: 'warning',
-      critical: 'critical',
-      unavailable: 'unavailable',
-    }),
-    size: figma.enum('size', {
-      small: 'small',
-      medium: 'medium',
-    }),
-    text: figma.string('text'),
+figma.connect(
+  InlineMessage,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=32109-348',
+  {
+    props: {
+      variant: figma.enum('variant', {
+        success: 'success',
+        warning: 'warning',
+        critical: 'critical',
+        unavailable: 'unavailable',
+      }),
+      size: figma.enum('size', {
+        small: 'small',
+        medium: 'medium',
+      }),
+      text: figma.string('text'),
+    },
+    example: ({size, variant, text}) => (
+      <InlineMessage size={size} variant={variant}>
+        {text}
+      </InlineMessage>
+    ),
   },
-  example: ({size, variant, text}) => (
-    <InlineMessage size={size} variant={variant}>
-      {text}
-    </InlineMessage>
-  ),
-})
+)

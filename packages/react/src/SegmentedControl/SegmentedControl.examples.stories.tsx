@@ -9,13 +9,13 @@ const meta = preview.meta({
 
 export const WithDisabledButtons = meta.story(() => (
   <SegmentedControl aria-label="File view">
-    <SegmentedControl.Button defaultSelected aria-label={'Preview'} leadingIcon={EyeIcon} disabled>
+    <SegmentedControl.Button defaultSelected aria-label={'Preview'} leadingVisual={EyeIcon} disabled>
       Preview
     </SegmentedControl.Button>
-    <SegmentedControl.Button aria-label={'Raw'} leadingIcon={FileCodeIcon}>
+    <SegmentedControl.Button aria-label={'Raw'} leadingVisual={FileCodeIcon}>
       Raw
     </SegmentedControl.Button>
-    <SegmentedControl.Button aria-label={'Blame'} leadingIcon={PeopleIcon} aria-disabled={true}>
+    <SegmentedControl.Button aria-label={'Blame'} leadingVisual={PeopleIcon} aria-disabled={true}>
       Blame
     </SegmentedControl.Button>
   </SegmentedControl>

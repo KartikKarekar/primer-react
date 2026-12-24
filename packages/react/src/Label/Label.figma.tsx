@@ -1,7 +1,7 @@
-import Label from '.'
+import {Label} from '..'
 import figma from '@figma/code-connect'
 
-figma.connect(Label, 'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=18959-65008&m=dev', {
+figma.connect(Label, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=18959-65008', {
   props: {
     text: figma.textContent('Label'),
     size: figma.enum('size', {

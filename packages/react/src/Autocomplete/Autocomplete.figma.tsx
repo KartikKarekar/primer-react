@@ -1,12 +1,11 @@
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-nocheck
-import Autocomplete from '.'
-import FormControl from '../FormControl'
+import {Autocomplete, FormControl} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(
   Autocomplete,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=35998-101114&t=YpDA3JEwnEs85tYu-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=35998-101114',
   {
     props: {
       TextInput: figma.children('Autocomplete.Input'),
@@ -29,7 +28,7 @@ figma.connect(
 
 figma.connect(
   Autocomplete.Input,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=35998-100935&t=YpDA3JEwnEs85tYu-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=35998-100935',
   {
     props: {
       input: figma.nestedProps('TextInput', {
@@ -56,7 +55,7 @@ figma.connect(
         }),
         disabled: figma.enum('state', {disabled: true}),
         inset: figma.boolean('inset?'),
-        validation: figma.children('Form.Validation'),
+        validation: figma.children('FormControl.Validation'),
       }),
       textInput: figma.nestedProps('Text Input', {
         label: figma.textContent('Label'),

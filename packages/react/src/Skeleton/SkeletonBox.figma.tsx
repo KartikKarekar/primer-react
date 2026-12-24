@@ -3,7 +3,7 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   SkeletonBox,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=36445-82&t=yGFSCgMOJ0ItJpsF-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=36445-82',
   {
     // @ts-ignore: needs comment for figma code connect
     example: () => <SkeletonBox height={/* set height */} width={/* set height */} />,
