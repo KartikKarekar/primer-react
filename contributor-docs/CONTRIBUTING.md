@@ -221,6 +221,8 @@ npm run test:type-check
 
 - [Primer Components Philosophy](https://primer.style/guides/react/philosophy)
 - [Primer Components Core Concepts](https://primer.style/guides/react/core-concepts)
+- [Naming props](../.agents/skills/style-guide/docs/component-prop-naming.md)
+- [Shared word list for Figma, code and docs](../ds-inspection/WORD-LIST.md)
 - [Authoring CSS](./authoring-css.md)
 
 ## Writing documentation
