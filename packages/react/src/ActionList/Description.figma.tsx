@@ -1,9 +1,12 @@
-import {ActionList as ActionListComponent} from '.'
+// Each example is a fragment that Code Connect places inside an ActionList.Item
+/* eslint eslint-comments/no-use: off */
+/* eslint-disable primer-react/direct-slot-children */
+import {ActionList} from '.'
 import figma from '@figma/code-connect'
 
 figma.connect(
-  ActionListComponent.Description,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15039-46267&m=dev',
+  ActionList.Description,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15039-46267',
   {
     props: {
       label: figma.textContent('label'),
@@ -13,8 +16,8 @@ figma.connect(
 )
 
 figma.connect(
-  ActionListComponent.Description,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15021-46365&m=dev',
+  ActionList.Description,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15021-46365',
   {
     props: {
       label: figma.textContent('label'),
@@ -23,15 +26,15 @@ figma.connect(
     example: ({label, description}) => (
       <>
         {label}
-        <ActionListComponent.Description variant="block">{description}</ActionListComponent.Description>
+        <ActionList.Description variant="block">{description}</ActionList.Description>
       </>
     ),
   },
 )
 
 figma.connect(
-  ActionListComponent.Description,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=28656-141637&m=dev',
+  ActionList.Description,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=28656-141637',
   {
     props: {
       label: figma.textContent('label'),
@@ -40,7 +43,7 @@ figma.connect(
     example: ({label, description}) => (
       <>
         {label}
-        <ActionListComponent.Description>{description}</ActionListComponent.Description>
+        <ActionList.Description>{description}</ActionList.Description>
       </>
     ),
   },
@@ -49,8 +52,8 @@ figma.connect(
 /** DANGER VARIANT **/
 
 figma.connect(
-  ActionListComponent.Description,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15114-48250&m=dev',
+  ActionList.Description,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15114-48250',
   {
     props: {
       label: figma.textContent('label'),
@@ -60,8 +63,8 @@ figma.connect(
 )
 
 figma.connect(
-  ActionListComponent.Description,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15114-48249&m=dev',
+  ActionList.Description,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15114-48249',
   {
     props: {
       label: figma.textContent('label'),
@@ -70,15 +73,15 @@ figma.connect(
     example: ({label, description}) => (
       <>
         {label}
-        <ActionListComponent.Description variant="block">{description}</ActionListComponent.Description>
+        <ActionList.Description variant="block">{description}</ActionList.Description>
       </>
     ),
   },
 )
 
 figma.connect(
-  ActionListComponent.Description,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=28656-142729&m=dev',
+  ActionList.Description,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=28656-142729',
   {
     props: {
       label: figma.textContent('label'),
@@ -87,7 +90,7 @@ figma.connect(
     example: ({label, description}) => (
       <>
         {label}
-        <ActionListComponent.Description>{description}</ActionListComponent.Description>
+        <ActionList.Description>{description}</ActionList.Description>
       </>
     ),
   },

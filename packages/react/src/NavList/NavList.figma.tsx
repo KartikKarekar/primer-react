@@ -3,7 +3,7 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   NavList,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=16716-62541&t=m8uYul4RVKTAkjzl-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=16716-62541',
   {
     props: {
       children: figma.children('*'),
@@ -14,7 +14,7 @@ figma.connect(
 
 figma.connect(
   NavList.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40009-6314&t=3Scp7X8EXitkqgLF-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40009-6314',
   {
     props: {
       actionList: figma.nestedProps('label and description', {
@@ -27,20 +27,18 @@ figma.connect(
 /** Subitem **/
 figma.connect(
   NavList.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15175-71561&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15175-71561',
   {
     props: {
-      actionList: figma.nestedProps('label and description', {
-        text: figma.textContent('label'),
-      }),
+      text: figma.textContent('Action list item'),
     },
-    example: ({actionList}) => <NavList.Item href="#">{actionList.text}</NavList.Item>,
+    example: ({text}) => <NavList.Item href="#">{text}</NavList.Item>,
   },
 )
 /** Collapsible item **/
 figma.connect(
   NavList.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=16716-62586&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=16716-62586',
   {
     props: {
       actionList: figma.nestedProps('label and description', {
@@ -59,7 +57,7 @@ figma.connect(
 
 figma.connect(
   NavList.GroupHeading,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40065-84253&t=3Scp7X8EXitkqgLF-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40065-84253',
   {
     props: {
       actionList: figma.nestedProps('ActionList.GroupHeading', {
@@ -72,7 +70,7 @@ figma.connect(
 
 figma.connect(
   NavList.Divider,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40065-83912&t=3Scp7X8EXitkqgLF-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40065-83912',
   {
     props: {},
     example: () => <NavList.Divider />,
