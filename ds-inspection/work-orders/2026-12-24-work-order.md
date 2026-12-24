@@ -8,7 +8,7 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 
 ### 1. Agree on a shared word list
 - **Evidence:** [verified] secondary/default, warning/attention, pressed/active; danger, critical and error follow a pattern that no page explains as a whole
-- **Started 2026-12-24:** `WORD-LIST.md` covers secondary/default (accepted) and danger, critical and error. Still open: warning/attention and pressed/active
+- **Started 2026-12-24:** `WORD-LIST.md` covers secondary/default (accepted), danger, critical and error, warning/attention (keep both), and pressed/active/current
 - **First move:** write one page that lists each idea, the word to use, and where a different word is deliberate
 - **Needs a decision:** which word wins in each group
 - **Done when:** the page exists and is linked from the contributor docs · **Effort:** S
@@ -27,12 +27,13 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 - **Done 2026-12-24:** Banner's seven properties renamed to match the code (`Icon` is now `leadingVisual`, `Small` is now `narrow?`), plus 15 captions. All 36 placed copies kept their settings. `Banner.figma.tsx` updated and pointed to this file. `dismissible?` / `onDismiss` accepted on the word list. Restore point: "Before renaming Banner properties"
 - **Done 2026-12-24:** six centered Dialog sizes renamed so each name means the same width as in code, and position `full` is now `fullscreen`. All 20 placed copies unchanged. `Dialog.figma.tsx` now passes `width`. Restore point: "Before renaming Dialog sizes and fullscreen"
 - **Still to do by hand:** seven stickers in the Dialog page's guide show the old names. They use SF Mono, which Figma's server doesn't have
-- **Next move:** the capitalised properties on other components
+- **Done 2026-12-24:** state `active` is now `pressed` on ToggleSwitch (8 variants, 2 captions) and NavList's sub-item (1), and `current` on TreeView's parts (3). `TreeViewItem.figma.tsx` updated and pointed to this file. Restore point: "Before renaming active to pressed and current"
+- **Next move:** the capitalised properties on other components, and SelectPanel's message `type`, which is `variant` in code
 - **Careful:** Code Connect looks properties up by name. Change its files in the same pass, and save a version in Figma first
 - **Done when:** the five traced components agree in all three places, or the difference is on the word list · **Effort:** M
 
 ### 4. Correct the docs
-- **Evidence:** [verified] "secondary" in the Button guidelines; two pages teaching deprecated props; Dismissible and Dismissable; Banner's `error` in the prop guide; five token examples that don't exist
+- **Evidence:** [verified] "secondary" in the Button guidelines; two pages teaching deprecated props; Dismissible and Dismissable; Banner's `error` in the prop guide; `fg.warning` on the degraded experiences page; five token examples that don't exist
 - **Done when:** every prop, value and token named on those pages exists and is current · **Effort:** S
 
 ### 5. Rename the remaining props that break the guide

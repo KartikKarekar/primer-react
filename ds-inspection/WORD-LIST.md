@@ -32,10 +32,28 @@ These match across Figma and code. Each has its own job.
 
 SelectPanel messages use `error`, not `critical`, in both Figma and code. Don't use `invalid`; it was renamed to `error` in Figma on 2026-12-24.
 
-## Not decided yet
+## Warning and attention
 
-- `warning` (Banner, InlineMessage) and `attention` (Label, color tokens)
-- `pressed` (Figma) and `active` (color tokens)
+Decided 2026-12-24: keep both. **Messages say `warning`, colors say `attention`.** It is the same split as `critical` and `danger`.
+
+| Word        | Use it for                                   | Example                                     |
+| :---------- | :------------------------------------------- | :------------------------------------------ |
+| `warning`   | A message about a possible problem           | Banner, InlineMessage, SelectPanel messages |
+| `attention` | The yellow color, and things colored with it | `fgColor-attention`, Label, Timeline badge  |
+
+One token breaks the rule: `control-borderColor-warning` is a color. It has the same name in Figma and code, so only Primer's team can change it at the source.
+
+## Pressed, active and current
+
+Decided 2026-12-24: **in Figma, `pressed` is the press and `current` is where you are. `active` stays in tokens and CSS.**
+
+| Word      | Where                                                 | Meaning                       |
+| :-------- | :---------------------------------------------------- | :---------------------------- |
+| `pressed` | Figma states                                          | The moment someone presses it |
+| `active`  | Color tokens and CSS `:active`                        | The same moment               |
+| `current` | TreeView in Figma and code, `aria-current` in NavList | The item or page you are on   |
+
+ActionList's `active` prop in code is an exception: it means the current item. Renaming it would break products, so it is for Primer's team.
 
 ## Adding an accepted difference
 
