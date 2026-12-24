@@ -3,7 +3,7 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   PageHeader,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40002-2161&t=IXcS4U90x9HnYx6s-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40002-2161',
   {
     props: {
       // No matching props could be found for these Figma properties:
@@ -27,10 +27,10 @@ figma.connect(
 /* TITLE AREA */
 figma.connect(
   PageHeader.TitleArea,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=38380-2931&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=38380-2931',
   {
     props: {
-      variant: figma.enum('Title size', {
+      variant: figma.enum('titleSize', {
         subtitle: 'subtitle',
         medium: 'medium',
         large: 'large',
@@ -60,7 +60,7 @@ figma.connect(
 /* TITLE */
 figma.connect(
   PageHeader.Title,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=38380-2888&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=38380-2888',
   {
     props: {
       title: figma.string('title'),
@@ -72,7 +72,7 @@ figma.connect(
 /* Actions */
 figma.connect(
   PageHeader.Actions,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=39970-89643&t=fprKViURxkKXOe6Y-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=39970-89643',
   {
     props: {
       children: figma.children('*'),
@@ -84,7 +84,7 @@ figma.connect(
 /* Description */
 figma.connect(
   PageHeader.Description,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=38380-2894&t=IXcS4U90x9HnYx6s-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=38380-2894',
   {
     example: () => <PageHeader.Description>{/*...*/}</PageHeader.Description>,
   },
@@ -93,7 +93,7 @@ figma.connect(
 /* Navigation */
 figma.connect(
   PageHeader.Navigation,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=38380-2885&t=IXcS4U90x9HnYx6s-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=38380-2885',
   {
     props: {
       underlineNav: figma.nestedProps('UnderlineNav', {
@@ -107,7 +107,7 @@ figma.connect(
 /* LeadingAction */
 figma.connect(
   PageHeader.LeadingAction,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40102-162217&t=wRHARmXHLT2f3NjB-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40102-162217',
   {
     props: {
       children: figma.children('*'),
@@ -119,7 +119,7 @@ figma.connect(
 /* TrailingAction */
 figma.connect(
   PageHeader.TrailingAction,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40102-162780&t=wRHARmXHLT2f3NjB-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40102-162780',
   {
     props: {
       children: figma.children('*'),
@@ -131,7 +131,7 @@ figma.connect(
 /* LeadingVisual */
 figma.connect(
   PageHeader.LeadingVisual,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40102-163620&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40102-163620',
   {
     props: {
       children: figma.children('*'),
@@ -143,7 +143,7 @@ figma.connect(
 /* TrailingVisual */
 figma.connect(
   PageHeader.TrailingVisual,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40102-163412&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40102-163412',
   {
     props: {
       children: figma.children('*'),
@@ -155,7 +155,7 @@ figma.connect(
 /* ContextArea */
 figma.connect(
   PageHeader.ContextArea,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=38380-2874&t=wRHARmXHLT2f3NjB-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=38380-2874',
   {
     props: {
       children: figma.children('*'),
@@ -167,7 +167,7 @@ figma.connect(
 /* ContextAreaActions */
 figma.connect(
   PageHeader.ContextAreaActions,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=40102-164554&t=wRHARmXHLT2f3NjB-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40102-164554',
   {
     props: {
       children: figma.children('*'),

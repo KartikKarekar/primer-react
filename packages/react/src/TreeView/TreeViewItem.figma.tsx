@@ -22,7 +22,7 @@ figma.connect(
         }),
       }),
     },
-    variant: {Type: 'Parent'},
+    variant: {type: 'Parent'},
     example: ({item}) => (
       <TreeView.Item current={item.current} expanded={item.expanded} id="...">
         {item.leadingVisual}
@@ -53,7 +53,7 @@ figma.connect(
         }),
       }),
     },
-    variant: {Type: 'Item'},
+    variant: {type: 'Item'},
     example: ({item}) => (
       <TreeView.Item current={item.current} id="...">
         <TreeView.LeadingVisual>{item.leadingVisual}</TreeView.LeadingVisual>
