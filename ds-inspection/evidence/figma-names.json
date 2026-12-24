@@ -2015,6 +2015,43 @@
         "variant": "popover|modal (not implemented)"
       },
       "layers": {}
+    },
+    "15834:63080": {
+      "name": "ActionList/ActionButton",
+      "props": {
+        "icon": "INSTANCE_SWAP",
+        "size": "small|medium (default)|large",
+        "state": "rest (default)|focus|hover|pressed|disabled"
+      },
+      "layers": {
+        "Icon": {}
+      }
+    },
+    "15836:62021": {
+      "name": "ActionList.Item/TrailingActionButton",
+      "props": {
+        "trailingVisual": "INSTANCE_SWAP",
+        "description": "INSTANCE_SWAP",
+        "leadingVisual?": "BOOLEAN",
+        "trailingVisual?": "BOOLEAN",
+        "divider?": "BOOLEAN",
+        "leadingVisual": "INSTANCE_SWAP",
+        "currentSelection": "BOOLEAN",
+        "size": "small (default)|medium|large",
+        "state": "pressed|hover|rest|focus|focus-button|disabled"
+      },
+      "layers": {
+        "leadingVisual/avatar": {},
+        "ActionList/ActionButton": {
+          "icon": "INSTANCE_SWAP",
+          "size": "small|medium (default)|large",
+          "state": "rest (default)|focus|hover|pressed|disabled"
+        },
+        "label": {},
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        }
+      }
     }
   }
 }

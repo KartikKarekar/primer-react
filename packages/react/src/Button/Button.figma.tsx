@@ -13,12 +13,6 @@ const sharedProps = {
     start: 'start',
     center: 'center',
   }),
-  variant: figma.enum('variant', {
-    primary: 'primary',
-    secondary: 'default',
-    danger: 'danger',
-    invisible: 'invisible',
-  }),
   counter: figma.boolean('counter?', {
     true: figma.nestedProps('CounterLabel', {count: figma.textContent('text')}),
     false: {count: undefined},
@@ -32,7 +26,7 @@ const sharedProps = {
 figma.connect(Button, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30258-5582', {
   props: {
     ...sharedProps,
-    // LoadingButton has no link variant in Figma
+    // Not in sharedProps: LoadingButton has no link variant in Figma, and Code Connect ignores an override of a spread prop
     variant: figma.enum('variant', {
       primary: 'primary',
       secondary: 'default',
@@ -81,7 +75,15 @@ figma.connect(Button, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Prime
 
 // Figma has a separate LoadingButton component. In code, loading is a prop on Button.
 figma.connect(Button, 'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30094-1958', {
-  props: sharedProps,
+  props: {
+    ...sharedProps,
+    variant: figma.enum('variant', {
+      primary: 'primary',
+      secondary: 'default',
+      danger: 'danger',
+      invisible: 'invisible',
+    }),
+  },
   example: ({size, alignContent, trailingAction, counter, variant, label}) => (
     <Button
       loading

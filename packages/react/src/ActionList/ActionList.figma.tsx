@@ -1,6 +1,9 @@
 // Each example is a fragment that Code Connect places inside an ActionList.Item
 /* eslint eslint-comments/no-use: off */
 /* eslint-disable primer-react/direct-slot-children */
+// Figma can't tell Code Connect which icon is used, because the icons come from a
+// library we can't publish mappings to. The developer has to replace this one.
+import {QuestionIcon as YourIcon} from '@primer/octicons-react'
 import {ActionList} from '.'
 import figma from '@figma/code-connect'
 
@@ -339,6 +342,50 @@ figma.connect(
         {leadingVisual}
         {text}
         {trailingVisual}
+      </ActionList.Item>
+    ),
+  },
+)
+
+/** ITEM with a button at the end */
+figma.connect(
+  ActionList.TrailingAction,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15834-63080',
+  {
+    props: {
+      disabled: figma.enum('state', {disabled: true}),
+    },
+    // Figma has no label for this button, so the developer has to write one, and pick the icon
+    example: ({disabled}) => (
+      <ActionList.TrailingAction as="button" label="Describe the action" icon={YourIcon} disabled={disabled} />
+    ),
+  },
+)
+
+figma.connect(
+  ActionList.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15836-62021',
+  {
+    props: {
+      text: figma.instance('description'),
+      active: figma.boolean('currentSelection'),
+      disabled: figma.enum('state', {disabled: true}),
+      leadingVisual: figma.boolean('leadingVisual?', {
+        true: figma.instance('leadingVisual'),
+        false: undefined,
+      }),
+      trailingVisual: figma.boolean('trailingVisual?', {
+        true: figma.instance('trailingVisual'),
+        false: undefined,
+      }),
+      trailingAction: figma.children('ActionList/ActionButton'),
+    },
+    example: ({text, active, disabled, leadingVisual, trailingVisual, trailingAction}) => (
+      <ActionList.Item active={active} disabled={disabled}>
+        {leadingVisual}
+        {text}
+        {trailingVisual}
+        {trailingAction}
       </ActionList.Item>
     ),
   },

@@ -51,6 +51,8 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 
 - **Evidence:** the mappings are ready, but Figma shows none of them
 - **First move:** create a Figma access token, then follow `scripts/README.md`
+- **Done 2026-12-24:** the library and 125 mappings are published. Button (with `link`), LoadingButton, IconButton, ButtonGroup, Label, StateLabel and ActionList were read back from Figma and show their React code. Two list buttons were mapped for the first time: `ActionList/ActionButton` and `ActionList.Item/TrailingActionButton`
+- **Limit:** IconButton and `ActionList.TrailingAction` show `icon={YourIcon}`, because the icons come from a library this course can't publish mappings to. Developers have to pick the icon
 - **Done when:** a Button in Figma shows its React code · **Effort:** S
 
 ### 7. Relink instances of deleted components
