@@ -1,3 +1,4 @@
+/* globals figma */
 // Lists the property and layer names of the Figma components Code Connect links to.
 // Runs inside Figma (through the Figma connector or a plugin console), not in Node. It only reads.
 //
