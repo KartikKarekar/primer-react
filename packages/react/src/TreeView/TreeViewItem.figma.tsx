@@ -3,12 +3,12 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   TreeView,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=35020-46073&t=NJEhZBWKMz4wkvh0-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=35020-46073',
   {
     props: {
       item: figma.nestedProps('Type', {
         current: figma.enum('state', {
-          active: true,
+          current: true,
         }),
         expanded: figma.boolean('expanded'),
         label: figma.textContent('label'),
@@ -35,12 +35,12 @@ figma.connect(
 
 figma.connect(
   TreeView,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=35020-46073&t=NJEhZBWKMz4wkvh0-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=35020-46073',
   {
     props: {
       item: figma.nestedProps('Type', {
         current: figma.enum('state', {
-          active: true,
+          current: true,
         }),
         label: figma.textContent('label'),
         leadingVisual: figma.boolean('leadingVisual?', {
