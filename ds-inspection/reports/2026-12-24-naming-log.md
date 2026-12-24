@@ -78,7 +78,7 @@ Only Code Connect files (`*.figma.tsx`) in `packages/react/src`:
 
 ## Checks
 
-- `scripts/check-figma-names.mts` compares Code Connect values with the code. It found four bad values and now passes. It also checks 539 property and layer names against `evidence/figma-names.json`, a list saved from Figma. It found four older problems there, now fixed, and passes. It also checks that every import line Code Connect suggests works. It is not in CI, and the list has to be exported again after Figma changes.
+- `scripts/check-figma-names.mts` compares Code Connect values with the code. It found four bad values and now passes. It also checks 539 property and layer names against `evidence/figma-names.json`, a list saved from Figma. It found four older problems there, now fixed, and passes. It also checks that every import line Code Connect suggests works. The workflow `check_figma_names.yml` runs it on pull requests, once Actions is turned on in the fork. The list has to be exported again after Figma changes.
 - Linting and Code Connect's parser pass on the changed files. The type check has one error outside them: `@primer/doc-gen` is not built on this machine.
 - Every option used by the 50 Code Connect files linked to this Figma file was compared with the `*.docs.json` files. All are documented except `value` and `readOnly` on the text inputs and `style` on Heading, which are standard HTML attributes.
 - Generated code was tested with sample values or read through, not seen in Figma.

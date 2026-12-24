@@ -14,3 +14,5 @@ It also checks that the property and layer names those files look up are in `evi
 It also checks that the import line Code Connect suggests is one the package exports.
 
 It fails if a value, name or import doesn't exist, and lists translated names. The accepted ones are in `accepted-differences.json`, explained in `WORD-LIST.md`.
+
+On GitHub, `.github/workflows/check_figma_names.yml` runs it on pull requests that change component code, Code Connect files or this folder.

@@ -35,7 +35,8 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 - **Done 2026-12-24:** RadioGroup's validation message uses the current FormControl.Validation. Lookups fixed for RadioGroup, Blankslate, Pagination and ProgressBar. Restore point: "Before swapping RadioGroup's validation message"
 - **Done 2026-12-24:** 33 more Code Connect files linked to this Figma file, nine of them with fixes. The name check covers 50 of the 51 files
 - **Done 2026-12-24:** every import line Code Connect suggests now works, and the check covers them
-- **Next move:** run the check in CI, so a new mismatch is caught before it merges
+- **Done 2026-12-24:** `.github/workflows/check_figma_names.yml` runs the check on pull requests
+- **Next move:** turn on Actions in the fork, and make the check required before merging
 - **Optional:** 29 capitalised properties on 13 components that Code Connect doesn't read
 - **Careful:** Code Connect looks properties up by name. Change its files in the same pass, and save a version in Figma first
 - **Done when:** the five traced components agree in all three places, or the difference is on the word list · **Effort:** M
@@ -56,7 +57,7 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 
 - **Evidence:** [verified] the prop check is not a merge gate; nothing compares Figma with code
 - **First move:** run `NAMES-DEFAULTS` on changed components in CI, with today's 14 as known exceptions
-- **Written 2026-12-24, not in CI:** `scripts/check-figma-names.mts` checks that Code Connect values exist in the code. It found four bad values: three ProgressBar typos and Dialog's `position="bottom"`. All are fixed. It now also checks the names Code Connect looks up against a list saved from Figma. The four older problems it found there are fixed, and it passes
+- **Written 2026-12-24, runs on pull requests:** `scripts/check-figma-names.mts` checks that Code Connect values exist in the code. It found four bad values: three ProgressBar typos and Dialog's `position="bottom"`. All are fixed. It now also checks the names Code Connect looks up against a list saved from Figma. The four older problems it found there are fixed, and it passes
 - **Done when:** a new prop that breaks the guide fails the pull request · **Effort:** M
 
 ## Cadence
