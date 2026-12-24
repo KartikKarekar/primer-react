@@ -62,6 +62,11 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 - **Written 2026-12-24, runs on pull requests:** `scripts/check-figma-names.mts` checks that Code Connect values exist in the code. It found four bad values: three ProgressBar typos and Dialog's `position="bottom"`. All are fixed. It now also checks the names Code Connect looks up against a list saved from Figma. The four older problems it found there are fixed, and it passes
 - **Done when:** a new prop that breaks the guide fails the pull request · **Effort:** M
 
+### 7. Fix the two mismatches from the re-inspection
+
+- **Found 2026-12-24:** Figma's SegmentedControl button says `leadingIcon?` where code says `leadingVisual`. StateLabel says `normal` where code says `medium`. See `reports/2026-12-24-reinspection.md`
+- **Done when:** both use the code's name in Figma and in Code Connect, and StateLabel's `status` is in the word list
+
 ## Cadence
 
 - Re-inspect: 2027-03-24
