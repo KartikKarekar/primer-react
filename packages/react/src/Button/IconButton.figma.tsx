@@ -5,7 +5,7 @@ import type React from 'react'
 
 figma.connect(
   IconButton,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=30468-5843&t=eGzObFz2btFEDDNj-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30468-5843',
   {
     props: {
       icon: figma.instance('icon').getProps<{name: string; fn: React.FC}>(),

@@ -4,7 +4,7 @@ import FormControl from '../FormControl'
 
 figma.connect(
   TextInput,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15341-46504&t=39jWyeflbJqVh77d-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15341-46504',
   {
     props: {
       textInput: figma.nestedProps('Text Input', {
@@ -38,7 +38,7 @@ figma.connect(
       disabled: figma.enum('state', {disabled: true}),
       readonly: figma.enum('state', {'read-only': true}),
       inset: figma.boolean('inset?'),
-      validation: figma.children('Form.Validation'),
+      validation: figma.children('FormControl.Validation'),
     },
     variant: {'label?': true},
     example: ({
@@ -71,7 +71,7 @@ figma.connect(
 
 figma.connect(
   TextInput,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=15341-46504&t=39jWyeflbJqVh77d-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=15341-46504',
   {
     props: {
       textInput: figma.nestedProps('Text Input', {
@@ -98,7 +98,7 @@ figma.connect(
       disabled: figma.enum('state', {disabled: true}),
       readonly: figma.enum('state', {'read-only': true}),
       inset: figma.boolean('inset?'),
-      validation: figma.children('Form.Validation'),
+      validation: figma.children('FormControl.Validation'),
     },
     variant: {'label?': false},
     example: ({textInput, size, validation, caption, leadingVisual, trailingAction, disabled, readonly}) => (

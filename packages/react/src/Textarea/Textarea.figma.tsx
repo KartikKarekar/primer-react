@@ -4,7 +4,7 @@ import FormControl from '../FormControl'
 
 figma.connect(
   Textarea,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=30948-151237&t=piEMikE6LqVednrO-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30948-151237',
   {
     props: {
       contrast: figma.boolean('contrast'),
@@ -19,7 +19,7 @@ figma.connect(
         disabled: 'disabled',
       }),
       disabled: figma.enum('state', {disabled: true}),
-      validation: figma.children('Form.Validation'),
+      validation: figma.children('FormControl.Validation'),
       labelProps: figma.nestedProps('FormControl.Label', {
         required: figma.boolean('required'),
       }),
@@ -43,7 +43,7 @@ figma.connect(
 
 figma.connect(
   Textarea,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=30948-151237&t=piEMikE6LqVednrO-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=30948-151237',
   {
     props: {
       contrast: figma.boolean('contrast'),
@@ -57,7 +57,7 @@ figma.connect(
         disabled: 'disabled',
       }),
       disabled: figma.enum('state', {disabled: true}),
-      validation: figma.children('Form.Validation'),
+      validation: figma.children('FormControl.Validation'),
       text: figma.string('text'),
       texttype: figma.enum('text type', {
         Value: 'value',
