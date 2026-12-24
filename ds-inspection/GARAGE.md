@@ -34,5 +34,5 @@ Checked in: 2026-12-23 (short intake for Station 1) · Access checked again: 202
 
 ## Scope & frame
 
-- Stations so far: 1 (2026-12-23, deepened on tokens), 4 and 6 (2026-12-24) · Scoring frame: platform-scale public system
+- Stations so far: 1 (2026-12-23, deepened on tokens), 4 and 6 (2026-12-24), 9 (2026-12-25) · Skipped for now by the owner: 7 and 8 · Scoring frame: platform-scale public system
 - The Figma file is a community copy. GitHub's internal library may be newer.
