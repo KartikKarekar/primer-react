@@ -35,21 +35,26 @@ Each step has a restore point in Figma's version history. Restoring one also und
 
 Only Code Connect files (`*.figma.tsx`) in `packages/react/src`:
 
-| File                                                                   | What changed                                                                           |
-| :--------------------------------------------------------------------- | :------------------------------------------------------------------------------------- |
-| ProgressBar                                                            | Three misspelled colors ("emphasis"); uses the public name `ProgressBar.Item`          |
-| Dialog                                                                 | `bottom` and `fullscreen` apply to narrow screens; passes `width`                      |
-| Banner                                                                 | New property names; `leadingVisual` instead of the deprecated `icon`                   |
-| Select                                                                 | New layer name; stray comma removed from the example                                   |
-| TextInput, Textarea, Autocomplete                                      | New layer name                                                                         |
-| IconButton, FormControl                                                | Link only                                                                              |
-| TreeViewItem                                                           | Looks up `current` instead of `active`, and `type` instead of `Type`                   |
-| RadioGroup, CheckboxGroup, Blankslate, Pagination, PageHeader, Tooltip | New property names                                                                     |
-| RadioGroup                                                             | Reads the message and its error or success state from the current validation component |
-| Blankslate                                                             | Finds the visual for each size, so it's no longer left out                             |
-| Pagination, ProgressBar                                                | Removed `pageCount` 1, and `size` medium is now `default`, as in Figma                 |
+| File                                                                   | What changed                                                                            |
+| :--------------------------------------------------------------------- | :-------------------------------------------------------------------------------------- |
+| ProgressBar                                                            | Three misspelled colors ("emphasis"); uses the public name `ProgressBar.Item`           |
+| Dialog                                                                 | `bottom` and `fullscreen` apply to narrow screens; passes `width`                       |
+| Banner                                                                 | New property names; `leadingVisual` instead of the deprecated `icon`                    |
+| Select                                                                 | New layer name; stray comma removed from the example                                    |
+| TextInput, Textarea, Autocomplete                                      | New layer name                                                                          |
+| IconButton, FormControl                                                | Link only                                                                               |
+| TreeViewItem                                                           | Looks up `current` instead of `active`, and `type` instead of `Type`                    |
+| RadioGroup, CheckboxGroup, Blankslate, Pagination, PageHeader, Tooltip | New property names                                                                      |
+| RadioGroup                                                             | Reads the message and its error or success state from the current validation component  |
+| Blankslate                                                             | Finds the visual for each size, so it's no longer left out                              |
+| Pagination, ProgressBar                                                | Removed `pageCount` 1, and `size` medium is now `default`, as in Figma                  |
+| 24 more files                                                          | Linked to this Figma file, with no other change                                         |
+| ActionList, Description                                                | Use the public name `ActionList`; two item types look up `leadingVisual/avatar`         |
+| NavList, Radio                                                         | Sub-item text and the required setting are read from the right layers                   |
+| SelectPanel, UnderlinePanels, CounterLabel                             | Link to the right component; CounterLabel's address had a typo                          |
+| SegmentedControl, StateLabel                                           | Both button layer names are found; `normal` instead of `medium`, and `archived` removed |
 
-All 16 now link to the Primer Web (Community) file instead of GitHub's. `Button.figma.tsx` belongs to the 23 December work.
+50 of the 51 files now link to the Primer Web (Community) file instead of GitHub's. `Button.figma.tsx` belongs to the 23 December work.
 
 ## Decisions
 
@@ -70,9 +75,9 @@ All 16 now link to the Primer Web (Community) file instead of GitHub's. `Button.
 
 ## Checks
 
-- `scripts/check-figma-names.mts` compares Code Connect values with the code. It found four bad values and now passes. It also checks 333 property and layer names against `evidence/figma-names.json`, a list saved from Figma. It found four older problems there, now fixed, and passes. It is not in CI, and the list has to be exported again after Figma changes.
+- `scripts/check-figma-names.mts` compares Code Connect values with the code. It found four bad values and now passes. It also checks 539 property and layer names against `evidence/figma-names.json`, a list saved from Figma. It found four older problems there, now fixed, and passes. It is not in CI, and the list has to be exported again after Figma changes.
 - Linting and Code Connect's parser pass on the changed files. The type check has one error outside them: `@primer/doc-gen` is not built on this machine.
-- Every option used by the 17 Code Connect files linked to this Figma file was compared with the `*.docs.json` files. All are documented except `value` and `readOnly` on the text inputs, which are standard HTML attributes.
+- Every option used by the 50 Code Connect files linked to this Figma file was compared with the `*.docs.json` files. All are documented except `value` and `readOnly` on the text inputs and `style` on Heading, which are standard HTML attributes.
 - Generated code was tested with sample values or read through, not seen in Figma.
 
 ## Still open
@@ -81,4 +86,7 @@ All 16 now link to the Primer Web (Community) file instead of GitHub's. `Button.
 - Dialog's overview has two sizes in its first row, labelled "medium (right: small)", for the same reason.
 - 29 capitalised properties on 13 components that Code Connect doesn't read. Optional. 20 on internal parts and 1 on a deprecated one are left alone.
 - Docs corrections, which only Primer's team can publish.
-- Code Connect and the Figma library are not published. Most other Code Connect files still link to GitHub's file.
+- Code Connect and the Figma library are not published.
+- `Octicon.figma.tsx` still links to a separate icon file. A script generates it, so it was left alone and is not checked.
+- For 27 components, Code Connect suggests `import Name from '@primer/react'`. The package has no default export, so it should be `import {Name} from '@primer/react'`.
+- In Figma, the inactive and loading single select items in ActionList keep their avatar hidden even when `leadingVisual?` is on.

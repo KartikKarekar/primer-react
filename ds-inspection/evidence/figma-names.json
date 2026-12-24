@@ -822,6 +822,1176 @@
         },
         "leadingVisual": {}
       }
+    },
+    "18959:64970": {
+      "name": "CounterLabel",
+      "props": {
+        "variant": "primary|secondary"
+      },
+      "layers": {
+        "text": {}
+      }
+    },
+    "15039:46399": {
+      "name": "leadingVisual/icon",
+      "props": {},
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        }
+      }
+    },
+    "15039:46400": {
+      "name": "leadingVisual/avatar",
+      "props": {},
+      "layers": {}
+    },
+    "15096:46632": {
+      "name": "trailingVisual/icon",
+      "props": {},
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        }
+      }
+    },
+    "15096:46633": {
+      "name": "trailingVisual/text",
+      "props": {},
+      "layers": {
+        "Trailing text": {}
+      }
+    },
+    "15096:47245": {
+      "name": "ActionList.Item/Default",
+      "props": {
+        "trailingVisual?": "BOOLEAN",
+        "divider?": "BOOLEAN",
+        "leadingVisual?": "BOOLEAN",
+        "description": "INSTANCE_SWAP",
+        "leadingVisual": "INSTANCE_SWAP",
+        "trailingVisual": "INSTANCE_SWAP",
+        "currentSelection": "BOOLEAN",
+        "size": "small (default)|medium|large",
+        "state": "rest|hover|pressed|focus|disabled"
+      },
+      "layers": {
+        "label and description": {},
+        "label": {},
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        }
+      }
+    },
+    "15096:52769": {
+      "name": "trailingVisual/counter",
+      "props": {},
+      "layers": {
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "15614:56202": {
+      "name": "ActionList.Item/SingleSelect",
+      "props": {
+        "description": "INSTANCE_SWAP",
+        "leadingVisual": "INSTANCE_SWAP",
+        "trailingVisual?": "BOOLEAN",
+        "leadingVisual?": "BOOLEAN",
+        "divider?": "BOOLEAN",
+        "trailingVisual": "INSTANCE_SWAP",
+        "currentSelection": "BOOLEAN",
+        "size": "small|medium|large",
+        "state": "rest|hover|pressed|focus|disabled",
+        "selected?": "false|true"
+      },
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "leadingVisual": {},
+        "label and description": {},
+        "label": {}
+      }
+    },
+    "15614:56203": {
+      "name": "ActionList.Item/MultiSelect",
+      "props": {
+        "trailingVisual": "INSTANCE_SWAP",
+        "description": "INSTANCE_SWAP",
+        "leadingVisual?": "BOOLEAN",
+        "trailingVisual?": "BOOLEAN",
+        "divider?": "BOOLEAN",
+        "leadingVisual": "INSTANCE_SWAP",
+        "currentSelection": "BOOLEAN",
+        "size": "small (default)|medium|large",
+        "state": "rest|hover|disabled|pressed|focus",
+        "selected?": "false|true"
+      },
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "label and description": {},
+        "label": {}
+      }
+    },
+    "15614:56205": {
+      "name": "ActionList.Item/Danger",
+      "props": {
+        "leadingVisual?": "BOOLEAN",
+        "divider?": "BOOLEAN",
+        "description": "INSTANCE_SWAP",
+        "size": "small (default)|medium|large",
+        "state": "rest|hover|pressed|focus"
+      },
+      "layers": {
+        "leadingVisualIcon": {},
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "Text": {},
+        "label and description": {},
+        "label": {}
+      }
+    },
+    "23595:96989": {
+      "name": "leadingVisual/color-dot",
+      "props": {},
+      "layers": {}
+    },
+    "29564:68229": {
+      "name": "ActionList.Item/Inactive",
+      "props": {
+        "divider?": "BOOLEAN",
+        "description": "INSTANCE_SWAP",
+        "currentSelection": "BOOLEAN",
+        "leadingVisual": "INSTANCE_SWAP",
+        "trailingVisual": "INSTANCE_SWAP",
+        "size": "small (default)|medium|large",
+        "leadingVisual?": "false|true",
+        "trailingVisual?": "false|true"
+      },
+      "layers": {
+        "label and description": {},
+        "label": {},
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        }
+      }
+    },
+    "29564:70145": {
+      "name": "ActionList.Item/IncativeMultiSelect",
+      "props": {
+        "description": "INSTANCE_SWAP",
+        "divider?": "BOOLEAN",
+        "currentSelection": "BOOLEAN",
+        "leadingVisual": "INSTANCE_SWAP",
+        "trailingVisual": "INSTANCE_SWAP",
+        "size": "small (default)|medium|large",
+        "state": "rest",
+        "selected?": "false|true",
+        "leadingVisual?": "false|true",
+        "trailingVisual?": "false|true"
+      },
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "label and description": {},
+        "label": {}
+      }
+    },
+    "29564:70674": {
+      "name": "ActionList.Item/InactiveSingleSelect",
+      "props": {
+        "description": "INSTANCE_SWAP",
+        "divider?": "BOOLEAN",
+        "currentSelection": "BOOLEAN",
+        "size": "small (default)|medium|large",
+        "state": "rest",
+        "selected?": "false|true",
+        "leadingVisual?": "false|true",
+        "trailingVisual?": "false|true"
+      },
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "label and description": {},
+        "label": {},
+        "leadingVisual/avatar": {}
+      }
+    },
+    "30051:4912": {
+      "name": "ActionList.Item/LoadingSingleSelect",
+      "props": {
+        "description": "INSTANCE_SWAP",
+        "divider?": "BOOLEAN",
+        "currentSelection": "BOOLEAN",
+        "size": "small (default)|medium|large",
+        "state": "rest",
+        "selected?": "false|true",
+        "leadingVisual?": "false|true",
+        "trailingVisual?": "false|true"
+      },
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "label and description": {},
+        "label": {},
+        "leadingVisual/avatar": {}
+      }
+    },
+    "30051:5141": {
+      "name": "ActionList.Item/LoadingMultiSelect",
+      "props": {
+        "description": "INSTANCE_SWAP",
+        "divider?": "BOOLEAN",
+        "currentSelection": "BOOLEAN",
+        "trailingVisual": "INSTANCE_SWAP",
+        "leadingVisual": "INSTANCE_SWAP",
+        "size": "small (default)|medium|large",
+        "state": "rest",
+        "selected?": "false|true",
+        "leadingVisual?": "false|true",
+        "trailingVisual?": "false|true"
+      },
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "label and description": {},
+        "label": {}
+      }
+    },
+    "30051:5381": {
+      "name": "ActionList.Item/Loading",
+      "props": {
+        "divider?": "BOOLEAN",
+        "description": "INSTANCE_SWAP",
+        "currentSelection": "BOOLEAN",
+        "leadingVisual": "INSTANCE_SWAP",
+        "trailingVisual": "INSTANCE_SWAP",
+        "size": "small (default)|medium|large",
+        "trailingVisual?": "false|true",
+        "leadingVisual?": "false|true"
+      },
+      "layers": {
+        "label and description": {},
+        "label": {},
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        }
+      }
+    },
+    "39883:5896": {
+      "name": "ActionList",
+      "props": {
+        "selectionVariant": "single|multiple|none"
+      },
+      "layers": {
+        "ActionList.GroupHeading": {
+          "title": "TEXT",
+          "variant": "subtle|filled"
+        },
+        "description": {},
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "label": {},
+        "leadingVisualIcon": {},
+        "Text": {},
+        "label and description": {},
+        "leadingVisual": {}
+      }
+    },
+    "6:38837": {
+      "name": "ActionList.GroupHeading",
+      "props": {
+        "title": "TEXT",
+        "variant": "subtle|filled"
+      },
+      "layers": {}
+    },
+    "6:38843": {
+      "name": "ActionList.Divider",
+      "props": {
+        "overflow": "off|on"
+      },
+      "layers": {}
+    },
+    "15021:46365": {
+      "name": "Description/block",
+      "props": {},
+      "layers": {
+        "label": {},
+        "description": {}
+      }
+    },
+    "15039:46267": {
+      "name": "Description/none",
+      "props": {},
+      "layers": {
+        "label": {}
+      }
+    },
+    "15114:48249": {
+      "name": "Description/Danger/block",
+      "props": {},
+      "layers": {
+        "label": {},
+        "description": {}
+      }
+    },
+    "15114:48250": {
+      "name": "Description/Danger/none",
+      "props": {},
+      "layers": {
+        "label": {}
+      }
+    },
+    "28656:141637": {
+      "name": "Description/inline",
+      "props": {},
+      "layers": {
+        "label": {},
+        "description": {}
+      }
+    },
+    "28656:142729": {
+      "name": "Description/Danger/inline",
+      "props": {},
+      "layers": {
+        "label": {},
+        "description": {}
+      }
+    },
+    "26998:2424": {
+      "name": "ActionMenu",
+      "props": {
+        "trigger": "icon-button|button|button-single-selection|button-multi-selection|button-dropdown",
+        "open": "false|true",
+        "align": "right|left|center"
+      },
+      "layers": {
+        "ActionMenu/Content": {
+          "icons": "true|false",
+          "items": "multi-selection|single-selection|submenus|various|actions",
+          "shortcuts": "true|false"
+        },
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "label and description": {},
+        "label": {},
+        "Trailing text": {},
+        "trigger": {
+          "icon": "INSTANCE_SWAP",
+          "aria-label": "TEXT",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "2nd Button?": "BOOLEAN",
+          "3rd Button?": "BOOLEAN",
+          "4th Button?": "BOOLEAN",
+          "5th Button?": "BOOLEAN",
+          "Size": "medium|small",
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "alignContent": "center|start"
+        },
+        "leadingVisual": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "3805:11": {
+      "name": "Avatar",
+      "props": {
+        "size": "16px|20px|24px|28px|32px|40px|48px|64px",
+        "square": "false|true"
+      },
+      "layers": {}
+    },
+    "3805:24": {
+      "name": "AvatarStack",
+      "props": {
+        "alignment": "left|right",
+        "Avatars": "5|4|3|2"
+      },
+      "layers": {}
+    },
+    "3655:7208": {
+      "name": "BranchName",
+      "props": {
+        "type": "link|text"
+      },
+      "layers": {
+        "branch_name": {}
+      }
+    },
+    "20135:70690": {
+      "name": "Breadcrumbs",
+      "props": {
+        "items": "2|3|4|5|6|7|8|9|10"
+      },
+      "layers": {
+        "label": {},
+        "1st parent": {
+          "selected": "false|true"
+        },
+        "2nd parent": {
+          "selected": "false|true"
+        },
+        "3rd parent": {
+          "selected": "false|true"
+        },
+        "4th parent": {
+          "selected": "false|true"
+        },
+        "5th parent": {
+          "selected": "false|true"
+        },
+        "6th parent": {
+          "selected": "false|true"
+        },
+        "7th parent": {
+          "selected": "false|true"
+        },
+        "8th parent": {
+          "selected": "false|true"
+        },
+        "9th parent": {
+          "selected": "false|true"
+        },
+        "Current page": {
+          "selected": "false|true"
+        }
+      }
+    },
+    "34258:144883": {
+      "name": "_BreadcrumbsItem",
+      "props": {
+        "selected": "false|true"
+      },
+      "layers": {
+        "label": {}
+      }
+    },
+    "36325:3634": {
+      "name": "ButtonGroup",
+      "props": {
+        "2nd Button?": "BOOLEAN",
+        "3rd Button?": "BOOLEAN",
+        "4th Button?": "BOOLEAN",
+        "5th Button?": "BOOLEAN",
+        "Size": "medium|small",
+        "variant": "secondary|primary|danger"
+      },
+      "layers": {
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "Icon": {},
+        "text": {}
+      }
+    },
+    "15341:46321": {
+      "name": "Checkbox",
+      "props": {
+        "caption?": "BOOLEAN",
+        "state": "rest|disabled|focus",
+        "checked?": "false|true",
+        "indeterminate?": "false|true"
+      },
+      "layers": {
+        "Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "Caption": {
+          "Text": "TEXT"
+        },
+        "Icon": {}
+      }
+    },
+    "16593:65794": {
+      "name": "ConfirmationDialog",
+      "props": {},
+      "layers": {
+        "Header": {
+          "title": "TEXT",
+          "trailingOverflow?": "BOOLEAN",
+          "dismiss?": "BOOLEAN",
+          "leadingBack?": "BOOLEAN",
+          "divider?": "BOOLEAN",
+          "hasDescription?": "BOOLEAN",
+          "input?": "BOOLEAN",
+          "size": "medium|large",
+          "hasHeading?": "on|off",
+          "trailingOverflow": "BOOLEAN",
+          "hasDismiss?": "BOOLEAN"
+        },
+        "Text": {},
+        "Icon": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "FormControl.Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "Label": {},
+        "text": {},
+        "Caption": {},
+        "leadingVisual": {}
+      }
+    },
+    "28591:24975": {
+      "name": "DataTable",
+      "props": {},
+      "layers": {
+        "Label": {
+          "text": "TEXT",
+          "size": "small|large",
+          "variant": "default|primary|secondary|accent|success|attention|severe|danger|done|sponsors"
+        },
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "text": {}
+      }
+    },
+    "26738:6196": {
+      "name": "Header",
+      "props": {
+        "TabNav": "BOOLEAN",
+        "Copilot?": "BOOLEAN",
+        "Create new button": "BOOLEAN",
+        "Issues?": "BOOLEAN",
+        "PRs?": "BOOLEAN",
+        "Logged-in": "True|False",
+        "Type": "Desktop|Mobile"
+      },
+      "layers": {
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "Item (01)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Label": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {},
+        "Item (02)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (03)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (04)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (05)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (06)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (07)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (08)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (09)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (10)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "FormControl.Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "label and description": {},
+        "label": {},
+        "Caption": {}
+      }
+    },
+    "21069:78785": {
+      "name": "Heading",
+      "props": {
+        "heading": "TEXT",
+        "variant": "large|medium|small"
+      },
+      "layers": {
+        "Text": {}
+      }
+    },
+    "32109:348": {
+      "name": "Inline message",
+      "props": {
+        "text": "TEXT",
+        "variant": "critical|warning|success|unavailable",
+        "size": "medium|small"
+      },
+      "layers": {
+        "Icon": {}
+      }
+    },
+    "18959:65008": {
+      "name": "Label",
+      "props": {
+        "text": "TEXT",
+        "size": "small|large",
+        "variant": "default|primary|secondary|accent|success|attention|severe|danger|done|sponsors"
+      },
+      "layers": {
+        "Label": {}
+      }
+    },
+    "20953:78768": {
+      "name": "Link",
+      "props": {
+        "inline": "BOOLEAN",
+        "leadingVisual": "INSTANCE_SWAP",
+        "leadingVisual?": "BOOLEAN",
+        "trailingVisual": "INSTANCE_SWAP",
+        "trailingVisual?": "BOOLEAN",
+        "link text": "TEXT",
+        "muted": "false|true",
+        "bold": "false|true",
+        "size": "normal|small"
+      },
+      "layers": {
+        "leadingVisual": {},
+        "Label": {},
+        "Icon": {}
+      }
+    },
+    "15175:71561": {
+      "name": "NavList.Item/SubItem",
+      "props": {
+        "State": "pressed|disabled|hover|rest",
+        "Current selection": "off|on"
+      },
+      "layers": {
+        "Action list item": {}
+      }
+    },
+    "16716:62541": {
+      "name": "NavList",
+      "props": {},
+      "layers": {
+        "ActionList.GroupHeading": {
+          "title": "TEXT",
+          "variant": "subtle|filled"
+        },
+        "label and description": {},
+        "label": {},
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "NavList.Item/SubItem": {
+          "State": "pressed|disabled|hover|rest",
+          "Current selection": "off|on"
+        }
+      }
+    },
+    "16716:62586": {
+      "name": "NavList.Item/CollapseSection",
+      "props": {
+        "open": "true|false"
+      },
+      "layers": {
+        "label and description": {},
+        "label": {},
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "NavList.Item/SubItem": {
+          "State": "pressed|disabled|hover|rest",
+          "Current selection": "off|on"
+        }
+      }
+    },
+    "40009:6314": {
+      "name": "NavList.Item/Default",
+      "props": {},
+      "layers": {
+        "label and description": {},
+        "label": {},
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        }
+      }
+    },
+    "40065:83912": {
+      "name": "NavList.Divider",
+      "props": {},
+      "layers": {}
+    },
+    "40065:84253": {
+      "name": "NavList.GroupHeading ",
+      "props": {},
+      "layers": {
+        "ActionList.GroupHeading": {
+          "title": "TEXT",
+          "variant": "subtle|filled"
+        }
+      }
+    },
+    "19009:64824": {
+      "name": "Icon",
+      "props": {
+        "icon": "INSTANCE_SWAP"
+      },
+      "layers": {
+        "Icon": {}
+      }
+    },
+    "9685:44751": {
+      "name": "Overlay",
+      "props": {
+        "Slot": "INSTANCE_SWAP",
+        "header": "off|on",
+        "footer": "off|on",
+        "overflow": "false|true"
+      },
+      "layers": {
+        "Text": {},
+        "Icon": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "19015:63778": {
+      "name": "Popover",
+      "props": {
+        "heading": "TEXT",
+        "body": "TEXT",
+        "caret": "top|top-left|top-right|bottom|bottom-left|bottom-right|left|left-top|left-bottom|right|right-top|right-bottom"
+      },
+      "layers": {
+        "Action": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "Icon": {},
+        "text": {}
+      }
+    },
+    "15341:46367": {
+      "name": "Radio",
+      "props": {
+        "caption?": "BOOLEAN",
+        "state": "rest|disabled|focus",
+        "checked?": "false|true"
+      },
+      "layers": {
+        "Label": {
+          "text": "TEXT",
+          "required": "BOOLEAN",
+          "disabled": "false|true"
+        },
+        "Caption": {
+          "Text": "TEXT"
+        },
+        "Icon": {}
+      }
+    },
+    "16121:61223": {
+      "name": "_SegmentedControl.Button",
+      "props": {
+        "leadingIcon?": "BOOLEAN",
+        "icon": "INSTANCE_SWAP",
+        "label": "TEXT",
+        "focused?": "BOOLEAN",
+        "state": "rest|hover|pressed|selected",
+        "size": "medium|small"
+      },
+      "layers": {
+        "Icon": {},
+        "label": {}
+      }
+    },
+    "16122:79604": {
+      "name": "SegmentedControl",
+      "props": {
+        "iconOnly?": "false|true",
+        "size": "medium|small",
+        "# of items": "2|3|4|5|6"
+      },
+      "layers": {
+        "Icon": {},
+        "label": {},
+        "SegmentedControl.Button": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "label": "TEXT",
+          "focused?": "BOOLEAN",
+          "state": "rest|hover|pressed|selected",
+          "size": "medium|small"
+        },
+        "_SegmentedControl.Button": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "label": "TEXT",
+          "focused?": "BOOLEAN",
+          "state": "rest|hover|pressed|selected",
+          "size": "medium|small"
+        }
+      }
+    },
+    "16231:63571": {
+      "name": "_SegmentedControl.IconButton",
+      "props": {
+        "icon": "INSTANCE_SWAP",
+        "focused?": "BOOLEAN",
+        "state": "rest|hover|pressed|selected",
+        "size": "medium|small"
+      },
+      "layers": {
+        "Icon": {}
+      }
+    },
+    "36445:82": {
+      "name": "Skeleton/Box",
+      "props": {},
+      "layers": {}
+    },
+    "29994:6840": {
+      "name": "Skeleton/Avatar",
+      "props": {
+        "size": "16px|20px|24px|28px|32px|40px|48px|64px",
+        "shape": "circle|square"
+      },
+      "layers": {}
+    },
+    "30013:6946": {
+      "name": "Skeleton/Text",
+      "props": {
+        "size": "display|titleLarge|titleMedium|titleSmall|subtitle|bodyLarge|bodyMedium|bodySmall"
+      },
+      "layers": {}
+    },
+    "30013:6984": {
+      "name": "Skeleton/Text - multi-line",
+      "props": {
+        "size": "display|titleLarge|titleMedium|titleSmall|subtitle|bodyLarge|bodyMedium|bodySmall",
+        "lines": "2|3|4|5"
+      },
+      "layers": {}
+    },
+    "11025:38126": {
+      "name": "Spinner",
+      "props": {
+        "size": "small|medium|large"
+      },
+      "layers": {}
+    },
+    "18959:64962": {
+      "name": "StateLabel",
+      "props": {
+        "variant": "issue|pull request",
+        "status": "draft|open|closed|merged|queued|unavailable",
+        "size": "small|normal"
+      },
+      "layers": {
+        "Icon": {},
+        "Label": {}
+      }
+    },
+    "18247:69223": {
+      "name": "TabNav.Link",
+      "props": {
+        "label": "TEXT",
+        "leadingVisual?": "BOOLEAN",
+        "counter?": "BOOLEAN",
+        "leadingVisual": "INSTANCE_SWAP",
+        "state": "rest|hover|selected"
+      },
+      "layers": {
+        "leadingVisual": {},
+        "Label": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "Icon": {},
+        "text": {}
+      }
+    },
+    "24375:94677": {
+      "name": "TabNav",
+      "props": {
+        "leadingGap?": "BOOLEAN",
+        "trailingAction?": "BOOLEAN",
+        "# of tabs": "2|3|4|5"
+      },
+      "layers": {
+        "TabNav.Link": {
+          "label": "TEXT",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "leadingVisual": "INSTANCE_SWAP",
+          "state": "rest|hover|selected"
+        },
+        "Action": {
+          "leadingVisual": "INSTANCE_SWAP",
+          "leadingVisual?": "BOOLEAN",
+          "counter?": "BOOLEAN",
+          "dropdown?": "BOOLEAN",
+          "trailingVisual?": "BOOLEAN",
+          "trailingVisual": "INSTANCE_SWAP",
+          "variant": "primary|secondary|danger|invisible",
+          "size": "small|medium|large",
+          "state": "rest|focus|hover|pressed|disabled|inactive",
+          "alignContent": "center|start"
+        },
+        "leadingVisual": {},
+        "Label": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "Icon": {},
+        "text": {}
+      }
+    },
+    "13518:50189": {
+      "name": "ToggleSwitch",
+      "props": {
+        "focused": "BOOLEAN",
+        "size": "medium|small",
+        "state": "rest|hover|loading|pressed",
+        "checked": "false|true",
+        "label position": "start|end"
+      },
+      "layers": {}
+    },
+    "18843:84823": {
+      "name": "UnderlineNav.Item",
+      "props": {
+        "leadingIcon?": "BOOLEAN",
+        "icon": "INSTANCE_SWAP",
+        "counter?": "BOOLEAN",
+        "label": "TEXT",
+        "state": "default|hover|focus|selected"
+      },
+      "layers": {
+        "Icon": {},
+        "Label": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "26717:1390": {
+      "name": "UnderlineNav",
+      "props": {
+        "menu?": "BOOLEAN",
+        "overflow?": "false|true",
+        "Type": "other|team|user|organization|repository"
+      },
+      "layers": {
+        "Item (01)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Icon": {
+          "icon": "INSTANCE_SWAP"
+        },
+        "Label": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {},
+        "Item (02)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (03)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (04)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (05)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (06)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (07)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (08)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (09)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "Item (10)": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "default|hover|focus|selected"
+        },
+        "label and description": {},
+        "label": {}
+      }
+    },
+    "39456:2213": {
+      "name": "UnderlinePanels.Tab",
+      "props": {
+        "leadingIcon?": "BOOLEAN",
+        "icon": "INSTANCE_SWAP",
+        "counter?": "BOOLEAN",
+        "label": "TEXT",
+        "state": "rest|hover|focus",
+        "selected": "false|true"
+      },
+      "layers": {
+        "Icon": {},
+        "Label": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "39456:2250": {
+      "name": "UnderlinePanels",
+      "props": {},
+      "layers": {
+        "UnderlinePanels.Tab": {
+          "leadingIcon?": "BOOLEAN",
+          "icon": "INSTANCE_SWAP",
+          "counter?": "BOOLEAN",
+          "label": "TEXT",
+          "state": "rest|hover|focus",
+          "selected": "false|true"
+        },
+        "Icon": {},
+        "Label": {},
+        "CounterLabel": {
+          "variant": "primary|secondary"
+        },
+        "text": {}
+      }
+    },
+    "40704:73019": {
+      "name": "SelectPanel",
+      "props": {
+        "example": "user|event|repository|pull-request|issue|organization|language|label|project",
+        "type": "single|multi",
+        "variant": "popover|modal (not implemented)"
+      },
+      "layers": {}
     }
   }
 }

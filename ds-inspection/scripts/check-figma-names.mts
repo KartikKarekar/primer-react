@@ -234,7 +234,11 @@ for (const file of files) {
             if (name === '*') continue
             lookups++
             lookedUpLayers.add(name)
-            const layer = node.layers[name]
+            // A name ending in * matches every layer that starts with it
+            const match = name.endsWith('*')
+              ? Object.keys(node.layers).find(key => key.startsWith(name.slice(0, -1)))
+              : name
+            const layer = match === undefined ? undefined : node.layers[match]
             if (!layer) report(`no layer "${name}"`, current)
             else if (method === 'nestedProps' && second) visit(second, layer, ` on layer "${name}"`)
           }

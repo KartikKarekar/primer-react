@@ -30,6 +30,8 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 - **Done 2026-12-24:** state `active` is now `pressed` on ToggleSwitch (8 variants, 2 captions) and NavList's sub-item (1), and `current` on TreeView's parts (3). `TreeViewItem.figma.tsx` updated and pointed to this file. Restore point: "Before renaming active to pressed and current"
 - **Done 2026-12-24:** the 14 capitalised properties Code Connect reads, and SelectPanel's message `type`, now `variant`. Seven Code Connect files updated. Restore point: "Before renaming capitalised properties read by Code Connect"
 - **Done 2026-12-24:** RadioGroup's validation message uses the current FormControl.Validation. Lookups fixed for RadioGroup, Blankslate, Pagination and ProgressBar. Restore point: "Before swapping RadioGroup's validation message"
+- **Done 2026-12-24:** 33 more Code Connect files linked to this Figma file, nine of them with fixes. The name check covers 50 of the 51 files
+- **Next move:** correct the import line Code Connect suggests for 27 components, described in the naming log
 - **Optional:** 29 capitalised properties on 13 components that Code Connect doesn't read
 - **Careful:** Code Connect looks properties up by name. Change its files in the same pass, and save a version in Figma first
 - **Done when:** the five traced components agree in all three places, or the difference is on the word list · **Effort:** M

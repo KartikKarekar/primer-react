@@ -9,12 +9,16 @@ const ids = []
 const layerNames = []
 
 for (const page of figma.root.children) await page.loadAsync()
-const wanted = new Set(layerNames)
+// A name ending in * matches every layer that starts with it
+const isWanted = name =>
+  layerNames.some(wanted => (wanted.endsWith('*') ? name.startsWith(wanted.slice(0, -1)) : name === wanted))
 
 function propsOf(component) {
   const props = {}
   for (const [key, definition] of Object.entries(component.componentPropertyDefinitions)) {
-    props[key.split('#')[0]] = definition.variantOptions ? definition.variantOptions.join('|') : definition.type
+    props[key.replace(/#\d+:\d+$/, '')] = definition.variantOptions
+      ? definition.variantOptions.join('|')
+      : definition.type
   }
   return props
 }
@@ -28,12 +32,12 @@ async function layersOf(root) {
     const next = []
     for (const component of level) {
       for (const layer of component.findAll(() => true)) {
-        if (wanted.has(layer.name)) layers[layer.name] = layers[layer.name] || {}
+        if (isWanted(layer.name)) layers[layer.name] = layers[layer.name] || {}
         if (layer.type !== 'INSTANCE') continue
         const main = await layer.getMainComponentAsync()
         if (!main) continue
         const source = main.parent && main.parent.type === 'COMPONENT_SET' ? main.parent : main
-        if (wanted.has(layer.name)) Object.assign(layers[layer.name], propsOf(source))
+        if (isWanted(layer.name)) Object.assign(layers[layer.name], propsOf(source))
         if (!seen.has(source.id)) {
           seen.add(source.id)
           next.push(source)
