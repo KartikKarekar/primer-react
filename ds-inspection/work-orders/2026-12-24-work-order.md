@@ -7,6 +7,7 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 ## 🟡 Schedule (yellows)
 
 ### 1. Agree on a shared word list
+
 - **Evidence:** [verified] secondary/default, warning/attention, pressed/active; danger, critical and error follow a pattern that no page explains as a whole
 - **Started 2026-12-24:** `WORD-LIST.md` covers secondary/default (accepted), danger, critical and error, warning/attention (keep both), and pressed/active/current
 - **First move:** write one page that lists each idea, the word to use, and where a different word is deliberate
@@ -14,11 +15,13 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 - **Done when:** the page exists and is linked from the contributor docs · **Effort:** S
 
 ### 2. Fix the ProgressBar typos (done 2026-12-24)
+
 - **Evidence:** [verified] three misspelled color names in `ProgressBar.figma.tsx`
 - **First move:** correct "emphasis" for green, orange and gray
 - **Done when:** all eight colors point to a real token · **Effort:** S
 
 ### 3. Match Figma's names to the code
+
 - **Evidence:** [verified] `secondary`, `invalid`, `Form.Validation`, capitalised Banner properties, mixed use of `?`
 - **Done 2026-12-24:** `invalid` renamed to `error` on 12 TextInput and 6 Select variants, plus 7 captions. 60 placed copies stayed linked and the components look identical. Restore point: "Before renaming invalid to error on TextInput and Select"
 - **Done 2026-12-24:** the IconButton, ProgressBar and Dialog Code Connect files point to this Figma file, and ProgressBar's now uses the public name `ProgressBar.Item`. Code Connect is still not published
@@ -31,22 +34,26 @@ Station 4 is yellow, so there are no reds. In this course copy you can do items 
 - **Done 2026-12-24:** the 14 capitalised properties Code Connect reads, and SelectPanel's message `type`, now `variant`. Seven Code Connect files updated. Restore point: "Before renaming capitalised properties read by Code Connect"
 - **Done 2026-12-24:** RadioGroup's validation message uses the current FormControl.Validation. Lookups fixed for RadioGroup, Blankslate, Pagination and ProgressBar. Restore point: "Before swapping RadioGroup's validation message"
 - **Done 2026-12-24:** 33 more Code Connect files linked to this Figma file, nine of them with fixes. The name check covers 50 of the 51 files
-- **Next move:** correct the import line Code Connect suggests for 27 components, described in the naming log
+- **Done 2026-12-24:** every import line Code Connect suggests now works, and the check covers them
+- **Next move:** run the check in CI, so a new mismatch is caught before it merges
 - **Optional:** 29 capitalised properties on 13 components that Code Connect doesn't read
 - **Careful:** Code Connect looks properties up by name. Change its files in the same pass, and save a version in Figma first
 - **Done when:** the five traced components agree in all three places, or the difference is on the word list · **Effort:** M
 
 ### 4. Correct the docs
+
 - **Evidence:** [verified] "secondary" in the Button guidelines; two pages teaching deprecated props; Dismissible and Dismissable; Banner's `error` in the prop guide; `fg.warning` on the degraded experiences page; five token examples that don't exist
 - **Done when:** every prop, value and token named on those pages exists and is current · **Effort:** S
 
 ### 5. Rename the remaining props that break the guide
+
 - **Evidence:** [verified] `variant` for size on Heading, PageHeader.TitleArea and SelectPanel.Title; `variant` for appearance on UnderlineNav, Breadcrumbs and AvatarStack; `isSelected` on Token; `normal` on KeybindingHint
 - **First move:** add the new prop next to the old one and mark the old one deprecated, as TextInput already did
 - **Careful:** removing a prop breaks products that use it, so wait for a major version and ship a codemod
 - **Done when:** the naming check reports no gaps outside deprecated props · **Effort:** L
 
 ### 6. Catch drift before merge
+
 - **Evidence:** [verified] the prop check is not a merge gate; nothing compares Figma with code
 - **First move:** run `NAMES-DEFAULTS` on changed components in CI, with today's 14 as known exceptions
 - **Written 2026-12-24, not in CI:** `scripts/check-figma-names.mts` checks that Code Connect values exist in the code. It found four bad values: three ProgressBar typos and Dialog's `position="bottom"`. All are fixed. It now also checks the names Code Connect looks up against a list saved from Figma. The four older problems it found there are fixed, and it passes

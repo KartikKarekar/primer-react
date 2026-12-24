@@ -1,7 +1,8 @@
 // Checks that every value Code Connect hands to a component exists in the code.
 // Run from the repo root: node ds-inspection/scripts/check-figma-names.mts
 // Also checks that the names it looks up are in evidence/figma-names.json, a saved list from Figma.
-// Exits with 1 if a value or name does not exist. Translated names are listed, not failed.
+// Also checks that the import line it suggests works.
+// Exits with 1 if a value, name or import does not exist. Translated names are listed, not failed.
 import fs from 'node:fs'
 import path from 'node:path'
 import ts from 'typescript'
@@ -25,7 +26,16 @@ const {options} = ts.parseJsonConfigFileContent(
   path.dirname(configPath),
 )
 const globals = path.join(src, 'global.d.ts')
-const program = ts.createProgram([...files, ...(fs.existsSync(globals) ? [globals] : [])], {...options, noEmit: true})
+// The files behind '@primer/react' and its public paths
+const entryPoints: Record<string, string> = {
+  '@primer/react': path.join(src, 'index.ts'),
+  '@primer/react/experimental': path.join(src, 'experimental/index.ts'),
+  '@primer/react/deprecated': path.join(src, 'deprecated/index.ts'),
+}
+const program = ts.createProgram(
+  [...files, ...Object.values(entryPoints), ...(fs.existsSync(globals) ? [globals] : [])],
+  {...options, noEmit: true},
+)
 const checker = program.getTypeChecker()
 
 const cssDir = path.join(root, 'node_modules/@primer/primitives/dist/css')
@@ -270,6 +280,66 @@ for (const file of files) {
   }
 }
 
+// Third check: the import line Code Connect suggests is one developers can use.
+// It copies how the file imports the component, and turns the path into a package name with figma.config.json.
+const importPaths: Record<string, string> = JSON.parse(
+  fs.readFileSync(path.join(root, 'packages/react/figma.config.json'), 'utf8'),
+).codeConnect.importPaths
+const wrongImports: string[] = []
+let importsChecked = 0
+
+const original = (symbol: ts.Symbol) =>
+  symbol.flags & ts.SymbolFlags.Alias ? checker.getAliasedSymbol(symbol) : symbol
+const exportsOf = (file: string) => {
+  const symbol = checker.getSymbolAtLocation(program.getSourceFile(file)!)
+  return new Map(symbol ? checker.getExportsOfModule(symbol).map(item => [item.name, original(item)]) : [])
+}
+const publicNames = new Map(Object.entries(entryPoints).map(([name, file]) => [name, exportsOf(file)]))
+
+for (const file of files) {
+  const source = program.getSourceFile(file)!
+  const report = (text: string, at: ts.Node) =>
+    wrongImports.push(
+      `${text}\n    ${path.relative(root, file)}:${source.getLineAndCharacterOfPosition(at.getStart(source)).line + 1}`,
+    )
+
+  for (const statement of source.statements) {
+    if (ts.isImportDeclaration(statement) && ts.isStringLiteral(statement.moduleSpecifier)) {
+      const clause = statement.importClause
+      if (!clause || clause.isTypeOnly || !statement.moduleSpecifier.text.startsWith('.')) continue
+      if (clause.name) {
+        importsChecked++
+        report(`${clause.name.text}: the package has no default export, so import {${clause.name.text}}`, statement)
+      }
+      const from = checker.getSymbolAtLocation(statement.moduleSpecifier)?.valueDeclaration?.getSourceFile().fileName
+      const match = Object.entries(importPaths).find(([key]) => from?.includes(`/${key.replace('*', '')}`))
+      const names = clause.namedBindings && ts.isNamedImports(clause.namedBindings) ? clause.namedBindings.elements : []
+      for (const name of names) {
+        if (name.isTypeOnly) continue
+        importsChecked++
+        const packageName = match?.[1] ?? ''
+        const found = publicNames.get(packageName)?.get(name.name.text)
+        const used = checker.getSymbolAtLocation(name.name)
+        if (!found || !used || found !== original(used)) {
+          report(`${name.name.text}: '${packageName}' doesn't export this component`, name)
+        }
+      }
+    }
+
+    // Without its component in the example, Code Connect suggests import {ActionList.Description}
+    if (!ts.isExpressionStatement(statement) || !ts.isCallExpression(statement.expression)) continue
+    const call = statement.expression
+    const component = call.arguments[0]
+    const settings = call.arguments.find(ts.isObjectLiteralExpression)
+    if (call.expression.getText(source) !== 'figma.connect' || !settings) continue
+    const setting = (name: string) => settings.properties.find(item => item.name?.getText(source) === name)
+    if (ts.isPropertyAccessExpression(component) && !setting('imports')) {
+      const example = setting('example')?.getText(source) ?? ''
+      if (!/<[A-Z]/.test(example)) report(`${component.getText(source)}: its example has no component to import`, call)
+    }
+  }
+}
+
 const out = (text: string) => process.stdout.write(`${text}\n`)
 out(
   `${files.length} Code Connect files, ${checked} values checked, ${unchecked} not checkable (the prop accepts any text)`,
@@ -282,6 +352,8 @@ out(`\nNames looked up in Figma: ${lookups} checked against the list from ${figm
 out(`  ${otherFile} connections link to another Figma file and were not checked`)
 out(`\nNames that are not in Figma (${wrongNames.length}):`)
 for (const line of wrongNames) out(`  ${line}`)
+out(`\nSuggested imports that don't work (${wrongImports.length} of ${importsChecked}):`)
+for (const line of wrongImports) out(`  ${line}`)
 if (process.argv.includes('--lookups')) {
   out(`\nPaste into export-figma-names.js:`)
   out(`const ids = ${JSON.stringify([...linked].sort())}`)
@@ -291,4 +363,4 @@ if (checked === 0) {
   out('Nothing was checked, so this result means nothing. Is the repo installed?')
   process.exitCode = 1
 }
-if (missing.length > 0 || wrongNames.length > 0) process.exitCode = 1
+if (missing.length > 0 || wrongNames.length > 0 || wrongImports.length > 0) process.exitCode = 1
