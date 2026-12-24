@@ -1762,8 +1762,8 @@
     "18959:64962": {
       "name": "StateLabel",
       "props": {
-        "variant": "issue|pull request",
-        "status": "draft|open|closed|merged|queued|unavailable",
+        "variant": "issue|pull request|alert",
+        "status": "draft|open|closed|merged|queued|unavailable|not planned|archived|fixed|dismissed",
         "size": "small|normal"
       },
       "layers": {

@@ -14,7 +14,9 @@ figma.connect(
         draft: 'issueDraft',
         open: 'issueOpened',
         closed: 'issueClosed',
+        'not planned': 'issueClosedNotPlanned',
         unavailable: 'unavailable',
+        archived: 'archived',
       }),
       text: figma.textContent('Label'),
     },
@@ -43,10 +45,37 @@ figma.connect(
         merged: 'pullMerged',
         queued: 'pullQueued',
         unavailable: 'unavailable',
+        archived: 'archived',
       }),
       text: figma.textContent('Label'),
     },
     variant: {variant: 'pull request'},
+    example: ({text, size, status}) => (
+      <StateLabel size={size} status={status}>
+        {text}
+      </StateLabel>
+    ),
+  },
+)
+
+figma.connect(
+  StateLabel,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=18959-64962',
+  {
+    props: {
+      size: figma.enum('size', {
+        small: 'small',
+        normal: 'medium',
+      }),
+      status: figma.enum('status', {
+        open: 'alertOpened',
+        fixed: 'alertFixed',
+        dismissed: 'alertDismissed',
+        closed: 'alertClosed',
+      }),
+      text: figma.textContent('Label'),
+    },
+    variant: {variant: 'alert'},
     example: ({text, size, status}) => (
       <StateLabel size={size} status={status}>
         {text}

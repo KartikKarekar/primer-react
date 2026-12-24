@@ -18,15 +18,15 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 - **Evidence:** Label is 2px taller and bolder in Figma. StateLabel's small size is 28px in Figma and 24px in code. Button's label is bolder in Figma
 - **First move:** decide on Button's weight, then change Figma to match the code
 - **Done 2026-12-24:** Label is 20px and 24px high in Figma, as in code (20 variants; 26 placed copies followed). Restore point: "Before matching Label and StateLabel to the code"
-- **Blocked:** Label's weight and small StateLabel's text need the SF Pro Text font, which is not on this Mac or in the Figma connection. StateLabel is unchanged
+- **Done 2026-12-24, once SF Pro Text was installed:** Label, Button and LoadingButton text is Medium (500), and small StateLabel is 24px with 12px text and a 12px icon, as in code. Placed copies that had saved the old bold style were updated too. Restore points: "Before matching text weights and adding StateLabel statuses" and "Before matching LoadingButton text weight"
 - **Done when:** heights, text sizes and weights match · **Effort:** S
 
 ### 3. Add what Figma is missing
 
 - **Evidence:** StateLabel has no `archived`. Label has no button states
 - **First move:** add `archived` in Figma and to its Code Connect file
-- **Blocked 2026-12-24:** Figma won't add a StateLabel variant without the SF Pro Text font. Tested on a temporary copy, which was removed. The icons are ready in the Octicons library: `archive`, `skip`, `shield`, `shield-check`, `shield-slash` and `shield-x`
-- **Waiting for the font:** StateLabel's `archived`, `issueClosedNotPlanned` and four alert statuses. Then decide on Button's `link` style and ActionList's `radio`
+- **Done 2026-12-24:** StateLabel has `archived`, `not planned` (`issueClosedNotPlanned` in code) and a new `alert` variant with `open`, `fixed`, `dismissed` and `closed`. That is 14 new variants, all mapped in Code Connect
+- **Still to decide:** Button's and IconButton's `link` style, and ActionList's `radio`
 - **Recorded as code only:** Label's button states, StateLabel's plain `open` and `closed`, and UnderlineNav's `aria-current` values. See `WORD-LIST.md`
 - **Done when:** both exist in Figma, or are recorded as code only · **Effort:** M
 
@@ -34,7 +34,7 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 
 - **Evidence:** nothing checks token values, sizes or missing variants
 - **First move:** extend the saved Figma list with values and variants, and compare it with the code on a schedule. Merge pull request 1 first
-- **Built 2026-12-24:** `check-figma-tokens.mts` compares token values, and `check-figma-names.mts` now reports options missing in Figma. Known gaps when built: 309 tokens missing, 24 different, 16 options missing. After item 5, only the 16 options are left. Not compared: sizes and text styles of components. Both run on pull requests
+- **Built 2026-12-24:** `check-figma-tokens.mts` compares token values, and `check-figma-names.mts` now reports options missing in Figma. Known gaps when built: 309 tokens missing, 24 different, 16 options missing. After items 3 and 5, 10 options are left: 7 are code only and 3 are still to decide. Not compared: sizes and text styles of components. Both run on pull requests
 - **Done when:** a changed token value or a new variant is reported without anyone looking · **Effort:** M
 
 ### 5. Load tokens into Figma from the package
