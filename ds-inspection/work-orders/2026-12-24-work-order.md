@@ -1,0 +1,53 @@
+# Work Order: Primer, Station 4 (Shared language)
+
+_From inspection: `reports/2026-12-24-inspection.md` · Written: 2026-12-24_
+
+Station 4 is yellow, so there are no reds. In this course copy you can do items 2 and 3 yourself. The others change Primer's public API or docs, so they would be proposals to its team.
+
+## 🟡 Schedule (yellows)
+
+### 1. Agree on a shared word list
+- **Evidence:** [verified] secondary/default, warning/attention, pressed/active; danger, critical and error follow a pattern that no page explains as a whole
+- **Started 2026-12-24:** `WORD-LIST.md` covers secondary/default (accepted) and danger, critical and error. Still open: warning/attention and pressed/active
+- **First move:** write one page that lists each idea, the word to use, and where a different word is deliberate
+- **Needs a decision:** which word wins in each group
+- **Done when:** the page exists and is linked from the contributor docs · **Effort:** S
+
+### 2. Fix the ProgressBar typos (done 2026-12-24)
+- **Evidence:** [verified] three misspelled color names in `ProgressBar.figma.tsx`
+- **First move:** correct "emphasis" for green, orange and gray
+- **Done when:** all eight colors point to a real token · **Effort:** S
+
+### 3. Match Figma's names to the code
+- **Evidence:** [verified] `secondary`, `invalid`, `Form.Validation`, capitalised Banner properties, mixed use of `?`
+- **Done 2026-12-24:** `invalid` renamed to `error` on 12 TextInput and 6 Select variants, plus 7 captions. 60 placed copies stayed linked and the components look identical. Restore point: "Before renaming invalid to error on TextInput and Select"
+- **Done 2026-12-24:** the IconButton, ProgressBar and Dialog Code Connect files point to this Figma file, and ProgressBar's now uses the public name `ProgressBar.Item`. Code Connect is still not published
+- **Accepted 2026-12-24:** `secondary` stays on Figma's buttons, with a note in four component descriptions
+- **Done 2026-12-24:** `Form.Validation` layers renamed to `FormControl.Validation` in TextInput, Select and Textarea (40 originals, 152 in placed copies). The TextInput, Textarea, Select, Autocomplete and FormControl Code Connect files use the new name and point to this Figma file. Restore point: "Before renaming Form.Validation to FormControl.Validation"
+- **Done 2026-12-24:** Banner's seven properties renamed to match the code (`Icon` is now `leadingVisual`, `Small` is now `narrow?`), plus 15 captions. All 36 placed copies kept their settings. `Banner.figma.tsx` updated and pointed to this file. `dismissible?` / `onDismiss` accepted on the word list. Restore point: "Before renaming Banner properties"
+- **Done 2026-12-24:** six centered Dialog sizes renamed so each name means the same width as in code, and position `full` is now `fullscreen`. All 20 placed copies unchanged. `Dialog.figma.tsx` now passes `width`. Restore point: "Before renaming Dialog sizes and fullscreen"
+- **Still to do by hand:** seven stickers in the Dialog page's guide show the old names. They use SF Mono, which Figma's server doesn't have
+- **Next move:** the capitalised properties on other components
+- **Careful:** Code Connect looks properties up by name. Change its files in the same pass, and save a version in Figma first
+- **Done when:** the five traced components agree in all three places, or the difference is on the word list · **Effort:** M
+
+### 4. Correct the docs
+- **Evidence:** [verified] "secondary" in the Button guidelines; two pages teaching deprecated props; Dismissible and Dismissable; Banner's `error` in the prop guide; five token examples that don't exist
+- **Done when:** every prop, value and token named on those pages exists and is current · **Effort:** S
+
+### 5. Rename the remaining props that break the guide
+- **Evidence:** [verified] `variant` for size on Heading, PageHeader.TitleArea and SelectPanel.Title; `variant` for appearance on UnderlineNav, Breadcrumbs and AvatarStack; `isSelected` on Token; `normal` on KeybindingHint
+- **First move:** add the new prop next to the old one and mark the old one deprecated, as TextInput already did
+- **Careful:** removing a prop breaks products that use it, so wait for a major version and ship a codemod
+- **Done when:** the naming check reports no gaps outside deprecated props · **Effort:** L
+
+### 6. Catch drift before merge
+- **Evidence:** [verified] the prop check is not a merge gate; nothing compares Figma with code
+- **First move:** run `NAMES-DEFAULTS` on changed components in CI, with today's 14 as known exceptions
+- **Written 2026-12-24, not in CI:** `scripts/check-figma-names.mts` checks that Code Connect values exist in the code. It found four bad values: three ProgressBar typos and Dialog's `position="bottom"`. All are fixed and it now passes
+- **Done when:** a new prop that breaks the guide fails the pull request · **Effort:** M
+
+## Cadence
+
+- Re-inspect: 2027-03-24
+- Yesterday's Station 1 work order is still open: `work-orders/2026-12-23-work-order.md`
