@@ -10,6 +10,7 @@ No reds. These are recommendations, in the order that helps most. All evidence i
 
 - **Evidence:** the pull request template and contributor guide never mention Figma
 - **First move:** add one line to the pull request template: "Figma updated, or not needed because…". Remove the old `docs/` instructions from the guide
+- **Written 2026-12-24:** the pull request template has a Figma section, the review list asks about Figma, and the old `docs/` instructions are gone
 - **Done when:** every component change says what happened in Figma · **Effort:** S
 
 ### 2. Make Label, StateLabel and Button look the same

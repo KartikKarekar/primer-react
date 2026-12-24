@@ -227,19 +227,12 @@ npm run test:type-check
 
 ## Writing documentation
 
-We use [Doctocat](https://github.com/primer/doctocat) to power our documentation site at [https://primer.style/react](https://primer.style/react/).
+Each component has a `*.docs.json` file next to its code. It lists the component's props and the stories to use as examples, and the documentation site at [primer.style](https://primer.style/product/components/) uses it. When you add or change a prop, update this file too.
 
-To add a new component to our documentation site, create a new file with the `.mdx` extension for your component in `docs/content` (e.g. `docs/content/Component.mdx`) and make sure to import the component's metadata from the component's `docs.json` file:
+To check that the file matches the component's types, run:
 
-```
-primer-react/
-├─ docs/
-│  ├─ content/
-│  │  ├─ Component.mdx
-```
-
-```
-import data from '../../../src/Component/Component.docs.json'
+```sh
+npm run lint:docs
 ```
 
 ## Creating a pull request
@@ -267,6 +260,7 @@ After opening a pull request, you should be receiving a response from Primer tea
 - Is the component API intuitive?
 - Does the component have the appropriate [type definitions in `index.d.ts`](#typescript-support)?
 - Is the component documented accurately?
+- If the change affects how the component looks, its props or its variants, is Figma updated too?
 - Does the component have sufficient tests?
 - Does the pull request increase the bundle size significantly?
 - Do all the checks pass?
@@ -284,10 +278,6 @@ Once you merge your branch into main, any changes to the docs and the storybook 
 
 ## Troubleshooting
 
-**`npm start` fails with an error like `gatsby: command not found`**
-
-Make sure to run `npm install` from inside the `docs/` subfolder _as well as_ the root folder.
-
-**`npm start` fails with a different error**
+**`npm start` fails**
 
 Ensure you are using the latest minor of Node.js for the major version specified in the `.nvmrc` file. For example, if `.nvmrc` contains `8`, make sure you're using the latest version of Node.js with the major version of 8.
