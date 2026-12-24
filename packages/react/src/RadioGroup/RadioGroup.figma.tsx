@@ -4,8 +4,7 @@ import figma from '@figma/code-connect'
 const props = {
   Validation: figma.boolean('validation?'),
   validationProps: figma.nestedProps('Validation', {
-    // RadioGroup in Figma still uses an old copy of FormControl.Validation with this name
-    text: figma.string('Validation message'),
+    text: figma.string('validationMessage'),
     variant: figma.enum('variant', {
       error: 'error',
       success: 'success',

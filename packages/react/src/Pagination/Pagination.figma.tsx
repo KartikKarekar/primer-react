@@ -21,7 +21,6 @@ figma.connect(
           '10': 10,
         }),
         pageCount: figma.enum('pageCount', {
-          '1': 1,
           '2': 2,
           '3': 3,
           '4': 4,

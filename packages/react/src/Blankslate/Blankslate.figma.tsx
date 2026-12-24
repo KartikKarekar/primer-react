@@ -2,8 +2,11 @@ import {Blankslate} from '../Blankslate'
 import figma from '@figma/code-connect'
 
 const props = {
-  leadingVisual: figma.nestedProps('_BlankslateVisual', {
-    item: figma.children('leadingVisual'),
+  // Figma has a separate visual layer for the small size
+  leadingVisual: figma.enum('size', {
+    small: figma.nestedProps('_BlankslateVisual/small', {item: figma.children('leadingVisual')}),
+    medium: figma.nestedProps('_BlankslateVisual/medium', {item: figma.children('leadingVisual')}),
+    large: figma.nestedProps('_BlankslateVisual/medium', {item: figma.children('leadingVisual')}),
   }),
   size: figma.enum('size', {
     small: 'small',

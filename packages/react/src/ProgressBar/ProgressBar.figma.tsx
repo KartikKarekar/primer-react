@@ -8,7 +8,7 @@ figma.connect(
     props: {
       size: figma.enum('size', {
         small: 'small',
-        medium: 'default',
+        default: 'default',
         large: 'large',
       }),
       children: figma.children(['_ProgressBar.item', '_ProgressBar.item', '_ProgressBar.item']),
