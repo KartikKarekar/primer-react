@@ -1,0 +1,16 @@
+{
+  "packages/react/src/Autocomplete/Autocomplete.docs.json": "Autocomplete.Input.variant uses size values (small, medium, large).",
+  "packages/react/src/FilteredActionList/FilteredActionList.docs.json": "FilteredActionList.Input.variant uses size values (small, medium, large).",
+  "packages/react/src/Heading/Heading.docs.json": "Heading.variant uses size values (large, medium, small).",
+  "packages/react/src/KeybindingHint/KeybindingHint.docs.json": "KeybindingHint.size uses 'normal' outside the size scale.",
+  "packages/react/src/PageHeader/PageHeader.docs.json": "PageHeader.TitleArea.variant uses size values (medium, large, medium, large).",
+  "packages/react/src/Select/Select.docs.json": "Select.isInputFocused uses an `is` prefix for state.",
+  "packages/react/src/SelectPanel/SelectPanel.docs.json": "SelectPanel.Title.variant uses size values (large, medium, small), SelectPanel.SearchInput.variant uses size values (small, medium, large), SelectPanel.Loading.size uses 'inline', 'full' outside the size scale, SelectPanel.Message.size uses 'full', 'inline' outside the size scale.",
+  "packages/react/src/SkeletonText/SkeletonText.docs.json": "SkeletonText.size uses 'display', 'titleLarge', 'titleMedium', 'titleSmall', 'bodyLarge', 'bodyMedium', 'bodySmall', 'subtitle' outside the size scale.",
+  "packages/react/src/StateLabel/StateLabel.docs.json": "StateLabel.variant uses size values (small).",
+  "packages/react/src/TextInput/TextInput.docs.json": "TextInput.variant uses size values (small, medium, large).",
+  "packages/react/src/TextInputWithTokens/TextInputWithTokens.docs.json": "TextInputWithTokens.variant uses size values (small, medium, large), TextInputWithTokens.size defaults to 'xlarge' instead of 'medium'.",
+  "packages/react/src/Token/Token.docs.json": "Token.isSelected uses an `is` prefix for state.",
+  "packages/react/src/deprecated/DialogV1/Dialog.docs.json": "Dialog.isOpen uses an `is` prefix for state.",
+  "packages/react/src/experimental/SelectPanel2/SelectPanel.docs.json": "SelectPanel.SearchInput.variant uses size values (small, medium, large), SelectPanel.Message.size uses 'full', 'inline' outside the size scale."
+}

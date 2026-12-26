@@ -3,7 +3,7 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   UnderlineNav,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=26717-1390&t=9imbqLYmermiHP7U-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=26717-1390',
   {
     props: {
       items: figma.children('Item*'),
@@ -14,7 +14,7 @@ figma.connect(
 
 figma.connect(
   UnderlineNav.Item,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=18843-84823&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=18843-84823',
   {
     props: {
       label: figma.textContent('Label'),

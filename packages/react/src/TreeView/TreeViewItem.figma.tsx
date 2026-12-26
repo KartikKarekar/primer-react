@@ -3,12 +3,12 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   TreeView,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=35020-46073&t=NJEhZBWKMz4wkvh0-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=35020-46073',
   {
     props: {
       item: figma.nestedProps('Type', {
         current: figma.enum('state', {
-          active: true,
+          current: true,
         }),
         expanded: figma.boolean('expanded'),
         label: figma.textContent('label'),
@@ -22,7 +22,7 @@ figma.connect(
         }),
       }),
     },
-    variant: {Type: 'Parent'},
+    variant: {type: 'Parent'},
     example: ({item}) => (
       <TreeView.Item current={item.current} expanded={item.expanded} id="...">
         {item.leadingVisual}
@@ -35,12 +35,12 @@ figma.connect(
 
 figma.connect(
   TreeView,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=35020-46073&t=NJEhZBWKMz4wkvh0-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=35020-46073',
   {
     props: {
       item: figma.nestedProps('Type', {
         current: figma.enum('state', {
-          active: true,
+          current: true,
         }),
         label: figma.textContent('label'),
         leadingVisual: figma.boolean('leadingVisual?', {
@@ -53,7 +53,7 @@ figma.connect(
         }),
       }),
     },
-    variant: {Type: 'Item'},
+    variant: {type: 'Item'},
     example: ({item}) => (
       <TreeView.Item current={item.current} id="...">
         <TreeView.LeadingVisual>{item.leadingVisual}</TreeView.LeadingVisual>

@@ -1,0 +1,306 @@
+group,variable,in_code,in_figma,in_docs,used_by_react_components,light_value
+Display color scales,display/auburn/scale/0,Yes,No,No,No,#f2e9e9
+Display color scales,display/auburn/scale/1,Yes,No,No,No,#e6d6d5
+Display color scales,display/auburn/scale/2,Yes,No,No,No,#d4b7b5
+Display color scales,display/auburn/scale/3,Yes,No,No,No,#c59e9b
+Display color scales,display/auburn/scale/4,Yes,No,No,No,#b4827e
+Display color scales,display/auburn/scale/5,Yes,No,No,No,#9d615c
+Display color scales,display/auburn/scale/6,Yes,No,No,No,#8a5551
+Display color scales,display/auburn/scale/7,Yes,No,No,No,#744744
+Display color scales,display/auburn/scale/8,Yes,No,No,No,#5d3937
+Display color scales,display/auburn/scale/9,Yes,No,No,No,#432928
+Display color scales,display/blue/scale/0,Yes,No,No,No,#d1f0ff
+Display color scales,display/blue/scale/1,Yes,No,No,No,#ade1ff
+Display color scales,display/blue/scale/2,Yes,No,No,No,#75c8ff
+Display color scales,display/blue/scale/3,Yes,No,No,No,#47afff
+Display color scales,display/blue/scale/4,Yes,No,No,No,#0f8fff
+Display color scales,display/blue/scale/5,Yes,No,No,No,#006edb
+Display color scales,display/blue/scale/6,Yes,No,No,No,#005fcc
+Display color scales,display/blue/scale/7,Yes,No,No,No,#004db3
+Display color scales,display/blue/scale/8,Yes,No,No,No,#003d99
+Display color scales,display/blue/scale/9,Yes,No,No,No,#002b75
+Display color scales,display/brown/scale/0,Yes,No,No,No,#eeeae2
+Display color scales,display/brown/scale/1,Yes,No,No,No,#dfd7c8
+Display color scales,display/brown/scale/2,Yes,No,No,No,#cbbda4
+Display color scales,display/brown/scale/3,Yes,No,No,No,#b8a484
+Display color scales,display/brown/scale/4,Yes,No,No,No,#a68b64
+Display color scales,display/brown/scale/5,Yes,No,No,No,#856d4c
+Display color scales,display/brown/scale/6,Yes,No,No,No,#755f43
+Display color scales,display/brown/scale/7,Yes,No,No,No,#64513a
+Display color scales,display/brown/scale/8,Yes,No,No,No,#51412f
+Display color scales,display/brown/scale/9,Yes,No,No,No,#3a2e22
+Display color scales,display/coral/scale/0,Yes,No,No,No,#ffe5db
+Display color scales,display/coral/scale/1,Yes,No,No,No,#fecebe
+Display color scales,display/coral/scale/2,Yes,No,No,No,#fcab92
+Display color scales,display/coral/scale/3,Yes,No,No,No,#f88768
+Display color scales,display/coral/scale/4,Yes,No,No,No,#f25f3a
+Display color scales,display/coral/scale/5,Yes,No,No,No,#d43511
+Display color scales,display/coral/scale/6,Yes,No,No,No,#ba2e12
+Display color scales,display/coral/scale/7,Yes,No,No,No,#9b2712
+Display color scales,display/coral/scale/8,Yes,No,No,No,#7e2011
+Display color scales,display/coral/scale/9,Yes,No,No,No,#5d180e
+Display color scales,display/cyan/scale/0,Yes,No,No,No,#bdf4ff
+Display color scales,display/cyan/scale/1,Yes,No,No,No,#7ae9ff
+Display color scales,display/cyan/scale/2,Yes,No,No,No,#00d0fa
+Display color scales,display/cyan/scale/3,Yes,No,No,No,#00b7db
+Display color scales,display/cyan/scale/4,Yes,No,No,No,#0099b8
+Display color scales,display/cyan/scale/5,Yes,No,No,No,#007b94
+Display color scales,display/cyan/scale/6,Yes,No,No,No,#006a80
+Display color scales,display/cyan/scale/7,Yes,No,No,No,#00596b
+Display color scales,display/cyan/scale/8,Yes,No,No,No,#004857
+Display color scales,display/cyan/scale/9,Yes,No,No,No,#003742
+Display color scales,display/gray/scale/0,Yes,No,No,No,#e8ecf2
+Display color scales,display/gray/scale/1,Yes,No,No,No,#d2dae4
+Display color scales,display/gray/scale/2,Yes,No,No,No,#b4c0cf
+Display color scales,display/gray/scale/3,Yes,No,No,No,#9ba9bb
+Display color scales,display/gray/scale/4,Yes,No,No,No,#808fa3
+Display color scales,display/gray/scale/5,Yes,No,No,No,#647182
+Display color scales,display/gray/scale/6,Yes,No,No,No,#5c6570
+Display color scales,display/gray/scale/7,Yes,No,No,No,#4e535a
+Display color scales,display/gray/scale/8,Yes,No,No,No,#424448
+Display color scales,display/gray/scale/9,Yes,No,No,No,#303031
+Display color scales,display/green/scale/0,Yes,No,No,No,#caf7ca
+Display color scales,display/green/scale/1,Yes,No,No,No,#9ceda0
+Display color scales,display/green/scale/2,Yes,No,No,No,#54d961
+Display color scales,display/green/scale/3,Yes,No,No,No,#31bf46
+Display color scales,display/green/scale/4,Yes,No,No,No,#30a147
+Display color scales,display/green/scale/5,Yes,No,No,No,#2c8141
+Display color scales,display/green/scale/6,Yes,No,No,No,#2b6e3f
+Display color scales,display/green/scale/7,Yes,No,No,No,#285c3b
+Display color scales,display/green/scale/8,Yes,No,No,No,#254b34
+Display color scales,display/green/scale/9,Yes,No,No,No,#1d3528
+Display color scales,display/indigo/scale/0,Yes,No,No,No,#e5e9ff
+Display color scales,display/indigo/scale/1,Yes,No,No,No,#d2d7fe
+Display color scales,display/indigo/scale/2,Yes,No,No,No,#b1b9fb
+Display color scales,display/indigo/scale/3,Yes,No,No,No,#979ff7
+Display color scales,display/indigo/scale/4,Yes,No,No,No,#7a82f0
+Display color scales,display/indigo/scale/5,Yes,No,No,No,#5a61e7
+Display color scales,display/indigo/scale/6,Yes,No,No,No,#494edf
+Display color scales,display/indigo/scale/7,Yes,No,No,No,#393cd5
+Display color scales,display/indigo/scale/8,Yes,No,No,No,#2d2db4
+Display color scales,display/indigo/scale/9,Yes,No,No,No,#25247b
+Display color scales,display/lemon/scale/0,Yes,No,No,No,#f7eea1
+Display color scales,display/lemon/scale/1,Yes,No,No,No,#f0db3d
+Display color scales,display/lemon/scale/2,Yes,No,No,No,#d8bd0e
+Display color scales,display/lemon/scale/3,Yes,No,No,No,#c2a60a
+Display color scales,display/lemon/scale/4,Yes,No,No,No,#a68c07
+Display color scales,display/lemon/scale/5,Yes,No,No,No,#866e04
+Display color scales,display/lemon/scale/6,Yes,No,No,No,#786002
+Display color scales,display/lemon/scale/7,Yes,No,No,No,#654f01
+Display color scales,display/lemon/scale/8,Yes,No,No,No,#523f00
+Display color scales,display/lemon/scale/9,Yes,No,No,No,#3d2e00
+Display color scales,display/lime/scale/0,Yes,No,No,No,#e3f2b5
+Display color scales,display/lime/scale/1,Yes,No,No,No,#c7e580
+Display color scales,display/lime/scale/2,Yes,No,No,No,#9bd039
+Display color scales,display/lime/scale/3,Yes,No,No,No,#80b530
+Display color scales,display/lime/scale/4,Yes,No,No,No,#6c9d2f
+Display color scales,display/lime/scale/5,Yes,No,No,No,#527a29
+Display color scales,display/lime/scale/6,Yes,No,No,No,#476c28
+Display color scales,display/lime/scale/7,Yes,No,No,No,#3a5b25
+Display color scales,display/lime/scale/8,Yes,No,No,No,#2f4a21
+Display color scales,display/lime/scale/9,Yes,No,No,No,#213319
+Display color scales,display/olive/scale/0,Yes,No,No,No,#f0f0ad
+Display color scales,display/olive/scale/1,Yes,No,No,No,#dbe170
+Display color scales,display/olive/scale/2,Yes,No,No,No,#b9c832
+Display color scales,display/olive/scale/3,Yes,No,No,No,#9bae32
+Display color scales,display/olive/scale/4,Yes,No,No,No,#819532
+Display color scales,display/olive/scale/5,Yes,No,No,No,#64762d
+Display color scales,display/olive/scale/6,Yes,No,No,No,#56682c
+Display color scales,display/olive/scale/7,Yes,No,No,No,#495a2b
+Display color scales,display/olive/scale/8,Yes,No,No,No,#3b4927
+Display color scales,display/olive/scale/9,Yes,No,No,No,#2a331f
+Display color scales,display/orange/scale/0,Yes,No,No,No,#ffe7d1
+Display color scales,display/orange/scale/1,Yes,No,No,No,#fecfaa
+Display color scales,display/orange/scale/2,Yes,No,No,No,#fbaf74
+Display color scales,display/orange/scale/3,Yes,No,No,No,#f68c41
+Display color scales,display/orange/scale/4,Yes,No,No,No,#eb670f
+Display color scales,display/orange/scale/5,Yes,No,No,No,#b8500f
+Display color scales,display/orange/scale/6,Yes,No,No,No,#a24610
+Display color scales,display/orange/scale/7,Yes,No,No,No,#8d3c11
+Display color scales,display/orange/scale/8,Yes,No,No,No,#70300f
+Display color scales,display/orange/scale/9,Yes,No,No,No,#54230d
+Display color scales,display/pine/scale/0,Yes,No,No,No,#bff8db
+Display color scales,display/pine/scale/1,Yes,No,No,No,#80efb9
+Display color scales,display/pine/scale/2,Yes,No,No,No,#1dd781
+Display color scales,display/pine/scale/3,Yes,No,No,No,#1dbf76
+Display color scales,display/pine/scale/4,Yes,No,No,No,#1aa267
+Display color scales,display/pine/scale/5,Yes,No,No,No,#167e53
+Display color scales,display/pine/scale/6,Yes,No,No,No,#156f4b
+Display color scales,display/pine/scale/7,Yes,No,No,No,#135d41
+Display color scales,display/pine/scale/8,Yes,No,No,No,#114b36
+Display color scales,display/pine/scale/9,Yes,No,No,No,#0d3627
+Display color scales,display/pink/scale/0,Yes,No,No,No,#ffe5f1
+Display color scales,display/pink/scale/1,Yes,No,No,No,#fdc9e2
+Display color scales,display/pink/scale/2,Yes,No,No,No,#f8a5cf
+Display color scales,display/pink/scale/3,Yes,No,No,No,#f184bc
+Display color scales,display/pink/scale/4,Yes,No,No,No,#e55da5
+Display color scales,display/pink/scale/5,Yes,No,No,No,#ce2c85
+Display color scales,display/pink/scale/6,Yes,No,No,No,#b12f79
+Display color scales,display/pink/scale/7,Yes,No,No,No,#8e2e66
+Display color scales,display/pink/scale/8,Yes,No,No,No,#6e2b53
+Display color scales,display/pink/scale/9,Yes,No,No,No,#4d233d
+Display color scales,display/plum/scale/0,Yes,No,No,No,#f8e5ff
+Display color scales,display/plum/scale/1,Yes,No,No,No,#f0cdfe
+Display color scales,display/plum/scale/2,Yes,No,No,No,#e2a7fb
+Display color scales,display/plum/scale/3,Yes,No,No,No,#d487f7
+Display color scales,display/plum/scale/4,Yes,No,No,No,#c264f2
+Display color scales,display/plum/scale/5,Yes,No,No,No,#a830e8
+Display color scales,display/plum/scale/6,Yes,No,No,No,#961edc
+Display color scales,display/plum/scale/7,Yes,No,No,No,#7d1eb8
+Display color scales,display/plum/scale/8,Yes,No,No,No,#651d96
+Display color scales,display/plum/scale/9,Yes,No,No,No,#471769
+Display color scales,display/purple/scale/0,Yes,No,No,No,#f1e5ff
+Display color scales,display/purple/scale/1,Yes,No,No,No,#e6d2fe
+Display color scales,display/purple/scale/2,Yes,No,No,No,#d1b1fc
+Display color scales,display/purple/scale/3,Yes,No,No,No,#bc91f8
+Display color scales,display/purple/scale/4,Yes,No,No,No,#a672f3
+Display color scales,display/purple/scale/5,Yes,No,No,No,#894ceb
+Display color scales,display/purple/scale/6,Yes,No,No,No,#783ae4
+Display color scales,display/purple/scale/7,Yes,No,No,No,#6223d7
+Display color scales,display/purple/scale/8,Yes,No,No,No,#4f21ab
+Display color scales,display/purple/scale/9,Yes,No,No,No,#391b79
+Display color scales,display/red/scale/0,Yes,No,No,No,#ffe2e0
+Display color scales,display/red/scale/1,Yes,No,No,No,#fecdcd
+Display color scales,display/red/scale/2,Yes,No,No,No,#fda5a7
+Display color scales,display/red/scale/3,Yes,No,No,No,#fb8389
+Display color scales,display/red/scale/4,Yes,No,No,No,#f85461
+Display color scales,display/red/scale/5,Yes,No,No,No,#df0c24
+Display color scales,display/red/scale/6,Yes,No,No,No,#c50d28
+Display color scales,display/red/scale/7,Yes,No,No,No,#a60c29
+Display color scales,display/red/scale/8,Yes,No,No,No,#880c27
+Display color scales,display/red/scale/9,Yes,No,No,No,#610a20
+Display color scales,display/teal/scale/0,Yes,No,No,No,#c7f5ef
+Display color scales,display/teal/scale/1,Yes,No,No,No,#89ebe1
+Display color scales,display/teal/scale/2,Yes,No,No,No,#22d3c7
+Display color scales,display/teal/scale/3,Yes,No,No,No,#1db9b4
+Display color scales,display/teal/scale/4,Yes,No,No,No,#179b9b
+Display color scales,display/teal/scale/5,Yes,No,No,No,#127e81
+Display color scales,display/teal/scale/6,Yes,No,No,No,#106e75
+Display color scales,display/teal/scale/7,Yes,No,No,No,#0d5b63
+Display color scales,display/teal/scale/8,Yes,No,No,No,#0a4852
+Display color scales,display/teal/scale/9,Yes,No,No,No,#073740
+Display color scales,display/yellow/scale/0,Yes,No,No,No,#ffec9e
+Display color scales,display/yellow/scale/1,Yes,No,No,No,#ffd642
+Display color scales,display/yellow/scale/2,Yes,No,No,No,#ebb400
+Display color scales,display/yellow/scale/3,Yes,No,No,No,#d19d00
+Display color scales,display/yellow/scale/4,Yes,No,No,No,#b88700
+Display color scales,display/yellow/scale/5,Yes,No,No,No,#946a00
+Display color scales,display/yellow/scale/6,Yes,No,No,No,#805900
+Display color scales,display/yellow/scale/7,Yes,No,No,No,#704d00
+Display color scales,display/yellow/scale/8,Yes,No,No,No,#5c3d00
+Display color scales,display/yellow/scale/9,Yes,No,No,No,#422b00
+Button keyboard hints,buttonKeybindingHint/danger/bgColor/active,Yes,No,No,Yes,#1f232866
+Button keyboard hints,buttonKeybindingHint/danger/bgColor/disabled,Yes,No,No,Yes,#eff2f5
+Button keyboard hints,buttonKeybindingHint/danger/bgColor/hover,Yes,No,No,Yes,#1f232833
+Button keyboard hints,buttonKeybindingHint/danger/bgColor/rest,Yes,No,No,Yes,#eff2f5
+Button keyboard hints,buttonKeybindingHint/danger/borderColor/active,Yes,No,No,Yes,#1f232826
+Button keyboard hints,buttonKeybindingHint/danger/borderColor/disabled,Yes,No,No,Yes,#818b981a
+Button keyboard hints,buttonKeybindingHint/danger/borderColor/hover,Yes,No,No,Yes,#1f232826
+Button keyboard hints,buttonKeybindingHint/danger/borderColor/rest,Yes,No,No,Yes,#d1d9e0b3
+Button keyboard hints,buttonKeybindingHint/danger/fgColor/active,Yes,No,No,Yes,#ffffff
+Button keyboard hints,buttonKeybindingHint/danger/fgColor/disabled,Yes,No,No,Yes,#818b98
+Button keyboard hints,buttonKeybindingHint/danger/fgColor/hover,Yes,No,No,Yes,#ffffff
+Button keyboard hints,buttonKeybindingHint/danger/fgColor/rest,Yes,No,No,Yes,#59636e
+Button keyboard hints,buttonKeybindingHint/default/bgColor/disabled,Yes,No,No,Yes,#eff2f5
+Button keyboard hints,buttonKeybindingHint/default/bgColor/rest,Yes,No,No,Yes,#eff2f5
+Button keyboard hints,buttonKeybindingHint/default/borderColor/disabled,Yes,No,No,Yes,#818b981a
+Button keyboard hints,buttonKeybindingHint/default/borderColor/rest,Yes,No,No,Yes,#d1d9e0b3
+Button keyboard hints,buttonKeybindingHint/default/fgColor/disabled,Yes,No,No,Yes,#818b98
+Button keyboard hints,buttonKeybindingHint/default/fgColor/rest,Yes,No,No,Yes,#59636e
+Button keyboard hints,buttonKeybindingHint/inactive/bgColor,Yes,No,No,Yes,#eff2f5
+Button keyboard hints,buttonKeybindingHint/inactive/borderColor,Yes,No,No,Yes,#d1d9e0b3
+Button keyboard hints,buttonKeybindingHint/inactive/fgColor,Yes,No,No,Yes,#59636e
+Button keyboard hints,buttonKeybindingHint/invisible/bgColor/active,Yes,No,No,Yes,#818b9826
+Button keyboard hints,buttonKeybindingHint/invisible/bgColor/disabled,Yes,No,No,Yes,#ffffff00
+Button keyboard hints,buttonKeybindingHint/invisible/bgColor/hover,Yes,No,No,Yes,#818b981a
+Button keyboard hints,buttonKeybindingHint/invisible/bgColor/rest,Yes,No,No,Yes,#eff2f5
+Button keyboard hints,buttonKeybindingHint/invisible/borderColor/disabled,Yes,No,No,Yes,#818b981a
+Button keyboard hints,buttonKeybindingHint/invisible/borderColor/rest,Yes,No,No,Yes,#ffffff00
+Button keyboard hints,buttonKeybindingHint/invisible/fgColor/disabled,Yes,No,No,Yes,#818b98
+Button keyboard hints,buttonKeybindingHint/invisible/fgColor/rest,Yes,No,No,Yes,#59636e
+Button keyboard hints,buttonKeybindingHint/primary/bgColor/disabled,Yes,No,No,Yes,#002d111a
+Button keyboard hints,buttonKeybindingHint/primary/bgColor/rest,Yes,No,No,Yes,#002d1133
+Button keyboard hints,buttonKeybindingHint/primary/borderColor/disabled,Yes,No,No,Yes,#818b981a
+Button keyboard hints,buttonKeybindingHint/primary/borderColor/rest,Yes,No,No,Yes,#1f232826
+Button keyboard hints,buttonKeybindingHint/primary/fgColor/disabled,Yes,No,No,Yes,#ffffffcc
+Button keyboard hints,buttonKeybindingHint/primary/fgColor/rest,Yes,No,No,Yes,#ffffff
+Label borders,label/auburn/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/blue/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/brown/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/coral/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/cyan/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/gray/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/green/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/indigo/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/lemon/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/lime/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/olive/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/orange/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/pine/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/pink/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/plum/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/purple/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/red/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/teal/borderColor,Yes,No,No,No,#ffffff00
+Label borders,label/yellow/borderColor,Yes,No,No,No,#ffffff00
+Contribution graph,contribution/default/bgColor/0,Yes,No,No,No,#eff2f5
+Contribution graph,contribution/default/bgColor/1,Yes,No,No,No,#aceebb
+Contribution graph,contribution/default/bgColor/2,Yes,No,No,No,#4ac26b
+Contribution graph,contribution/default/bgColor/3,Yes,No,No,No,#2da44e
+Contribution graph,contribution/default/bgColor/4,Yes,No,No,No,#116329
+Contribution graph,contribution/default/borderColor/0,Yes,No,No,No,#1f23280d
+Contribution graph,contribution/default/borderColor/1,Yes,No,No,No,#1f23280d
+Contribution graph,contribution/default/borderColor/2,Yes,No,No,No,#1f23280d
+Contribution graph,contribution/default/borderColor/3,Yes,No,No,No,#1f23280d
+Contribution graph,contribution/default/borderColor/4,Yes,No,No,No,#1f23280d
+Contribution graph,contribution/halloween/bgColor/1,Yes,No,No,No,#f0db3d
+Contribution graph,contribution/halloween/bgColor/2,Yes,No,No,No,#ffd642
+Contribution graph,contribution/halloween/bgColor/3,Yes,No,No,No,#f68c41
+Contribution graph,contribution/halloween/bgColor/4,Yes,No,No,No,#1f2328
+Contribution graph,contribution/winter/bgColor/1,Yes,No,No,No,#b6e3ff
+Contribution graph,contribution/winter/bgColor/2,Yes,No,No,No,#54aeff
+Contribution graph,contribution/winter/bgColor/3,Yes,No,No,No,#0969da
+Contribution graph,contribution/winter/bgColor/4,Yes,No,No,No,#0a3069
+Chart colors,data/brown/color/emphasis,Yes,No,Yes,No,#856d4c
+Chart colors,data/brown/color/muted,Yes,No,Yes,No,#eeeae2
+Chart colors,data/coral/color/emphasis,Yes,No,Yes,No,#d43511
+Chart colors,data/coral/color/muted,Yes,No,Yes,No,#ffe5db
+Chart colors,data/lemon/color/emphasis,Yes,No,Yes,No,#866e04
+Chart colors,data/lemon/color/muted,Yes,No,Yes,No,#f7eea1
+Chart colors,data/lime/color/emphasis,Yes,No,Yes,No,#527a29
+Chart colors,data/lime/color/muted,Yes,No,Yes,No,#e3f2b5
+Chart colors,data/olive/color/emphasis,Yes,No,Yes,No,#64762d
+Chart colors,data/olive/color/muted,Yes,No,Yes,No,#f0f0ad
+Chart colors,data/pine/color/emphasis,Yes,No,Yes,No,#167e53
+Chart colors,data/pine/color/muted,Yes,No,Yes,No,#bff8db
+Chart colors,data/plum/color/emphasis,Yes,No,Yes,No,#a830e8
+Chart colors,data/plum/color/muted,Yes,No,Yes,No,#f8e5ff
+Progress bar,progressBar/bgColor/accent,Yes,No,No,No,#0969da
+Progress bar,progressBar/bgColor/attention,Yes,No,No,No,#9a6700
+Progress bar,progressBar/bgColor/danger,Yes,No,No,No,#cf222e
+Progress bar,progressBar/bgColor/done,Yes,No,No,No,#8250df
+Progress bar,progressBar/bgColor/neutral,Yes,No,No,No,#59636e
+Progress bar,progressBar/bgColor/severe,Yes,No,No,No,#bc4c00
+Progress bar,progressBar/bgColor/sponsors,Yes,No,No,No,#bf3989
+Progress bar,progressBar/bgColor/success,Yes,No,No,No,#1f883d
+Progress bar,progressBar/track/bgColor,Yes,No,No,Yes,#d1d9e0
+Progress bar,progressBar/track/borderColor,Yes,No,No,Yes,#ffffff00
+Medium resting shadow,shadow/resting/medium/1/blur,Yes,No,Yes,Yes,1
+Medium resting shadow,shadow/resting/medium/1/color,Yes,No,Yes,Yes,#25292e1a
+Medium resting shadow,shadow/resting/medium/1/offsetX,Yes,No,Yes,Yes,0
+Medium resting shadow,shadow/resting/medium/1/offsetY,Yes,No,Yes,Yes,1
+Medium resting shadow,shadow/resting/medium/1/spread,Yes,No,Yes,Yes,0
+Medium resting shadow,shadow/resting/medium/2/blur,Yes,No,Yes,Yes,6
+Medium resting shadow,shadow/resting/medium/2/color,Yes,No,Yes,Yes,#25292e1f
+Medium resting shadow,shadow/resting/medium/2/offsetX,Yes,No,Yes,Yes,0
+Medium resting shadow,shadow/resting/medium/2/offsetY,Yes,No,Yes,Yes,3
+Medium resting shadow,shadow/resting/medium/2/spread,Yes,No,Yes,Yes,0
+Draft status,bgColor/draft-emphasis,Yes,No,Yes,Yes,#59636e
+Draft status,bgColor/draft-muted,Yes,No,Yes,No,#818b981f
+Draft status,borderColor/draft-emphasis,Yes,No,Yes,Yes,#59636e
+Draft status,borderColor/draft-muted,Yes,No,Yes,No,#d1d9e0b3
+Draft status,fgColor/draft,Yes,No,Yes,No,#59636e
+Button disabled states,button/danger/iconColor/disabled,Yes,No,Yes,No,#d1242f80
+Button disabled states,button/default/fgColor/disabled,Yes,No,Yes,No,#818b98
+Button disabled states,button/primary/iconColor/disabled,Yes,No,Yes,No,#ffffffcc
+Dashboard background,dashboard/bgColor,Yes,No,No,No,#ffffff

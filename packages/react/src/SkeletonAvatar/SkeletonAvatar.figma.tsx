@@ -1,9 +1,9 @@
-import {SkeletonAvatar} from '../SkeletonAvatar'
+import {SkeletonAvatar} from '../experimental'
 import figma from '@figma/code-connect'
 
 figma.connect(
   SkeletonAvatar,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=29994-6840&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=29994-6840',
   {
     props: {
       size: figma.enum('size', {

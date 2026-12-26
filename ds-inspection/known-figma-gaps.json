@@ -1,0 +1,17 @@
+{
+  "tokens": {
+    "missing": [],
+    "different": {}
+  },
+  "options": [
+    "IconButton variant=\"link\"",
+    "StateLabel status=\"closed\"",
+    "StateLabel status=\"open\"",
+    "UnderlineNav.Item aria-current=\"date\"",
+    "UnderlineNav.Item aria-current=\"location\"",
+    "UnderlineNav.Item aria-current=\"step\"",
+    "UnderlineNav.Item aria-current=\"time\"",
+    "UnderlineNav.Item aria-current=\"true\""
+  ],
+  "sizes": ["Button variant=link, size=medium: height is 20 in Figma, 21 in code"]
+}

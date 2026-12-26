@@ -1,9 +1,9 @@
-import ToggleSwitch from '.'
+import {ToggleSwitch} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(
   ToggleSwitch,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=13518-50189&t=rBGihCejTKqmfwci-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=13518-50189',
   {
     props: {
       focused: figma.boolean('focused'),

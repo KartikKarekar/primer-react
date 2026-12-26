@@ -31,6 +31,14 @@ Closes #
 - [ ] Not sure <!-- select this if you are not sure how to roll out this change or you are an open source contributor (thanks for contributing!) -->
 - [ ] No rollout required <!-- if selected, briefly explain why; this is typically used for changes that have no impact on the public API of our packages. Do not combine with other options -->
 
+### Figma
+
+<!-- If this changes how a component looks, its props or its variants, the Figma library needs the same change. Select one and remove the rest. -->
+
+- [ ] Figma updated <!-- if selected, link to the component in Figma -->
+- [ ] Figma still needs updating <!-- if selected, link to the issue -->
+- [ ] Not needed <!-- if selected, briefly explain why -->
+
 ### Testing & Reviewing
 
 <!-- Briefly tell reviewers what to look at, which scenarios to try, and what behavior to expect. Include only guidance specific to this change, not a list of commands, routine CI checks, or local session notes. Leave blank if no special guidance is needed. -->

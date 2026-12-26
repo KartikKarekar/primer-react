@@ -1,0 +1,23 @@
+[
+  {
+    "components": ["Button", "IconButton"],
+    "prop": "variant",
+    "figma": "secondary",
+    "code": "default",
+    "reason": "Secondary shows the button's importance next to primary, which helps designers. Accepted 2026-12-24."
+  },
+  {
+    "components": ["Dialog"],
+    "prop": "width",
+    "figma": "medium-portrait",
+    "code": "medium",
+    "reason": "Figma's portrait sizes also set a maximum height, which has no exact match in code. Only the width is passed on. Accepted 2026-12-24."
+  },
+  {
+    "components": ["Dialog"],
+    "prop": "width",
+    "figma": "large-portrait",
+    "code": "large",
+    "reason": "Figma's portrait sizes also set a maximum height, which has no exact match in code. Only the width is passed on. Accepted 2026-12-24."
+  }
+]

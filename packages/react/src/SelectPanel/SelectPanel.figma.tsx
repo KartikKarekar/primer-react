@@ -1,15 +1,19 @@
 import {SelectPanel} from '.'
 import figma from '@figma/code-connect'
 
-figma.connect(SelectPanel, 'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=35402%3A46691', {
-  example: () => (
-    <SelectPanel
-      items={[]}
-      onOpenChange={() => {}}
-      onFilterChange={() => {}}
-      open={false}
-      onSelectedChange={() => {}}
-      selected={[]}
-    />
-  ),
-})
+figma.connect(
+  SelectPanel,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=40704-73019',
+  {
+    example: () => (
+      <SelectPanel
+        items={[]}
+        onOpenChange={() => {}}
+        onFilterChange={() => {}}
+        open={false}
+        onSelectedChange={() => {}}
+        selected={[]}
+      />
+    ),
+  },
+)

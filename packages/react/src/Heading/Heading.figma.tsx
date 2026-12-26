@@ -1,9 +1,9 @@
-import Heading from './Heading'
+import {Heading} from '..'
 import figma from '@figma/code-connect'
 
 figma.connect(
   Heading,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=21069-78785&t=LhKEppN9LJfzQQ49-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=21069-78785',
   {
     props: {
       text: figma.textContent('Text'),

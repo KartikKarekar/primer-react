@@ -4,10 +4,10 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   SegmentedControl,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=16122-79604&t=LhKEppN9LJfzQQ49-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=16122-79604',
   {
     props: {
-      items: figma.children(['SegmentedControl.Button']),
+      items: figma.children(['SegmentedControl.Button', '_SegmentedControl.Button']),
       size: figma.enum('size', {
         medium: 'medium',
         small: 'small',
@@ -19,7 +19,7 @@ figma.connect(
 
 figma.connect(
   SegmentedControl.Button,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=16121-61223&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=16121-61223',
   {
     props: {
       label: figma.string('label'),
@@ -40,7 +40,7 @@ figma.connect(
 
 figma.connect(
   SegmentedControl.IconButton,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=16231-63571&m=dev',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=16231-63571',
   {
     props: {
       selected: figma.enum('state', {selected: true}),

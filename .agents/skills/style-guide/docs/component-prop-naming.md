@@ -162,7 +162,7 @@ indicate the purpose of the information within the banner. For example:
 ```tsx
 // Prefer
 type BannerProps = {
-  variant?: 'info' | 'warning' | 'error' | 'success'
+  variant?: 'info' | 'warning' | 'critical' | 'success'
 }
 
 // Avoid

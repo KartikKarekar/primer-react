@@ -3,7 +3,7 @@ import figma from '@figma/code-connect'
 
 figma.connect(
   ActionMenu,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=26998-2424&t=GFf1GorpZXk4F8Mq-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=26998-2424',
   {
     props: {
       trigger: figma.children('trigger'),

@@ -1,14 +1,14 @@
-import {ProgressBar, Item as ProgressBarItem} from './ProgressBar'
+import {ProgressBar} from '.'
 import figma from '@figma/code-connect'
 
 figma.connect(
   ProgressBar,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=34727-143491&t=9IoIKLzTri67l9CV-4',
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=34727-143491',
   {
     props: {
       size: figma.enum('size', {
         small: 'small',
-        medium: 'default',
+        default: 'default',
         large: 'large',
       }),
       children: figma.children(['_ProgressBar.item', '_ProgressBar.item', '_ProgressBar.item']),
@@ -22,21 +22,21 @@ figma.connect(
 )
 
 figma.connect(
-  ProgressBarItem,
-  'https://www.figma.com/design/GCvY3Qv8czRgZgvl1dG6lp/Primer-Web?node-id=34334-68158&t=ZDPd1N3qXGmK3Jif-4',
+  ProgressBar.Item,
+  'https://www.figma.com/design/ff0wNELMnZwlXjXGNhSjES/Primer-Web--Community-?node-id=34334-68158',
   {
     props: {
       color: figma.enum('color', {
-        green: 'success.empahsis',
+        green: 'success.emphasis',
         blue: 'accent.emphasis',
         purple: 'done.emphasis',
-        orange: 'severe.empahsis',
+        orange: 'severe.emphasis',
         red: 'danger.emphasis',
         pink: 'sponsors.emphasis',
         yellow: 'attention.emphasis',
-        gray: 'neutral.epmhasis',
+        gray: 'neutral.emphasis',
       }),
     },
-    example: ({color}) => <ProgressBarItem bg={color} />,
+    example: ({color}) => <ProgressBar.Item bg={color} />,
   },
 )
