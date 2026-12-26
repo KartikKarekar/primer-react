@@ -1,5 +1,4 @@
 ---
-title: Spinner
 description: "Spinner shows that something is loading when you can't tell how long it will take."
 category: components
 status: alpha
@@ -53,7 +52,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Place it where the content will appear
 

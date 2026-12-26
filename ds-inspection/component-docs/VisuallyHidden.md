@@ -1,5 +1,4 @@
 ---
-title: VisuallyHidden
 description: 'VisuallyHidden hides text on screen but keeps it for screen readers.'
 category: components
 status: alpha
@@ -25,11 +24,11 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Prefer visible text when there is room
 
-**Don't**
+### Don't
 
 - Hide information that everyone would find useful
 

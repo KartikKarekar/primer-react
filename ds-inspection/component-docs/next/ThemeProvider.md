@@ -1,5 +1,4 @@
 ---
-title: ThemeProvider
 description: 'This is the next version of ThemeProvider. It sets the color mode and themes for everything inside it.'
 category: components
 status: alpha

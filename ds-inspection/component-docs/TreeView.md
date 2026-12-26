@@ -1,5 +1,4 @@
 ---
-title: TreeView
 description: 'TreeView is a list of nested items that can be expanded and collapsed.'
 category: components
 status: beta
@@ -63,14 +62,14 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Expand every parent of the current item
 - Remember which nested nodes were open
 - Give all items a leading visual, or none
 - Give it plenty of vertical space
 
-**Don't**
+### Don't
 
 - Put other buttons inside an item
 - Rely on people going more than 10 levels deep

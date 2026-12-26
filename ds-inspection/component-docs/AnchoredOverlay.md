@@ -1,5 +1,4 @@
 ---
-title: AnchoredOverlay
 description: 'AnchoredOverlay opens a floating surface positioned next to the element that opened it.'
 category: components
 status: alpha
@@ -42,7 +41,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Choose from the preset widths and heights
 - Provide a way to close the overlay from inside it

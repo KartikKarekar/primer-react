@@ -1,5 +1,4 @@
 ---
-title: SubNav
 description: 'SubNav is a horizontal row of links for a second level of navigation.'
 category: components
 status: alpha
@@ -45,7 +44,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Mark the current page
 

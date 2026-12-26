@@ -1,5 +1,4 @@
 ---
-title: RadioGroup
 description: 'RadioGroup shows a short list of options where only one can be chosen.'
 category: components
 status: alpha
@@ -62,7 +61,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Put the options in a logical order, stacked vertically
 - Preselect the most likely option

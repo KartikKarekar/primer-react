@@ -1,5 +1,4 @@
 ---
-title: SegmentedControl
 description: 'SegmentedControl lets people pick one of a few related options, and applies it at once.'
 category: components
 status: alpha
@@ -72,13 +71,13 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use 2 to 5 text segments, or up to 6 icon segments
 - Label segments with nouns or short phrases
 - On narrow screens, show icons only or switch to a menu
 
-**Don't**
+### Don't
 
 - Mix icon-only and text-only segments
 - Change an icon to show that it is selected

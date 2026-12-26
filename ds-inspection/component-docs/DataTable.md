@@ -1,5 +1,4 @@
 ---
-title: DataTable
 description: 'DataTable shows data in rows and columns. Each row is an item, and each column is a fact about it.'
 category: components
 status: alpha
@@ -42,13 +41,13 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**DataTable**
+#### DataTable colors
 
 | Applies to | Text                    |
 | :--------- | :---------------------- |
 | All        | `fgColor-muted` #59636E |
 
-**DataTable/Header**
+#### DataTable/Header
 
 | Subtitle | Actions | Filter | Text                      |
 | :------- | :------ | :----- | :------------------------ |
@@ -60,7 +59,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | false    | true    | true   | `fgColor-default` #1F2328 |
 | false    | true    | false  | –                         |
 
-**DataTable/ColumnHeaderCell**
+#### DataTable/ColumnHeaderCell
 
 | Sort    | Type     | Background              | Border                        | Text                      |
 | :------ | :------- | :---------------------- | :---------------------------- | :------------------------ |
@@ -70,7 +69,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | none    | empty    | `bgColor-muted` #F6F8FA | `borderColor-default` #D1D9E0 | `fgColor-muted` #59636E   |
 | none    | checkbox | `bgColor-muted` #F6F8FA | `borderColor-default` #D1D9E0 | –                         |
 
-**DataTable/TextCell**
+#### DataTable/TextCell
 
 | Loading | Placeholder | Border                        | Text                       |
 | :------ | :---------- | :---------------------------- | :------------------------- |
@@ -78,14 +77,14 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | false   | true        | `borderColor-default` #D1D9E0 | `fgColor-disabled` #818B98 |
 | true    | false       | `borderColor-default` #D1D9E0 | –                          |
 
-**DataTable/LabelCell**
+#### DataTable/LabelCell
 
 | Loading | Border                        | Text                      |
 | :------ | :---------------------------- | :------------------------ |
 | false   | `borderColor-default` #D1D9E0 | `fgColor-default` #1F2328 |
 | true    | `borderColor-default` #D1D9E0 | –                         |
 
-**DataTable/RowActionsCell**
+#### DataTable/RowActionsCell
 
 | Applies to | Border                        |
 | :--------- | :---------------------------- |
@@ -104,7 +103,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Sort by something sensible from the start, such as newest first
 - Align numbers to the end of the cell, so they are easy to compare
@@ -112,7 +111,7 @@ These are the outer layer and first text of each variant. A color without a toke
 - Start with about 20 rows per page
 - Show Blankslate when there is no data, and skeletons while loading
 
-**Don't**
+### Don't
 
 - Fill empty cells with "x" or "-"
 - Truncate text if it can wrap

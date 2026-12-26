@@ -1,5 +1,4 @@
 ---
-title: Text
 description: "Text applies Primer's text sizes and weights."
 category: components
 status: alpha
@@ -42,7 +41,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use tokens for text color
 

@@ -1,5 +1,4 @@
 ---
-title: Heading
 description: 'Heading titles a page or section and shows its place in the page structure.'
 category: components
 status: alpha
@@ -58,11 +57,11 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Choose the level from the page structure, and the size from the design
 
-**Don't**
+### Don't
 
 - Skip heading levels
 

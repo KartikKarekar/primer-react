@@ -1,5 +1,4 @@
 ---
-title: Textarea
 description: 'Textarea is a field for several lines of text.'
 category: components
 status: alpha
@@ -73,12 +72,12 @@ The text color is the label's. For the control itself, see the code tokens below
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Set the height to suggest how much to write
 - Keep the label and caption short
 
-**Don't**
+### Don't
 
 - Use a placeholder instead of a label
 

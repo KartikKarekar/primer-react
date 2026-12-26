@@ -1,5 +1,4 @@
 ---
-title: Label
 description: 'Label adds a short piece of metadata, such as a status or category.'
 category: components
 status: alpha
@@ -73,7 +72,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep it to one or two words
 - Make the text clear without its color, such as "Failed"

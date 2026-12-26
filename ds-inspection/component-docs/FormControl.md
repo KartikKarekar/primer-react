@@ -1,5 +1,4 @@
 ---
-title: FormControl
 description: 'FormControl connects a form field to its label, help text and validation message.'
 category: components
 status: alpha
@@ -46,20 +45,20 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**FormControl.Label**
+#### FormControl.Label
 
 | Disabled | Text                      |
 | :------- | :------------------------ |
 | false    | `fgColor-default` #1F2328 |
 | true     | `fgColor-muted` #59636E   |
 
-**FormControl.Caption**
+#### FormControl.Caption
 
 | Applies to | Text                    |
 | :--------- | :---------------------- |
 | All        | `fgColor-muted` #59636E |
 
-**FormControl.Validation**
+#### FormControl.Validation
 
 | Variant | Text                      |
 | :------ | :------------------------ |
@@ -78,13 +77,13 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Put the label above text fields
 - Explain format rules in the caption, before people make a mistake
 - Say how to fix an error
 
-**Don't**
+### Don't
 
 - Use a placeholder instead of a label
 

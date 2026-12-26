@@ -1,5 +1,4 @@
 ---
-title: Blankslate
 description: 'Blankslate fills an empty area and tells people why content is missing.'
 category: components
 status: draft
@@ -72,7 +71,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Explain the feature, not only that it is empty
 - Use simple, non-technical language for first-time users

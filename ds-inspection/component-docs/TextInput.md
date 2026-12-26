@@ -1,5 +1,4 @@
 ---
-title: TextInput
 description: 'TextInput is a field for one line of text.'
 category: components
 status: alpha
@@ -87,12 +86,12 @@ The text color is the label's. For the control itself, see the code tokens below
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Match the width to the expected value
 - Use a placeholder only as an example
 
-**Don't**
+### Don't
 
 - Put important information in the placeholder
 

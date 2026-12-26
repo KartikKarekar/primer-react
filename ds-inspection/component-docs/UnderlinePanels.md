@@ -1,5 +1,4 @@
 ---
-title: UnderlinePanels
 description: 'UnderlinePanels splits related content into tabs on the same page.'
 category: components
 status: draft
@@ -48,13 +47,13 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**UnderlinePanels**
+#### UnderlinePanels colors
 
 | Applies to | Border                        | Text                      |
 | :--------- | :---------------------------- | :------------------------ |
 | All        | `borderColor-default` #D1D9E0 | `fgColor-default` #1F2328 |
 
-**UnderlinePanels.Tab**
+#### UnderlinePanels.Tab
 
 | Selected | Border                                    | Text                      |
 | :------- | :---------------------------------------- | :------------------------ |
@@ -65,12 +64,12 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep labels short and specific
 - Keep to a few tabs, because they don't wrap on narrow screens
 
-**Don't**
+### Don't
 
 - Use labels such as "Tab 1"
 - Show loading counters. Primer's accessibility page advises against it until their contrast and text alternative are fixed

@@ -1,5 +1,4 @@
 ---
-title: ScrollableRegion
 description: 'ScrollableRegion makes content that scrolls usable with a keyboard.'
 category: components
 status: draft
@@ -23,7 +22,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Give it a name that describes the content
 

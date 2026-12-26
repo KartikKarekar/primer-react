@@ -1,5 +1,4 @@
 ---
-title: Popover
 description: 'Popover points at part of the page to bring attention to it.'
 category: components
 status: alpha
@@ -59,11 +58,11 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Always include a visible way to close it
 
-**Don't**
+### Don't
 
 - Show several at once
 

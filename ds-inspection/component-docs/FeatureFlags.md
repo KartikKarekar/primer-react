@@ -1,5 +1,4 @@
 ---
-title: FeatureFlags
 description: 'FeatureFlags turns Primer features on or off for everything inside it.'
 category: components
 status: draft
@@ -29,7 +28,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Wrap the smallest area that needs the flag
 

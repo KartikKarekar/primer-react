@@ -1,5 +1,4 @@
 ---
-title: Hidden
 description: 'Hidden hides content on the screen sizes you choose.'
 category: components
 status: draft
@@ -35,7 +34,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Don't**
+### Don't
 
 - Remove a feature on narrow screens without another way to reach it
 

@@ -1,5 +1,4 @@
 ---
-title: Radio
 description: 'Radio is a form control for choosing one option from a short list.'
 category: components
 status: alpha
@@ -56,7 +55,7 @@ The text color is the label's. For the control itself, see the code tokens below
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Make a choice required on the group, not on one radio button
 - Show validation on the group

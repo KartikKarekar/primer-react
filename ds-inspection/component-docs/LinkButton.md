@@ -1,5 +1,4 @@
 ---
-title: LinkButton
 description: 'LinkButton is a link that looks like a button.'
 category: components
 status: alpha
@@ -46,7 +45,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep labels short and on one line
 

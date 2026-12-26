@@ -1,5 +1,4 @@
 ---
-title: Token
 description: 'Token is a compact label for an object, often one of several that can be removed.'
 category: components
 status: alpha
@@ -63,7 +62,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**Token**
+#### Token colors
 
 | State   | Selected | Background                        | Border                         | Text                      |
 | :------ | :------- | :-------------------------------- | :----------------------------- | :------------------------ |
@@ -72,14 +71,14 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | default | true     | `bgColor-neutral-muted` #818B981F | `borderColor-emphasis` #818B98 | `fgColor-default` #1F2328 |
 | hover   | true     | `bgColor-neutral-muted` #818B981F | `borderColor-emphasis` #818B98 | `fgColor-default` #1F2328 |
 
-**IssueLabelToken**
+#### IssueLabelToken
 
 | Adaptive color (background) | Text                         |
 | :-------------------------- | :--------------------------- |
 | dark                        | `fgColor-onEmphasis` #FFFFFF |
 | light                       | `fgColor-default` #1F2328    |
 
-**AvatarToken**
+#### AvatarToken
 
 | State | Selected | Background                        | Border                         | Text                      |
 | :---- | :------- | :-------------------------------- | :----------------------------- | :------------------------ |
@@ -101,12 +100,12 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Say how many are hidden when space is short, such as "+3"
 - Give people a way to see every token
 
-**Don't**
+### Don't
 
 - Use tokens in place of buttons or links
 

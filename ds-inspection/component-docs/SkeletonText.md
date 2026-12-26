@@ -1,5 +1,4 @@
 ---
-title: SkeletonText
 description: 'SkeletonText holds the place of text that is still loading.'
 category: components
 status: alpha
@@ -60,7 +59,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Match the text size and likely number of lines
 - Limit the width to match the real text

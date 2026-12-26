@@ -1,5 +1,4 @@
 ---
-title: NavList
 description: 'NavList is a vertical list of navigation links, usually in a sidebar.'
 category: components
 status: alpha
@@ -50,19 +49,19 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**NavList**
+#### NavList colors
 
 | Applies to | Background                | Text                    |
 | :--------- | :------------------------ | :---------------------- |
 | All        | `bgColor-default` #FFFFFF | `fgColor-muted` #59636E |
 
-**NavList.Item/Default**
+#### NavList.Item/Default
 
 | Applies to | Text                      |
 | :--------- | :------------------------ |
 | All        | `fgColor-default` #1F2328 |
 
-**NavList.Item/SubItem**
+#### NavList.Item/SubItem
 
 | State    | Current selection | Background                                       | Text                       |
 | :------- | :---------------- | :----------------------------------------------- | :------------------------- |
@@ -73,13 +72,13 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | rest     | on                | `control-transparent-bgColor-selected` #818B9826 | `fgColor-default` #1F2328  |
 | hover    | on                | `control-transparent-bgColor-disabled` #EFF2F5   | `fgColor-default` #1F2328  |
 
-**NavList.Item/CollapseSection**
+#### NavList.Item/CollapseSection
 
 | Applies to | Text                      |
 | :--------- | :------------------------ |
 | All        | `fgColor-default` #1F2328 |
 
-**NavList.GroupHeading**
+#### NavList.GroupHeading
 
 | Applies to | Text                    |
 | :--------- | :---------------------- |
@@ -98,7 +97,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use short, plain labels
 - Mark one item as current

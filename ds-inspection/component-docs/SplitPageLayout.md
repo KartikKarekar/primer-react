@@ -1,5 +1,4 @@
 ---
-title: SplitPageLayout
 description: 'SplitPageLayout divides the full height of a page into a side pane and main content.'
 category: components
 status: alpha
@@ -33,7 +32,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Check that the pane stacks or collapses well on narrow screens
 

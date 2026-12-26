@@ -1,5 +1,4 @@
 ---
-title: AriaStatus
 description: 'AriaStatus announces an update to screen reader users when they are free to hear it.'
 category: components
 status: alpha
@@ -25,7 +24,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep messages short
 

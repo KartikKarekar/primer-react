@@ -33,7 +33,7 @@ A station turns green at 8/10. Station 6 started at 6/10 and moved up after fixe
 
 ## What to do next
 
-1. Get the checks onto `main`, and make the Figma check required. Stations 4 and 6 both need this to turn green.
+1. Make the Figma check required. The checks reach `main` with pull request 1, so this is what remains. Stations 4 and 6 both need it to turn green.
 2. Rename the last mismatched Figma properties: item 7 in the [Station 4 work order](work-orders/2026-12-24-work-order.md).
 3. Fix the form field labels and Textarea's placeholder: items 7 and 8 in the [Station 6 work order](work-orders/2026-12-24-station-6-work-order.md). Relinking old components was postponed, not dropped.
 4. Repeat the build test with a fresh AI tool: item 5 in the [Station 10 work order](work-orders/2026-12-25-station-10-work-order.md).

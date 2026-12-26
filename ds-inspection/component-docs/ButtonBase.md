@@ -1,5 +1,4 @@
 ---
-title: ButtonBase
 description: 'ButtonBase is the shared foundation that Button, IconButton and LinkButton are built on.'
 category: components
 status: alpha

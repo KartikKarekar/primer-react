@@ -1,5 +1,4 @@
 ---
-title: BranchName
 description: 'BranchName displays the name of a Git branch as a label, usually a link.'
 category: components
 status: alpha

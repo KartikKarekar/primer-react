@@ -1,5 +1,4 @@
 ---
-title: PageHeader
 description: 'PageHeader shows the title of a page with its actions, description and navigation.'
 category: components
 status: beta
@@ -67,7 +66,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - On narrow screens, use the parent link instead of a back button
 - On narrow screens, move the trailing action into a menu

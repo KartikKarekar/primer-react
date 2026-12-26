@@ -1,5 +1,4 @@
 ---
-title: DragHandle
 description: 'DragHandle is the divider people drag to resize a pane.'
 category: components
 status: alpha
@@ -36,7 +35,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Set sensible minimum and maximum widths
 - Let a double-click reset the width
@@ -69,22 +68,22 @@ import {DragHandle} from '@primer/react'
 
 #### DragHandle props
 
-| Prop                | Type                                           | Default                                       | Description                                                                                                                                                                              |
-| :------------------ | :--------------------------------------------- | :-------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `handleRef`         | `React.RefObject<HTMLDivElement>`              | –                                             | **Required.** Ref for imperative ARIA updates during drag                                                                                                                                |
-| `onDragStart`       | `(clientX: number) => void`                    | –                                             | **Required.** Called once when drag starts with initial cursor X position                                                                                                                |
-| `onDrag`            | `(value: number, isKeyboard: boolean) => void` | –                                             | **Required.** Called on each drag tick with cursor position (pointer) or delta (keyboard)                                                                                                |
-| `onDragEnd`         | `() => void`                                   | –                                             | **Required.** Called when drag operation completes                                                                                                                                       |
-| `onDoubleClick`     | `React.MouseEventHandler<HTMLDivElement>`      | –                                             | Reset width on double-click                                                                                                                                                              |
-| `aria-label`        | `string`                                       | –                                             | Accessible name for the slider. Defaults to `'Draggable pane splitter'`. Provide a context-specific or localized label for standalone usage. Ignored when `aria-labelledby` is provided. |
-| `aria-labelledby`   | `string`                                       | –                                             | Id of an element that labels the slider. Takes precedence over `aria-label`.                                                                                                             |
-| `aria-valuemin`     | `number`                                       | –                                             | ARIA slider min value                                                                                                                                                                    |
-| `aria-valuemax`     | `number`                                       | –                                             | ARIA slider max value                                                                                                                                                                    |
-| `aria-valuenow`     | `number`                                       | –                                             | ARIA slider current value                                                                                                                                                                |
-| `dragTargetRef`     | `React.RefObject<HTMLElement \| null>`         | –                                             | Ref to the element that receives drag-time styling/containment optimizations (e.g. the resizable pane). When omitted, those side effects are skipped.                                    |
-| `contentWrapperRef` | `React.RefObject<HTMLElement \| null>`         | –                                             | Ref to a content wrapper element that receives drag-time containment. Only needed for layouts (like PageLayout) that optimize sibling content during drag.                               |
-| `formatValueText`   | `(valueNow: number) => string`                 | `valueNow => `Pane width ${valueNow} pixels`` | Formats the `aria-valuetext` announced for the current width.                                                                                                                            |
-| `data-component`    | `string`                                       | –                                             | Value for the `data-component` attribute.                                                                                                                                                |
+| Prop                | Type                                           | Default                                           | Description                                                                                                                                                                              |
+| :------------------ | :--------------------------------------------- | :------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `handleRef`         | `React.RefObject<HTMLDivElement>`              | –                                                 | **Required.** Ref for imperative ARIA updates during drag                                                                                                                                |
+| `onDragStart`       | `(clientX: number) => void`                    | –                                                 | **Required.** Called once when drag starts with initial cursor X position                                                                                                                |
+| `onDrag`            | `(value: number, isKeyboard: boolean) => void` | –                                                 | **Required.** Called on each drag tick with cursor position (pointer) or delta (keyboard)                                                                                                |
+| `onDragEnd`         | `() => void`                                   | –                                                 | **Required.** Called when drag operation completes                                                                                                                                       |
+| `onDoubleClick`     | `React.MouseEventHandler<HTMLDivElement>`      | –                                                 | Reset width on double-click                                                                                                                                                              |
+| `aria-label`        | `string`                                       | –                                                 | Accessible name for the slider. Defaults to `'Draggable pane splitter'`. Provide a context-specific or localized label for standalone usage. Ignored when `aria-labelledby` is provided. |
+| `aria-labelledby`   | `string`                                       | –                                                 | Id of an element that labels the slider. Takes precedence over `aria-label`.                                                                                                             |
+| `aria-valuemin`     | `number`                                       | –                                                 | ARIA slider min value                                                                                                                                                                    |
+| `aria-valuemax`     | `number`                                       | –                                                 | ARIA slider max value                                                                                                                                                                    |
+| `aria-valuenow`     | `number`                                       | –                                                 | ARIA slider current value                                                                                                                                                                |
+| `dragTargetRef`     | `React.RefObject<HTMLElement \| null>`         | –                                                 | Ref to the element that receives drag-time styling/containment optimizations (e.g. the resizable pane). When omitted, those side effects are skipped.                                    |
+| `contentWrapperRef` | `React.RefObject<HTMLElement \| null>`         | –                                                 | Ref to a content wrapper element that receives drag-time containment. Only needed for layouts (like PageLayout) that optimize sibling content during drag.                               |
+| `formatValueText`   | `(valueNow: number) => string`                 | `` valueNow => `Pane width ${valueNow} pixels` `` | Formats the `aria-valuetext` announced for the current width.                                                                                                                            |
+| `data-component`    | `string`                                       | –                                                 | Value for the `data-component` attribute.                                                                                                                                                |
 
 ## Design and code differences
 

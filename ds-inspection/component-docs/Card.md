@@ -1,5 +1,4 @@
 ---
-title: Card
 description: 'Card is a container that groups related content and actions.'
 category: components
 status: draft
@@ -51,12 +50,12 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Give every card a clear, distinct label
 - Use one main action per card at most
 
-**Don't**
+### Don't
 
 - Make the card container itself clickable
 - Put a button or link inside another one

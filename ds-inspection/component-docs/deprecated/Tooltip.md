@@ -1,5 +1,4 @@
 ---
-title: Tooltip
 description: 'This older Tooltip shows text when people hover over or focus on an element.'
 category: components
 status: deprecated

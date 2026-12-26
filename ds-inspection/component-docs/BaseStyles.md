@@ -1,5 +1,4 @@
 ---
-title: BaseStyles
 description: 'BaseStyles sets the default text, color and link styles for everything inside it.'
 category: components
 status: alpha
@@ -32,7 +31,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Let components inherit from it instead of setting fonts again
 

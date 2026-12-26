@@ -1,5 +1,4 @@
 ---
-title: RelativeTime
 description: 'RelativeTime shows a date in a readable form, such as "2 days ago".'
 category: components
 status: alpha
@@ -34,11 +33,11 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Prefer long wording, such as "2 months ago"
 
-**Don't**
+### Don't
 
 - Use the very short format. It can't be translated by browsers, and some screen readers read "1m" as "1 meter"
 - Use relative time for a specific future event

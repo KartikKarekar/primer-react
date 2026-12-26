@@ -1,5 +1,4 @@
 ---
-title: Details
 description: 'Details shows or hides content when its button is activated.'
 category: components
 status: alpha
@@ -32,7 +31,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Say what will be shown in the button label
 - Start open if people are likely to miss something useful

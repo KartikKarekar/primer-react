@@ -1,5 +1,4 @@
 ---
-title: ThemeProvider
 description: 'ThemeProvider sets the color mode and themes for everything inside it.'
 category: components
 status: alpha
@@ -30,7 +29,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use tokens for colors, so they change with the theme
 

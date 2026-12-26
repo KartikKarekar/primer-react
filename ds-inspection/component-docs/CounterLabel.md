@@ -1,5 +1,4 @@
 ---
-title: CounterLabel
 description: 'CounterLabel adds a count to navigation items and buttons.'
 category: components
 status: alpha
@@ -61,7 +60,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Load all counts together, so the layout shifts only once
 

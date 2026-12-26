@@ -1,5 +1,4 @@
 ---
-title: IconButton
 description: 'IconButton is a button that shows an icon in place of a text label.'
 category: components
 status: alpha
@@ -104,12 +103,12 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Check that people understand the icon without its label
 - Use clearly different icons for different actions
 
-**Don't**
+### Don't
 
 - Rely on the color of the button to explain what it does
 

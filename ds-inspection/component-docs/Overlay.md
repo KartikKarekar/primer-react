@@ -1,5 +1,4 @@
 ---
-title: Overlay
 description: 'Overlay is the floating surface used by menus, panels and dialogs.'
 category: components
 status: alpha
@@ -30,14 +29,14 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**Overlay**
+#### Overlay colors
 
 | Header | Background                | Text                      |
 | :----- | :------------------------ | :------------------------ |
 | off    | `overlay-bgColor` #FFFFFF | –                         |
 | on     | `overlay-bgColor` #FFFFFF | `fgColor-default` #1F2328 |
 
-**OverlayHeader**
+#### OverlayHeader
 
 | Size   | Hasheading | Background                | Text                      |
 | :----- | :--------- | :------------------------ | :------------------------ |
@@ -45,7 +44,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | medium | on         | `overlay-bgColor` #FFFFFF | –                         |
 | large  | on         | `overlay-bgColor` #FFFFFF | `fgColor-default` #1F2328 |
 
-**OverlayFooter**
+#### OverlayFooter
 
 | Applies to | Background                | Text                      |
 | :--------- | :------------------------ | :------------------------ |
@@ -62,7 +61,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Choose from the preset widths and heights
 

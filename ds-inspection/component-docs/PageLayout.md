@@ -1,5 +1,4 @@
 ---
-title: PageLayout
 description: 'PageLayout arranges the header, main content, side pane and footer of a page.'
 category: components
 status: alpha
@@ -46,12 +45,12 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep the same structure from page to page
 - Check that panes stack in a sensible order on narrow screens
 
-**Don't**
+### Don't
 
 - Fill a sticky area with controls or long text
 

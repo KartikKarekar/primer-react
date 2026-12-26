@@ -1,5 +1,4 @@
 ---
-title: ProgressBar
 description: 'ProgressBar shows how complete something is, or how parts make up a whole.'
 category: components
 status: alpha
@@ -70,7 +69,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Show the value as text beside the bar
 

@@ -1,5 +1,4 @@
 ---
-title: TabNav
 description: 'TabNav is a row of links that look like folder tabs.'
 category: components
 status: deprecated
@@ -38,13 +37,13 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**TabNav**
+#### TabNav colors
 
 | Applies to | Border                        | Text                      |
 | :--------- | :---------------------------- | :------------------------ |
 | All        | `borderColor-default` #D1D9E0 | `fgColor-default` #1F2328 |
 
-**TabNav.Link**
+#### TabNav.Link
 
 | State    | Background                | Border                        | Text                      |
 | :------- | :------------------------ | :---------------------------- | :------------------------ |

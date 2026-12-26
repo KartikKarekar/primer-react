@@ -1,5 +1,4 @@
 ---
-title: Truncate
 description: 'Truncate shortens text that doesn''t fit and ends it with "…".'
 category: components
 status: alpha
@@ -25,7 +24,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Don't**
+### Don't
 
 - Truncate links, buttons or other controls
 

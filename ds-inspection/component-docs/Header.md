@@ -1,5 +1,4 @@
 ---
-title: Header
 description: 'Header is the bar at the top of every page, with the logo, global links and account controls.'
 category: components
 status: alpha

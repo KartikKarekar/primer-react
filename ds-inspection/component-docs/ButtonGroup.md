@@ -1,5 +1,4 @@
 ---
-title: ButtonGroup
 description: 'ButtonGroup joins related buttons into one row.'
 category: components
 status: alpha
@@ -63,12 +62,12 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use the default button style for most groups
 - Include one primary button at most
 
-**Don't**
+### Don't
 
 - Group buttons only because they are close together
 - Mix text and icon-only buttons, except in a split button

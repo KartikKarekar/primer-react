@@ -1,5 +1,4 @@
 ---
-title: Octicon
 description: "Octicon displays an icon from GitHub's icon set."
 category: components
 status: deprecated

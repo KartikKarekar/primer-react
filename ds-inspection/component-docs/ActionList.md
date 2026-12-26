@@ -1,5 +1,4 @@
 ---
-title: ActionList
 description: 'ActionList is a vertical list of interactive actions or options.'
 category: components
 status: beta
@@ -60,13 +59,13 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**ActionList**
+#### ActionList colors
 
 | Applies to | Background                | Text                    |
 | :--------- | :------------------------ | :---------------------- |
 | All        | `bgColor-default` #FFFFFF | `fgColor-muted` #59636E |
 
-**ActionList.Item/Default**
+#### ActionList.Item/Default
 
 | State    | Background                                     | Border                       | Text                      |
 | :------- | :--------------------------------------------- | :--------------------------- | :------------------------ |
@@ -76,7 +75,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | pressed  | `control-transparent-bgColor-active` #818B9826 | –                            | `fgColor-default` #1F2328 |
 | disabled | –                                              | –                            | `fgColor-muted` #59636E   |
 
-**ActionList.Item/SingleSelect**
+#### ActionList.Item/SingleSelect
 
 | State    | Background                                     | Border                       | Text                      |
 | :------- | :--------------------------------------------- | :--------------------------- | :------------------------ |
@@ -86,7 +85,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | pressed  | `control-transparent-bgColor-active` #818B9826 | –                            | `fgColor-default` #1F2328 |
 | disabled | –                                              | –                            | `fgColor-muted` #59636E   |
 
-**ActionList.Item/MultiSelect**
+#### ActionList.Item/MultiSelect
 
 | State    | Background                                     | Border                       | Text                      |
 | :------- | :--------------------------------------------- | :--------------------------- | :------------------------ |
@@ -96,7 +95,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | pressed  | `control-transparent-bgColor-active` #818B9826 | –                            | `fgColor-default` #1F2328 |
 | disabled | –                                              | –                            | `fgColor-muted` #59636E   |
 
-**ActionList.Item/RadioSelect**
+#### ActionList.Item/RadioSelect
 
 | State    | Background                                     | Border                       | Text                      |
 | :------- | :--------------------------------------------- | :--------------------------- | :------------------------ |
@@ -106,7 +105,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | pressed  | `control-transparent-bgColor-active` #818B9826 | –                            | `fgColor-default` #1F2328 |
 | disabled | –                                              | –                            | `fgColor-muted` #59636E   |
 
-**ActionList.Item/Danger**
+#### ActionList.Item/Danger
 
 | State   | Background                                | Border                       | Text                                   |
 | :------ | :---------------------------------------- | :--------------------------- | :------------------------------------- |
@@ -128,14 +127,14 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Put danger items at the end of the list
 - Ask for confirmation before a destructive action, or offer undo if it can be reversed
 - Use dividers between selectable items and plain actions
 - Explain why an inactive item is inactive
 
-**Don't**
+### Don't
 
 - Mix single and multiple selection in one list
 - Add dividers that only create clutter

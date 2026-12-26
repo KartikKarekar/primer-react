@@ -1,5 +1,4 @@
 ---
-title: KeybindingHint
 description: "KeybindingHint shows a keyboard shortcut with the right key symbols for the user's device."
 category: components
 status: draft
@@ -34,12 +33,12 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Show it at the end of a button or menu item, or in a tooltip
 - Use "Mod" so each platform shows its own key
 
-**Don't**
+### Don't
 
 - Show shortcuts that don't work in the current context
 

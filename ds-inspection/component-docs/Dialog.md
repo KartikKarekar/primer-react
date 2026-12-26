@@ -1,5 +1,4 @@
 ---
-title: Dialog
 description: "Dialog is a floating surface that asks for people's attention and blocks the page behind it."
 category: components
 status: alpha
@@ -81,12 +80,12 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep 16px of space around the content
 - Check that it works on small screens
 
-**Don't**
+### Don't
 
 - Put side navigation inside it
 - Use a side sheet for long forms

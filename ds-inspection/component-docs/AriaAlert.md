@@ -1,5 +1,4 @@
 ---
-title: AriaAlert
 description: 'AriaAlert announces an urgent message to screen reader users, interrupting what is being read.'
 category: components
 status: alpha
@@ -25,7 +24,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep messages short
 

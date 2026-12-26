@@ -1,5 +1,4 @@
 ---
-title: UnderlineNav
 description: 'UnderlineNav is a row of links styled as tabs, for moving between related pages.'
 category: components
 status: beta
@@ -54,13 +53,13 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**UnderlineNav**
+#### UnderlineNav colors
 
 | Applies to | Border                        | Text                      |
 | :--------- | :---------------------------- | :------------------------ |
 | All        | `borderColor-default` #D1D9E0 | `fgColor-default` #1F2328 |
 
-**UnderlineNav.Item**
+#### UnderlineNav.Item
 
 | State    | Border                                    | Text                      |
 | :------- | :---------------------------------------- | :------------------------ |
@@ -69,7 +68,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | hover    | –                                         | `fgColor-default` #1F2328 |
 | focus    | –                                         | `fgColor-default` #1F2328 |
 
-**UnderlineNav.OverflowMenu**
+#### UnderlineNav.OverflowMenu
 
 | Applies to | Text                      |
 | :--------- | :------------------------ |
@@ -88,14 +87,14 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Mark the current page when the page loads
 - Keep labels short, and match them to the page title
 - Give every item an icon, or none
 - Place it directly above the content it changes
 
-**Don't**
+### Don't
 
 - Use it for steps in order
 - Stack two directly on top of each other

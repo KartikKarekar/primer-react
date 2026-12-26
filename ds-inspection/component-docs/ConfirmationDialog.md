@@ -1,5 +1,4 @@
 ---
-title: ConfirmationDialog
 description: 'ConfirmationDialog asks people to confirm or cancel an important action.'
 category: components
 status: alpha
@@ -57,13 +56,13 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Write a specific title, such as "Delete repository?"
 - Name the action on the button, in one to three words
 - Use the danger style for destructive actions
 
-**Don't**
+### Don't
 
 - Write "Are you sure?"
 - Label the buttons "OK", "Yes" or "No"

@@ -1,5 +1,4 @@
 ---
-title: Timeline
 description: 'Timeline shows a series of events in order, joined by a vertical line.'
 category: components
 status: alpha
@@ -48,13 +47,13 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep events in time order
 - Use the same icon for the same type of event
 - Keep each event short
 
-**Don't**
+### Don't
 
 - Rely on the icon or color to explain an event
 

@@ -1,5 +1,4 @@
 ---
-title: Banner
 description: 'This is the next version of Banner. It adds separate parts, so you can build custom layouts.'
 category: components
 status: draft
@@ -52,7 +51,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Follow the content rules for Banner
 

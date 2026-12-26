@@ -1,5 +1,4 @@
 ---
-title: Announce
 description: 'Announce reads its text aloud to screen reader users when it appears or changes.'
 category: components
 status: draft
@@ -34,7 +33,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep messages short
 

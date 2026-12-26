@@ -1,5 +1,4 @@
 ---
-title: FilteredSearch
 description: 'FilteredSearch joins a filter menu and a search field.'
 category: components
 status: deprecated

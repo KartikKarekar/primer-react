@@ -1,5 +1,4 @@
 ---
-title: SkeletonAvatar
 description: 'SkeletonAvatar holds the place of an avatar that is still loading.'
 category: components
 status: alpha
@@ -60,7 +59,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use the same size and shape as the real avatar
 

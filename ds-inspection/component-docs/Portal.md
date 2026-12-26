@@ -1,5 +1,4 @@
 ---
-title: Portal
 description: 'Portal renders content in another part of the document, outside its parent.'
 category: components
 status: alpha

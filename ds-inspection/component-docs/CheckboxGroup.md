@@ -1,5 +1,4 @@
 ---
-title: CheckboxGroup
 description: 'CheckboxGroup shows a set of related checkboxes under one label.'
 category: components
 status: alpha
@@ -61,12 +60,12 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Put the options in a logical order
 - Say "(required)" in the group label if a choice is required
 
-**Don't**
+### Don't
 
 - Let one checkbox check or disable another
 

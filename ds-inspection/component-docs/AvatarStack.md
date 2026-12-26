@@ -1,5 +1,4 @@
 ---
-title: AvatarStack
 description: 'AvatarStack displays two or more avatars in an overlapping row.'
 category: components
 status: alpha
@@ -44,7 +43,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Show at least 2 avatars
 

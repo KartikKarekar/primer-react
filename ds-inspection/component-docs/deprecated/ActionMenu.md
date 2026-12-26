@@ -1,5 +1,4 @@
 ---
-title: ActionMenu
 description: 'This older ActionMenu builds a menu from a list of item objects.'
 category: components
 status: deprecated

@@ -1,5 +1,4 @@
 ---
-title: Tooltip
 description: 'Tooltip shows a short label or description when people hover over or focus on a control.'
 category: components
 status: beta
@@ -55,11 +54,11 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep the text short
 
-**Don't**
+### Don't
 
 - Repeat text that is already visible
 - Put it on plain text or a disabled control

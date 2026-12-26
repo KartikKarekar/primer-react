@@ -1,5 +1,4 @@
 ---
-title: InlineMessage
 description: 'InlineMessage tells people the result of an action, close to where it happened.'
 category: components
 status: alpha
@@ -74,7 +73,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep it to one short sentence
 

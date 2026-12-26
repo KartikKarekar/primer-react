@@ -1,5 +1,4 @@
 ---
-title: StateLabel
 description: 'StateLabel shows the status of an issue, pull request or alert.'
 category: components
 status: alpha
@@ -80,7 +79,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use the same words and icon for a status everywhere
 

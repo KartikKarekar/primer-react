@@ -1,5 +1,4 @@
 ---
-title: Tabs
 description: 'Tabs provides the behavior of a tabbed interface, without any styling.'
 category: components
 status: draft
@@ -44,7 +43,7 @@ The sections up to [Accessibility](#accessibility) apply to any platform. Names 
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use manual selection if a panel is slow to load
 

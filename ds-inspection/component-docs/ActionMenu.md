@@ -1,5 +1,4 @@
 ---
-title: ActionMenu
 description: 'ActionMenu is a button that opens a menu of quick actions or selections.'
 category: components
 status: beta
@@ -46,7 +45,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**ActionMenu**
+#### ActionMenu colors
 
 | Trigger                 | Open  | Align  | Text                                  |
 | :---------------------- | :---- | :----- | :------------------------------------ |
@@ -81,7 +80,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | button                  | false | center | `button-default-fgColor-rest` #25292E |
 | button                  | false | right  | `button-default-fgColor-rest` #25292E |
 
-**ActionMenu/Content**
+#### ActionMenu/Content
 
 | Applies to | Background                | Text                      |
 | :--------- | :------------------------ | :------------------------ |
@@ -97,12 +96,12 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Give every item an icon, or none of them
 - Keep the trailing visual for submenu arrows and keyboard shortcuts
 
-**Don't**
+### Don't
 
 - Put buttons, inputs or checkboxes inside the menu
 - Use an X icon in a selection menu, where it can be confused with a checkmark

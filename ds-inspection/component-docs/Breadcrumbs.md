@@ -1,5 +1,4 @@
 ---
-title: Breadcrumbs
 description: 'Breadcrumbs show where the current page sits in the site and link back to its parent pages.'
 category: components
 status: alpha
@@ -53,7 +52,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Make each item a link, ending with the current page
 - Keep to 10 items or fewer

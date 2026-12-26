@@ -1,5 +1,4 @@
 ---
-title: LabelGroup
 description: "LabelGroup lays out several labels and can hide those that don't fit."
 category: components
 status: alpha
@@ -38,7 +37,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Group labels that relate to the same thing
 

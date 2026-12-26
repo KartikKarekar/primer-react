@@ -1,5 +1,4 @@
 ---
-title: TopicTag
 description: 'TopicTag links to a topic, such as the subject of a repository.'
 category: components
 status: draft
@@ -57,7 +56,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Put several together in a group
 

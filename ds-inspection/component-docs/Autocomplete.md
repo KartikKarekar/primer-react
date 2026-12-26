@@ -1,5 +1,4 @@
 ---
-title: Autocomplete
 description: 'Autocomplete lets people filter a list of options and pick one or more values for a field.'
 category: components
 status: alpha
@@ -59,12 +58,12 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Order options by how likely they are to be picked, or alphabetically
 - Change the filter if the default, which ignores letter case, doesn't suit the content
 
-**Don't**
+### Don't
 
 - Turn filtering off
 

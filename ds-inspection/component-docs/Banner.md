@@ -1,5 +1,4 @@
 ---
-title: Banner
 description: 'Banner highlights important information.'
 category: components
 status: alpha
@@ -83,13 +82,13 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Place it near the section it is about, or above the page title if it applies to the whole page
 - Remember that someone dismissed it, when that makes sense
 - Use the flush style only in tight spaces, such as dialogs and tables
 
-**Don't**
+### Don't
 
 - Make it dismissible if closing it would hide something critical
 - Use more than two actions

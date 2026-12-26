@@ -1,5 +1,4 @@
 ---
-title: SkeletonBox
 description: 'SkeletonBox holds the place of content that is still loading, such as an image.'
 category: components
 status: alpha
@@ -46,7 +45,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Match the size of the real content, so the layout doesn't jump
 

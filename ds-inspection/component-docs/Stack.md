@@ -1,5 +1,4 @@
 ---
-title: Stack
 description: 'Stack arranges items in a row or column with even spacing.'
 category: components
 status: alpha
@@ -35,7 +34,7 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Change direction by screen size, so content reflows
 - Use smaller gaps for items that belong together

@@ -1,5 +1,4 @@
 ---
-title: Select
 description: 'Select lets people choose one option from a dropdown list.'
 category: components
 status: alpha
@@ -75,12 +74,12 @@ The text color is the label's. For the control itself, see the code tokens below
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Preselect an option when possible
 - Order options logically. Alphabetical is a good default
 
-**Don't**
+### Don't
 
 - Use a placeholder instead of a label
 - Start options with an emoji. It breaks typing to find an option

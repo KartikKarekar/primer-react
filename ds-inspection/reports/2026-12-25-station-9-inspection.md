@@ -1,6 +1,6 @@
 # Inspection Report: Primer, Station 9
 
-_Inspected: 2026-12-25 · Technician: Claude Code (Opus 5.6) · First inspection of this station_
+Inspected: 2026-12-25 · Technician: Claude Code (Opus 5.6) · First inspection of this station
 
 ## The short version
 

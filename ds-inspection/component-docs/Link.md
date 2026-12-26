@@ -1,5 +1,4 @@
 ---
-title: Link
 description: 'Link takes people to another page or resource.'
 category: components
 status: alpha
@@ -68,12 +67,12 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Keep the text to a few words that say where it goes
 - Underline links within text
 
-**Don't**
+### Don't
 
 - Write "click here" or "read more"
 

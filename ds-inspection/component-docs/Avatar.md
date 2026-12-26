@@ -1,5 +1,4 @@
 ---
-title: Avatar
 description: 'Avatar is an image that represents a user or organization.'
 category: components
 status: alpha
@@ -73,7 +72,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use the available sizes, from 16px to 64px
 

@@ -1,5 +1,4 @@
 ---
-title: IssueLabel
 description: 'IssueLabel shows a GitHub issue label, in a preset or custom color.'
 category: components
 status: alpha
@@ -70,7 +69,7 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Use a preset color when you can
 

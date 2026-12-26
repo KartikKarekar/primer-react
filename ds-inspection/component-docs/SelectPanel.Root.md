@@ -1,5 +1,4 @@
 ---
-title: SelectPanel.Root
 description: "SelectPanel.Root builds a SelectPanel from separate parts, for layouts the standard version can't do."
 category: components
 status: alpha

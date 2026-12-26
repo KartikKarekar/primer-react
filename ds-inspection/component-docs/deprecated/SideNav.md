@@ -1,5 +1,4 @@
 ---
-title: SideNav
 description: 'SideNav is a vertical list of links.'
 category: components
 status: deprecated

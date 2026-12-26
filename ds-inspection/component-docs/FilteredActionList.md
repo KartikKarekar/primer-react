@@ -1,5 +1,4 @@
 ---
-title: FilteredActionList
 description: 'FilteredActionList is a list of options with a filter field above it.'
 category: components
 status: draft

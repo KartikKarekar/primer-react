@@ -1,5 +1,4 @@
 ---
-title: UnderlineNav
 description: 'This older UnderlineNav is a row of links styled as tabs.'
 category: components
 status: deprecated

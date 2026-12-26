@@ -1,5 +1,4 @@
 ---
-title: Flash
 description: 'Flash shows a message about the result of an action.'
 category: components
 status: deprecated

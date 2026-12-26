@@ -1,5 +1,4 @@
 ---
-title: SelectPanel
 description: 'This experimental SelectPanel builds a filterable selection panel from separate parts.'
 category: components
 status: deprecated

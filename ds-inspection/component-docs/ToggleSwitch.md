@@ -1,5 +1,4 @@
 ---
-title: ToggleSwitch
 description: 'ToggleSwitch turns a setting on or off at once.'
 category: components
 status: alpha
@@ -85,12 +84,12 @@ The text color is the label's. For the control itself, see the code tokens below
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Name the setting, such as "Discussions"
 - Place revealed content after the switch
 
-**Don't**
+### Don't
 
 - Describe the state in the label
 - Use it for mixed values

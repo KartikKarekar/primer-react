@@ -1,5 +1,4 @@
 ---
-title: ActionBar
 description: 'ActionBar is a horizontal row of buttons, with optional dividers and an overflow menu.'
 category: components
 status: alpha
@@ -46,13 +45,13 @@ Use the token, not the hex value. In CSS, write a token as `--token-name`.
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Give all buttons the same type of content: icon, text, or text with icon
 - Use the invisible style for icon buttons and the default style for text buttons
 - Add at least 8px of padding when the bar sits inside a bordered component
 
-**Don't**
+### Don't
 
 - Use the primary button style in the bar
 - Add controls that aren't buttons

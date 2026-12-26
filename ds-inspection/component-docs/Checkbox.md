@@ -1,5 +1,4 @@
 ---
-title: Checkbox
 description: 'Checkbox is a form control for choosing one or more options.'
 category: components
 status: alpha
@@ -64,12 +63,12 @@ The text color is the label's. For the control itself, see the code tokens below
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Put related checkboxes in a CheckboxGroup
 - Show validation on the group, not on one checkbox
 
-**Don't**
+### Don't
 
 - Hide the label
 

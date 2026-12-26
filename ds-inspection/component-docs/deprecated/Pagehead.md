@@ -1,5 +1,4 @@
 ---
-title: Pagehead
 description: 'Pagehead shows the title of a page above a divider.'
 category: components
 status: deprecated

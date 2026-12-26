@@ -1,5 +1,4 @@
 ---
-title: ActionList
 description: 'This older ActionList builds a list from a list of item objects.'
 category: components
 status: deprecated

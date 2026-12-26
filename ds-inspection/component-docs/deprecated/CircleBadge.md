@@ -1,5 +1,4 @@
 ---
-title: CircleBadge
 description: 'CircleBadge shows the logo of a third-party service inside a circle.'
 category: components
 status: deprecated

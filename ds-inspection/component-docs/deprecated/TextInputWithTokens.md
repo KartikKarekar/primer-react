@@ -1,5 +1,4 @@
 ---
-title: TextInputWithTokens
 description: 'TextInputWithTokens is a text field that holds a list of values as tokens.'
 category: components
 status: deprecated

@@ -1,5 +1,4 @@
 ---
-title: Pagination
 description: 'Pagination is a row of links for moving through pages of content.'
 category: components
 status: alpha
@@ -46,13 +45,13 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 
 ### Colors in the design
 
-**Pagination**
+#### Pagination colors
 
 | Applies to | Text                    |
 | :--------- | :---------------------- |
 | All        | `fgColor-muted` #59636E |
 
-**Pagination.Page**
+#### Pagination.Page
 
 | State   | Background                        | Border                        | Text                         |
 | :------ | :-------------------------------- | :---------------------------- | :--------------------------- |
@@ -60,7 +59,7 @@ Use the token, not the hex value. Hex values are for the light theme only. In CS
 | hover   | –                                 | `borderColor-default` #D1D9E0 | `fgColor-default` #1F2328    |
 | current | `bgColor-accent-emphasis` #0969DA | –                             | `fgColor-onEmphasis` #FFFFFF |
 
-**Pagination.PageDirection**
+#### Pagination.PageDirection
 
 | State    | Border                        | Text                    |
 | :------- | :---------------------------- | :---------------------- |
@@ -80,13 +79,13 @@ These are the outer layer and first text of each variant. A color without a toke
 
 ## Content and layout
 
-**Do**
+### Do
 
 - Give every page its own URL
 - Place it after the content
 - Balance the number of items per page
 
-**Don't**
+### Don't
 
 - Hide the page numbers on narrow screens only. People who zoom in would lose them
 

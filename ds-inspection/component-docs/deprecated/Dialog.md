@@ -1,5 +1,4 @@
 ---
-title: Dialog
 description: 'This older Dialog shows content on top of the page.'
 category: components
 status: deprecated
