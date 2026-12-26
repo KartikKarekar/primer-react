@@ -1,0 +1,67 @@
+.Page {
+  padding: var(--base-size-24);
+}
+
+.PageTitle {
+  margin: 0;
+  font: var(--text-title-shorthand-large);
+}
+
+.Section {
+  margin-top: var(--base-size-40);
+}
+
+.SectionTitle {
+  padding-bottom: var(--base-size-8);
+  margin: 0 0 var(--base-size-16);
+  font: var(--text-title-shorthand-medium);
+  border-bottom: var(--borderWidth-thin) solid var(--borderColor-default);
+}
+
+.Grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: var(--base-size-16);
+}
+
+.Item {
+  min-width: 0;
+  padding: var(--base-size-16);
+  border: var(--borderWidth-thin) solid var(--borderColor-muted);
+  border-radius: var(--borderRadius-large);
+}
+
+.ItemWide {
+  grid-column: 1 / -1;
+}
+
+.ItemTitle {
+  margin: 0 0 var(--base-size-12);
+  font: var(--text-body-shorthand-small);
+}
+
+.ItemTitle a {
+  color: var(--fgColor-muted);
+}
+
+.ItemNote {
+  color: var(--fgColor-muted);
+}
+
+.ItemPreview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--base-size-12);
+  align-items: flex-start;
+}
+
+.Variant {
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* Some components, such as ProgressBar, take their width from their container */
+.Variant:only-child,
+.ItemWide .Variant {
+  flex: 1 0 100%;
+}

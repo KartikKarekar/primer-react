@@ -30,6 +30,7 @@ export default defineMain({
   storySorts: [
     (a: StorySortEntry, b: StorySortEntry) => {
       const defaultOrder: StorySortOrder = [
+        'Playground',
         [
           // Match on any story that leads with "Components"
           'Components',
