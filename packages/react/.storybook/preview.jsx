@@ -8,6 +8,8 @@ import {clsx} from 'clsx'
 
 import './storybook.css'
 import './primitives-v8.css'
+import '../src/themes/earthy-light/fonts.css'
+import '../src/themes/earthy-light/index.css'
 import addonA11y from '@storybook/addon-a11y'
 import addonLinks from '@storybook/addon-links'
 import addonDocs from '@storybook/addon-docs'
@@ -40,6 +42,7 @@ const primerThemes = [
   {value: 'light_colorblind', left: '☀️', title: 'Light Protanopia & Deuteranopia'},
   {value: 'light_tritanopia', left: '☀️', title: 'Light Tritanopia'},
   {value: 'light_high_contrast', left: '☀️', title: 'Light High Contrast'},
+  {value: 'earthy_light', left: '☀️', title: 'Earthy Light'},
   {value: 'dark', left: '🌗', title: 'Dark'},
   {value: 'dark_dimmed', left: '🌗', title: 'Dark Dimmed'},
   {value: 'dark_colorblind', left: '🌗', title: 'Dark Protanopia & Deuteranopia'},
@@ -82,10 +85,10 @@ export default definePreview({
     (Story, context) => {
       const {colorScheme} = context.globals
       useEffect(() => {
-        const colorMode = colorScheme.startsWith('light') ? 'light' : 'dark'
+        const colorMode = colorScheme.includes('light') ? 'light' : 'dark'
         document.body.setAttribute('data-color-mode', colorMode)
 
-        const lightTheme = colorScheme.startsWith('light') ? colorScheme : undefined
+        const lightTheme = colorScheme.includes('light') ? colorScheme : undefined
         document.body.setAttribute('data-light-theme', lightTheme)
 
         const darkTheme = colorScheme.startsWith('dark') ? colorScheme : undefined
@@ -110,7 +113,7 @@ export default definePreview({
               id="story"
               className={clsx(context.globals.colorScheme === 'all' && 'story-wrap-grid', 'story-wrap')}
               data-color-mode={theme.startsWith('dark') ? 'dark' : 'light'}
-              data-light-theme={theme.startsWith('light') ? theme : undefined}
+              data-light-theme={theme.includes('light') ? theme : undefined}
               data-dark-theme={theme.startsWith('dark') ? theme : undefined}
             >
               <BaseStyles>

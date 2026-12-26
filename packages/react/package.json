@@ -26,6 +26,8 @@
       "types": "./dist/test-helpers.d.ts",
       "default": "./dist/test-helpers.js"
     },
+    "./themes/earthy-light.css": "./dist/themes/earthy-light/index.css",
+    "./themes/earthy-light/fonts.css": "./dist/themes/earthy-light/fonts.css",
     "./generated/components.json": "./generated/components.json",
     "./generated/hooks.json": "./generated/hooks.json"
   },

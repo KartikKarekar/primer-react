@@ -1,0 +1,444 @@
+/*
+ * Earthy Light base values.
+ *
+ * The only place that holds real colors, fonts, text sizes and corners.
+ * It mirrors the "Earthy Light - Base Tokens" library in Figma, with the same names.
+ * Change a value here and theme.css follows.
+ *
+ * The groups keep Primer's names, so terracotta is under "blue", the ramp Primer
+ * uses for links and accents.
+ */
+[data-color-mode='light'][data-light-theme='earthy_light'],
+[data-color-mode='auto'][data-light-theme='earthy_light'] {
+  /* Core colors */
+  --base-color-white: #fdfaf5; /* Paper tint: page background */
+  --base-color-black: #2e211a; /* Black soil: headings and body text */
+  --base-color-transparent: #fdfaf500;
+
+  /* base/color/neutral */
+  --base-color-neutral-0: var(--base-color-white);
+  --base-color-neutral-1: #f6efe4; /* Handmade paper: header and panels */
+  --base-color-neutral-2: #f1e8da;
+  --base-color-neutral-3: #eee4d4;
+  --base-color-neutral-4: #ebe0ce;
+  --base-color-neutral-5: #e9dcc9;
+  --base-color-neutral-6: #e6d8c3; /* Sandstone: borders */
+  --base-color-neutral-7: #d6c6ae;
+  --base-color-neutral-8: #93816f;
+  --base-color-neutral-9: #5e5048; /* Basalt: secondary text */
+  --base-color-neutral-10: #52443c;
+  --base-color-neutral-11: #453830;
+  --base-color-neutral-12: #3a2c25;
+  --base-color-neutral-13: var(--base-color-black);
+
+  /* base/color/blue */
+  --base-color-blue-0: #fbebe1;
+  --base-color-blue-1: #edcfbe;
+  --base-color-blue-2: #ddad96;
+  --base-color-blue-3: #ca8a6e;
+  --base-color-blue-4: #b66546;
+  --base-color-blue-5: #9a4326; /* Terracotta: links and buttons */
+  --base-color-blue-6: #82371e;
+  --base-color-blue-7: #6a2b16;
+  --base-color-blue-8: #54200f;
+  --base-color-blue-9: #3e1608;
+
+  /* base/color/green */
+  --base-color-green-0: #ebf1e0;
+  --base-color-green-1: #d1d8c2;
+  --base-color-green-2: #b3bba0;
+  --base-color-green-3: #939e7d;
+  --base-color-green-4: #747f5a;
+  --base-color-green-5: #56613a; /* Neem: success and secondary accent */
+  --base-color-green-6: #485230;
+  --base-color-green-7: #3b4326;
+  --base-color-green-8: #2e341d;
+  --base-color-green-9: #212714;
+
+  /* base/color/yellow */
+  --base-color-yellow-0: #f8eecf;
+  --base-color-yellow-1: #ead29d;
+  --base-color-yellow-2: #dbaf5f;
+  --base-color-yellow-3: #c98a1b; /* Turmeric: decoration only, never text */
+  --base-color-yellow-4: #a47115;
+  --base-color-yellow-5: #80590f; /* Dark turmeric: attention */
+  --base-color-yellow-6: #6a4a0a;
+  --base-color-yellow-7: #563b07;
+  --base-color-yellow-8: #422d04;
+  --base-color-yellow-9: #2f1f02;
+
+  /* base/color/orange */
+  --base-color-orange-0: #fcecd8;
+  --base-color-orange-1: #ebd2b6;
+  --base-color-orange-2: #d8b490;
+  --base-color-orange-3: #c49469;
+  --base-color-orange-4: #af7341;
+  --base-color-orange-5: #95531f; /* Burnt ochre: severe */
+  --base-color-orange-6: #7d4417;
+  --base-color-orange-7: #65360f;
+  --base-color-orange-8: #4f2808;
+  --base-color-orange-9: #391b03;
+
+  /* base/color/red */
+  --base-color-red-0: #fceae9;
+  --base-color-red-1: #f3cbca;
+  --base-color-red-2: #e6a8a8;
+  --base-color-red-3: #d78285;
+  --base-color-red-4: #c45963;
+  --base-color-red-5: #a83446; /* Madder red: danger */
+  --base-color-red-6: #8d2a39;
+  --base-color-red-7: #74202d;
+  --base-color-red-8: #5b1621;
+  --base-color-red-9: #440d16;
+
+  /* base/color/purple */
+  --base-color-purple-0: #f4ebf5;
+  --base-color-purple-1: #dfd1e0;
+  --base-color-purple-2: #c6b2c8;
+  --base-color-purple-3: #ad93b0;
+  --base-color-purple-4: #937396;
+  --base-color-purple-5: #76557a; /* Soft plum: done */
+  --base-color-purple-6: #634666;
+  --base-color-purple-7: #503853;
+  --base-color-purple-8: #3e2b41;
+  --base-color-purple-9: #2d1e2f;
+
+  /* base/color/pink */
+  --base-color-pink-0: #f8eaee;
+  --base-color-pink-1: #eccfd8;
+  --base-color-pink-2: #dcb0be;
+  --base-color-pink-3: #ca8fa2;
+  --base-color-pink-4: #b76d87;
+  --base-color-pink-5: #9d4f6c; /* Rose: sponsors */
+  --base-color-pink-6: #834059;
+  --base-color-pink-7: #693146;
+  --base-color-pink-8: #512335;
+  --base-color-pink-9: #3a1624;
+
+  /* base/color/coral */
+  --base-color-coral-0: #f9ebe6;
+  --base-color-coral-1: #eec6b7;
+  --base-color-coral-2: #de9b81;
+  --base-color-coral-3: #c4714f;
+  --base-color-coral-4: #ac6142;
+  --base-color-coral-5: #945136;
+  --base-color-coral-6: #7d4229;
+  --base-color-coral-7: #67331e;
+  --base-color-coral-8: #512512;
+  --base-color-coral-9: #3d1808;
+
+  /* Shades between two steps, for hover, pressed and disabled states */
+  --base-color-state-blue-hover: #8f3e22;
+  --base-color-state-blue-active: #84381f;
+  --base-color-state-blue-disabled: #deb099;
+  --base-color-state-blue-muted-hover: #f5e0d3;
+  --base-color-state-green-muted-strong: #e1e7d4;
+  --base-color-state-red-strong: #9d3041;
+
+  /* See-through colors, named by color and opacity. Update these when that color changes. */
+  --base-color-alpha-neutral-0-20: #fdfaf533;
+  --base-color-alpha-neutral-0-80: #fdfaf5cc;
+  --base-color-alpha-neutral-6-50: #e6d8c380;
+  --base-color-alpha-neutral-6-70: #e6d8c3b3;
+  --base-color-alpha-neutral-7-40: #d6c6ae66;
+  --base-color-alpha-neutral-8-10: #93816f1a;
+  --base-color-alpha-neutral-8-12: #93816f1f;
+  --base-color-alpha-neutral-8-15: #93816f26;
+  --base-color-alpha-neutral-13-4: #2e211a0a;
+  --base-color-alpha-neutral-13-5: #2e211a0d;
+  --base-color-alpha-neutral-13-15: #2e211a26;
+  --base-color-alpha-neutral-13-20: #2e211a33;
+  --base-color-alpha-neutral-13-40: #2e211a66;
+  --base-color-alpha-blue-3-40: #ca8a6e66;
+  --base-color-alpha-blue-5-5: #9a43260d;
+  --base-color-alpha-blue-5-10: #9a43261a;
+  --base-color-alpha-blue-5-20: #9a432633;
+  --base-color-alpha-blue-5-50: #9a432680;
+  --base-color-alpha-blue-9-10: #3e16081a;
+  --base-color-alpha-blue-9-20: #3e160833;
+  --base-color-alpha-blue-9-30: #3e16084d;
+  --base-color-alpha-green-3-40: #939e7d66;
+  --base-color-alpha-yellow-3-40: #c98a1b66;
+  --base-color-alpha-orange-3-40: #c4946966;
+  --base-color-alpha-red-0-40: #fceae966;
+  --base-color-alpha-red-3-40: #d7828566;
+  --base-color-alpha-red-5-5: #a834460d;
+  --base-color-alpha-red-5-10: #a834461a;
+  --base-color-alpha-red-5-50: #a8344680;
+  --base-color-alpha-red-9-20: #440d1633;
+  --base-color-alpha-purple-3-40: #ad93b066;
+  --base-color-alpha-pink-3-40: #ca8fa266;
+  --base-color-alpha-shadow-1: #8a6a5003;
+  --base-color-alpha-shadow-2: #8a6a5005;
+  --base-color-alpha-shadow-4: #8a6a500a;
+  --base-color-alpha-shadow-5: #8a6a500d;
+  --base-color-alpha-shadow-11: #8a6a501c;
+  --base-color-alpha-shadow-14: #8a6a5024;
+  --base-color-alpha-shadow-22: #8a6a5038;
+
+  /* base/display/color/gray */
+  --base-display-color-gray-0: #eff0f3;
+  --base-display-color-gray-1: #dedfe4;
+  --base-display-color-gray-2: #bfc2c9;
+  --base-display-color-gray-3: #a7aab5;
+  --base-display-color-gray-4: #868a96;
+  --base-display-color-gray-5: #696c77;
+  --base-display-color-gray-6: #5e6067;
+  --base-display-color-gray-7: #4e4f53;
+  --base-display-color-gray-8: #404143;
+  --base-display-color-gray-9: #2d2d2e;
+
+  /* base/display/color/auburn */
+  --base-display-color-auburn-0: #f3efef;
+  --base-display-color-auburn-1: #e6dfde;
+  --base-display-color-auburn-2: #ccbfbd;
+  --base-display-color-auburn-3: #bba7a4;
+  --base-display-color-auburn-4: #a18681;
+  --base-display-color-auburn-5: #886761;
+  --base-display-color-auburn-6: #775a55;
+  --base-display-color-auburn-7: #644b47;
+  --base-display-color-auburn-8: #4f3b39;
+  --base-display-color-auburn-9: #382a28;
+
+  /* base/display/color/brown */
+  --base-display-color-brown-0: #f2f0ec;
+  --base-display-color-brown-1: #e1ded8;
+  --base-display-color-brown-2: #c8c1b6;
+  --base-display-color-brown-3: #b3a999;
+  --base-display-color-brown-4: #998a75;
+  --base-display-color-brown-5: #796c5a;
+  --base-display-color-brown-6: #6a5e4f;
+  --base-display-color-brown-7: #5a5043;
+  --base-display-color-brown-8: #483f36;
+  --base-display-color-brown-9: #332c26;
+
+  /* base/display/color/orange */
+  --base-display-color-orange-0: #f8eee5;
+  --base-display-color-orange-1: #f0dccc;
+  --base-display-color-orange-2: #e0bea4;
+  --base-display-color-orange-3: #d6a27f;
+  --base-display-color-orange-4: #c37d58;
+  --base-display-color-orange-5: #9a4326;
+  --base-display-color-orange-6: #85553b;
+  --base-display-color-orange-7: #734833;
+  --base-display-color-orange-8: #5b3928;
+  --base-display-color-orange-9: #43291d;
+
+  /* base/display/color/yellow */
+  --base-display-color-yellow-0: #f9f0d1;
+  --base-display-color-yellow-1: #f1dfad;
+  --base-display-color-yellow-2: #d6bd8a;
+  --base-display-color-yellow-3: #c0a673;
+  --base-display-color-yellow-4: #c98a1b;
+  --base-display-color-yellow-5: #826b44;
+  --base-display-color-yellow-6: #6f5a38;
+  --base-display-color-yellow-7: #614e30;
+  --base-display-color-yellow-8: #4e3e25;
+  --base-display-color-yellow-9: #372b18;
+
+  /* base/display/color/lemon */
+  --base-display-color-lemon-0: #f7f1d2;
+  --base-display-color-lemon-1: #ebe0ab;
+  --base-display-color-lemon-2: #cec08a;
+  --base-display-color-lemon-3: #b9aa74;
+  --base-display-color-lemon-4: #998956;
+  --base-display-color-lemon-5: #7a6c43;
+  --base-display-color-lemon-6: #6c5e3a;
+  --base-display-color-lemon-7: #5a4d2f;
+  --base-display-color-lemon-8: #483d24;
+  --base-display-color-lemon-9: #352c18;
+
+  /* base/display/color/olive */
+  --base-display-color-olive-0: #f4f2d7;
+  --base-display-color-olive-1: #e2e2b6;
+  --base-display-color-olive-2: #c1c48d;
+  --base-display-color-olive-3: #a5ab75;
+  --base-display-color-olive-4: #858c5b;
+  --base-display-color-olive-5: #56613a;
+  --base-display-color-olive-6: #5a6141;
+  --base-display-color-olive-7: #4c533a;
+  --base-display-color-olive-8: #3d4330;
+  --base-display-color-olive-9: #2b2e23;
+
+  /* base/display/color/lime */
+  --base-display-color-lime-0: #eff3da;
+  --base-display-color-lime-1: #dae3ba;
+  --base-display-color-lime-2: #b6c78c;
+  --base-display-color-lime-3: #9aae72;
+  --base-display-color-lime-4: #7d9159;
+  --base-display-color-lime-5: #607046;
+  --base-display-color-lime-6: #54633e;
+  --base-display-color-lime-7: #455235;
+  --base-display-color-lime-8: #37432c;
+  --base-display-color-lime-9: #262d1e;
+
+  /* base/display/color/green */
+  --base-display-color-green-0: #e6f5e0;
+  --base-display-color-green-1: #cbe6c2;
+  --base-display-color-green-2: #a1ca92;
+  --base-display-color-green-3: #85b274;
+  --base-display-color-green-4: #68925d;
+  --base-display-color-green-5: #54744e;
+  --base-display-color-green-6: #496346;
+  --base-display-color-green-7: #3d533e;
+  --base-display-color-green-8: #334335;
+  --base-display-color-green-9: #252f27;
+
+  /* base/display/color/pine */
+  --base-display-color-pine-0: #e1f5e6;
+  --base-display-color-pine-1: #c2e6ca;
+  --base-display-color-pine-2: #96c89a;
+  --base-display-color-pine-3: #81b388;
+  --base-display-color-pine-4: #64936c;
+  --base-display-color-pine-5: #4d7255;
+  --base-display-color-pine-6: #43644b;
+  --base-display-color-pine-7: #385340;
+  --base-display-color-pine-8: #2c4334;
+  --base-display-color-pine-9: #1f2f25;
+
+  /* base/display/color/teal */
+  --base-display-color-teal-0: #e3f5ef;
+  --base-display-color-teal-1: #c3e6dc;
+  --base-display-color-teal-2: #93c9ba;
+  --base-display-color-teal-3: #7cb2a6;
+  --base-display-color-teal-4: #5d9087;
+  --base-display-color-teal-5: #4a756f;
+  --base-display-color-teal-6: #3f6663;
+  --base-display-color-teal-7: #335452;
+  --base-display-color-teal-8: #274243;
+  --base-display-color-teal-9: #1c3233;
+
+  /* base/display/color/cyan */
+  --base-display-color-cyan-0: #def5f5;
+  --base-display-color-cyan-1: #bbe6e7;
+  --base-display-color-cyan-2: #8ccbd2;
+  --base-display-color-cyan-3: #75b4ba;
+  --base-display-color-cyan-4: #569197;
+  --base-display-color-cyan-5: #437479;
+  --base-display-color-cyan-6: #396468;
+  --base-display-color-cyan-7: #2f5356;
+  --base-display-color-cyan-8: #244345;
+  --base-display-color-cyan-9: #1a3234;
+
+  /* base/display/color/blue */
+  --base-display-color-blue-0: #e5f3f7;
+  --base-display-color-blue-1: #cbe4ec;
+  --base-display-color-blue-2: #9ec9d9;
+  --base-display-color-blue-3: #76b4d0;
+  --base-display-color-blue-4: #7287cc;
+  --base-display-color-blue-5: #5b69aa;
+  --base-display-color-blue-6: #515c9b;
+  --base-display-color-blue-7: #444b86;
+  --base-display-color-blue-8: #373c70;
+  --base-display-color-blue-9: #272a54;
+
+  /* base/display/color/indigo */
+  --base-display-color-indigo-0: #f0eff8;
+  --base-display-color-indigo-1: #e1deef;
+  --base-display-color-indigo-2: #c3bddb;
+  --base-display-color-indigo-3: #ada4d0;
+  --base-display-color-indigo-4: #8e82be;
+  --base-display-color-indigo-5: #7365ad;
+  --base-display-color-indigo-6: #6456a2;
+  --base-display-color-indigo-7: #554897;
+  --base-display-color-indigo-8: #45387d;
+  --base-display-color-indigo-9: #322956;
+
+  /* base/display/color/purple */
+  --base-display-color-purple-0: #f5edf7;
+  --base-display-color-purple-1: #eaddee;
+  --base-display-color-purple-2: #d2bcdb;
+  --base-display-color-purple-3: #bf9fce;
+  --base-display-color-purple-4: #a57cbc;
+  --base-display-color-purple-5: #8b5eab;
+  --base-display-color-purple-6: #7c51a2;
+  --base-display-color-purple-7: #684194;
+  --base-display-color-purple-8: #543576;
+  --base-display-color-purple-9: #3b2653;
+
+  /* base/display/color/plum */
+  --base-display-color-plum-0: #f7ecf6;
+  --base-display-color-plum-1: #eedbed;
+  --base-display-color-plum-2: #dab8d9;
+  --base-display-color-plum-3: #cc9ccd;
+  --base-display-color-plum-4: #b678bb;
+  --base-display-color-plum-5: #9c57a8;
+  --base-display-color-plum-6: #8c4a9c;
+  --base-display-color-plum-7: #753f82;
+  --base-display-color-plum-8: #5e336a;
+  --base-display-color-plum-9: #422449;
+
+  /* base/display/color/pink */
+  --base-display-color-pink-0: #f8edf0;
+  --base-display-color-pink-1: #f1dae1;
+  --base-display-color-pink-2: #e2b9c6;
+  --base-display-color-pink-3: #d89eb1;
+  --base-display-color-pink-4: #c47792;
+  --base-display-color-pink-5: #ac5673;
+  --base-display-color-pink-6: #944e67;
+  --base-display-color-pink-7: #774256;
+  --base-display-color-pink-8: #5d3646;
+  --base-display-color-pink-9: #412833;
+
+  /* base/display/color/red */
+  --base-display-color-red-0: #f9edeb;
+  --base-display-color-red-1: #f1dcda;
+  --base-display-color-red-2: #e1b9b6;
+  --base-display-color-red-3: #da9e9a;
+  --base-display-color-red-4: #cd7670;
+  --base-display-color-red-5: #b25446;
+  --base-display-color-red-6: #9d4940;
+  --base-display-color-red-7: #843d38;
+  --base-display-color-red-8: #6b312f;
+  --base-display-color-red-9: #4c2122;
+
+  /* base/display/color/coral */
+  --base-display-color-coral-0: #f8eee9;
+  --base-display-color-coral-1: #f0dcd4;
+  --base-display-color-coral-2: #e1bcaf;
+  --base-display-color-coral-3: #d79f8c;
+  --base-display-color-coral-4: #c87b62;
+  --base-display-color-coral-5: #ab5b44;
+  --base-display-color-coral-6: #954f3b;
+  --base-display-color-coral-7: #7c4131;
+  --base-display-color-coral-8: #643428;
+  --base-display-color-coral-9: #49251c;
+
+  /* Fonts */
+  --base-fontStack-display: 'Tiro Devanagari Marathi', Georgia, 'Times New Roman', serif; /* Headings from 24px up, always regular weight */
+  --base-fontStack-text: Mukta, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial,
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji'; /* Everything else except code */
+
+  /* Text sizes. Edit the px number, and the rem size follows. */
+  --base-text-size-xs-px: 13;
+  --base-text-size-sm-px: 15;
+  --base-text-size-md-px: 17;
+  --base-text-size-lg-px: 20;
+  --base-text-size-lg-xl-px: 24;
+  --base-text-size-xl-px: 36;
+  --base-text-size-2xl-px: 48;
+  --base-text-size-xs: calc(var(--base-text-size-xs-px) * 0.0625rem);
+  --base-text-size-sm: calc(var(--base-text-size-sm-px) * 0.0625rem);
+  --base-text-size-md: calc(var(--base-text-size-md-px) * 0.0625rem);
+  --base-text-size-lg: calc(var(--base-text-size-lg-px) * 0.0625rem);
+  --base-text-size-lg-xl: calc(var(--base-text-size-lg-xl-px) * 0.0625rem);
+  --base-text-size-xl: calc(var(--base-text-size-xl-px) * 0.0625rem);
+  --base-text-size-2xl: calc(var(--base-text-size-2xl-px) * 0.0625rem);
+
+  /* Line heights in px, without a unit */
+  --base-text-lineHeight-20: 20;
+  --base-text-lineHeight-24: 24;
+  --base-text-lineHeight-28: 28;
+  --base-text-lineHeight-32: 32;
+  --base-text-lineHeight-48: 48;
+  --base-text-lineHeight-64: 64;
+
+  /* Text weights */
+  --base-text-weight-normal: 400;
+  --base-text-weight-semibold: 600;
+
+  /* Corners */
+  --base-borderRadius-small: 0.25rem;
+  --base-borderRadius-medium: 0.5rem;
+  --base-borderRadius-large: 1rem;
+}

@@ -11,6 +11,10 @@ npm run type-css-modules
 # Bundle
 npx rolldown -c
 
+# Copy the theme CSS files, which are published as they are
+mkdir -p dist/themes
+cp -R src/themes/. dist/themes
+
 # Build components.json file for documentation
 npm run build:components.json
 

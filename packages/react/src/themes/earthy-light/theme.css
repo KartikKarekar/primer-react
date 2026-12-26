@@ -1,0 +1,1104 @@
+/*
+ * Earthy Light theme.
+ *
+ * Gives Primer's variables their Earthy Light values by pointing at base.css.
+ * It mirrors the "Earthy Light" mode in the Primer Web file in Figma.
+ * Do not put colors, fonts or text sizes here. Shadow sizes are the exception,
+ * because Figma also keeps them outside the base library.
+ */
+[data-color-mode='light'][data-light-theme='earthy_light'],
+[data-color-mode='auto'][data-light-theme='earthy_light'] {
+  /* bgColor */
+  --bgColor-accent-emphasis: var(--base-color-blue-5);
+  --bgColor-accent-muted: var(--base-color-blue-0);
+  --bgColor-attention-emphasis: var(--base-color-yellow-5);
+  --bgColor-attention-muted: var(--base-color-yellow-0);
+  --bgColor-black: var(--base-color-neutral-13);
+  --bgColor-closed-emphasis: var(--bgColor-danger-emphasis);
+  --bgColor-closed-muted: var(--bgColor-danger-muted);
+  --bgColor-danger-emphasis: var(--base-color-red-5);
+  --bgColor-danger-muted: var(--base-color-red-0);
+  --bgColor-default: var(--base-color-neutral-0);
+  --bgColor-disabled: var(--base-color-neutral-2);
+  --bgColor-done-emphasis: var(--base-color-purple-5);
+  --bgColor-done-muted: var(--base-color-purple-0);
+  --bgColor-draft-emphasis: var(--bgColor-neutral-emphasis);
+  --bgColor-draft-muted: var(--bgColor-neutral-muted);
+  --bgColor-emphasis: var(--base-color-neutral-12);
+  --bgColor-inset: var(--bgColor-muted);
+  --bgColor-inverse: var(--base-color-neutral-12);
+  --bgColor-muted: var(--base-color-neutral-1);
+  --bgColor-neutral-emphasis: var(--base-color-neutral-9);
+  --bgColor-neutral-muted: var(--base-color-alpha-neutral-8-12);
+  --bgColor-open-emphasis: var(--bgColor-success-emphasis);
+  --bgColor-open-muted: var(--bgColor-success-muted);
+  --bgColor-severe-emphasis: var(--base-color-orange-5);
+  --bgColor-severe-muted: var(--base-color-orange-0);
+  --bgColor-sponsors-emphasis: var(--base-color-pink-5);
+  --bgColor-sponsors-muted: var(--base-color-pink-0);
+  --bgColor-success-emphasis: var(--base-color-green-5);
+  --bgColor-success-muted: var(--base-color-green-0);
+  --bgColor-transparent: var(--base-color-transparent);
+  --bgColor-upsell-emphasis: var(--bgColor-done-emphasis);
+  --bgColor-upsell-muted: var(--bgColor-done-muted);
+  --bgColor-white: var(--base-color-neutral-0);
+
+  /* fgColor */
+  --fgColor-accent: var(--base-color-blue-5);
+  --fgColor-attention: var(--base-color-yellow-5);
+  --fgColor-black: var(--base-color-neutral-13);
+  --fgColor-closed: var(--fgColor-danger);
+  --fgColor-danger: var(--base-color-red-5);
+  --fgColor-default: var(--base-color-neutral-13);
+  --fgColor-disabled: var(--base-color-neutral-8);
+  --fgColor-done: var(--base-color-purple-5);
+  --fgColor-draft: var(--fgColor-neutral);
+  --fgColor-link: var(--fgColor-accent);
+  --fgColor-muted: var(--base-color-neutral-9);
+  --fgColor-neutral: var(--base-color-neutral-9);
+  --fgColor-onEmphasis: var(--base-color-neutral-0);
+  --fgColor-onInverse: var(--base-color-neutral-0);
+  --fgColor-open: var(--fgColor-success);
+  --fgColor-severe: var(--base-color-orange-5);
+  --fgColor-sponsors: var(--base-color-pink-5);
+  --fgColor-success: var(--base-color-green-5);
+  --fgColor-upsell: var(--fgColor-done);
+  --fgColor-white: var(--base-color-neutral-0);
+
+  /* borderColor */
+  --borderColor-accent-emphasis: var(--base-color-blue-5);
+  --borderColor-accent-muted: var(--base-color-alpha-blue-3-40);
+  --borderColor-attention-emphasis: var(--base-color-yellow-5);
+  --borderColor-attention-muted: var(--base-color-alpha-yellow-3-40);
+  --borderColor-closed-emphasis: var(--borderColor-danger-emphasis);
+  --borderColor-closed-muted: var(--borderColor-danger-muted);
+  --borderColor-danger-emphasis: var(--base-color-red-5);
+  --borderColor-danger-muted: var(--base-color-alpha-red-3-40);
+  --borderColor-default: var(--base-color-neutral-6);
+  --borderColor-disabled: var(--base-color-alpha-neutral-8-10);
+  --borderColor-done-emphasis: var(--base-color-purple-5);
+  --borderColor-done-muted: var(--base-color-alpha-purple-3-40);
+  --borderColor-draft-emphasis: var(--borderColor-neutral-emphasis);
+  --borderColor-draft-muted: var(--borderColor-neutral-muted);
+  --borderColor-emphasis: var(--base-color-neutral-8);
+  --borderColor-muted: var(--base-color-alpha-neutral-6-70);
+  --borderColor-neutral-emphasis: var(--base-color-neutral-9);
+  --borderColor-neutral-muted: var(--borderColor-muted);
+  --borderColor-open-emphasis: var(--borderColor-success-emphasis);
+  --borderColor-open-muted: var(--borderColor-success-muted);
+  --borderColor-severe-emphasis: var(--base-color-orange-5);
+  --borderColor-severe-muted: var(--base-color-alpha-orange-3-40);
+  --borderColor-sponsors-emphasis: var(--base-color-pink-5);
+  --borderColor-sponsors-muted: var(--base-color-alpha-pink-3-40);
+  --borderColor-success-emphasis: var(--base-color-green-5);
+  --borderColor-success-muted: var(--base-color-alpha-green-3-40);
+  --borderColor-translucent: var(--base-color-alpha-neutral-13-15);
+  --borderColor-transparent: var(--base-color-transparent);
+  --borderColor-upsell-emphasis: var(--borderColor-done-emphasis);
+  --borderColor-upsell-muted: var(--borderColor-done-muted);
+
+  /* avatar */
+  --avatar-bgColor: var(--base-color-neutral-0);
+  --avatar-borderColor: var(--borderColor-translucent);
+
+  /* avatarStack */
+  --avatarStack-fade-bgColor-default: var(--base-color-neutral-7);
+  --avatarStack-fade-bgColor-muted: var(--base-color-neutral-5);
+
+  /* button */
+  --button-danger-bgColor-active: var(--base-color-red-6);
+  --button-danger-bgColor-disabled: var(--control-bgColor-disabled);
+  --button-danger-bgColor-hover: var(--bgColor-danger-emphasis);
+  --button-danger-bgColor-rest: var(--control-bgColor-rest);
+  --button-danger-borderColor-active: var(--button-danger-borderColor-hover);
+  --button-danger-borderColor-hover: var(--button-primary-borderColor-rest);
+  --button-danger-borderColor-rest: var(--control-borderColor-rest);
+  --button-danger-fgColor-active: var(--base-color-neutral-0);
+  --button-danger-fgColor-disabled: var(--base-color-alpha-red-5-50);
+  --button-danger-fgColor-hover: var(--base-color-neutral-0);
+  --button-danger-fgColor-rest: var(--fgColor-danger);
+  --button-danger-iconColor-disabled: var(--button-danger-fgColor-disabled);
+  --button-danger-iconColor-hover: var(--base-color-neutral-0);
+  --button-danger-iconColor-rest: var(--fgColor-danger);
+  --button-default-bgColor-active: var(--control-bgColor-active);
+  --button-default-bgColor-disabled: var(--control-bgColor-disabled);
+  --button-default-bgColor-hover: var(--control-bgColor-hover);
+  --button-default-bgColor-rest: var(--control-bgColor-rest);
+  --button-default-bgColor-selected: var(--control-bgColor-active);
+  --button-default-borderColor-active: var(--control-borderColor-rest);
+  --button-default-borderColor-disabled: var(--control-borderColor-disabled);
+  --button-default-borderColor-hover: var(--control-borderColor-rest);
+  --button-default-borderColor-rest: var(--control-borderColor-rest);
+  --button-default-fgColor-disabled: var(--control-fgColor-disabled);
+  --button-default-fgColor-rest: var(--control-fgColor-rest);
+  --button-inactive-bgColor: var(--base-color-neutral-3);
+  --button-inactive-fgColor: var(--base-color-neutral-9);
+  --button-invisible-bgColor-active: var(--control-transparent-bgColor-active);
+  --button-invisible-bgColor-disabled: var(--base-color-transparent);
+  --button-invisible-bgColor-hover: var(--control-transparent-bgColor-hover);
+  --button-invisible-bgColor-rest: var(--control-transparent-bgColor-rest);
+  --button-invisible-borderColor-disabled: var(--base-color-transparent);
+  --button-invisible-borderColor-hover: var(--control-transparent-borderColor-hover);
+  --button-invisible-borderColor-rest: var(--control-transparent-borderColor-rest);
+  --button-invisible-fgColor-active: var(--control-fgColor-rest);
+  --button-invisible-fgColor-disabled: var(--control-fgColor-disabled);
+  --button-invisible-fgColor-hover: var(--control-fgColor-rest);
+  --button-invisible-fgColor-rest: var(--control-fgColor-rest);
+  --button-invisible-iconColor-disabled: var(--control-fgColor-disabled);
+  --button-invisible-iconColor-hover: var(--fgColor-muted);
+  --button-invisible-iconColor-rest: var(--fgColor-muted);
+  --button-outline-bgColor-active: var(--base-color-state-blue-active);
+  --button-outline-bgColor-disabled: var(--control-bgColor-disabled);
+  --button-outline-bgColor-hover: var(--bgColor-accent-emphasis);
+  --button-outline-bgColor-rest: var(--control-bgColor-rest);
+  --button-outline-borderColor-active: var(--button-outline-borderColor-hover);
+  --button-outline-borderColor-hover: var(--button-primary-borderColor-hover);
+  --button-outline-borderColor-selected: var(--base-color-neutral-0);
+  --button-outline-fgColor-active: var(--base-color-neutral-0);
+  --button-outline-fgColor-disabled: var(--base-color-alpha-blue-5-50);
+  --button-outline-fgColor-hover: var(--base-color-neutral-0);
+  --button-outline-fgColor-rest: var(--fgColor-accent);
+  --button-primary-bgColor-active: var(--base-color-state-blue-active);
+  --button-primary-bgColor-disabled: var(--base-color-state-blue-disabled);
+  --button-primary-bgColor-hover: var(--base-color-state-blue-hover);
+  --button-primary-bgColor-rest: var(--base-color-blue-5);
+  --button-primary-borderColor-active: var(--button-primary-borderColor-rest);
+  --button-primary-borderColor-disabled: var(--button-primary-bgColor-disabled);
+  --button-primary-borderColor-hover: var(--button-primary-borderColor-rest);
+  --button-primary-borderColor-rest: var(--base-color-alpha-neutral-13-15);
+  --button-primary-fgColor-disabled: var(--base-color-alpha-neutral-0-80);
+  --button-primary-fgColor-rest: var(--fgColor-white);
+  --button-primary-iconColor-disabled: var(--button-primary-fgColor-disabled);
+  --button-primary-iconColor-rest: var(--base-color-alpha-neutral-0-80);
+  --button-star-iconColor: var(--base-color-yellow-2);
+
+  /* buttonCounter */
+  --buttonCounter-danger-bgColor-disabled: var(--base-color-alpha-red-5-5);
+  --buttonCounter-danger-bgColor-hover: var(--base-color-alpha-neutral-0-20);
+  --buttonCounter-danger-bgColor-rest: var(--base-color-alpha-red-5-10);
+  --buttonCounter-danger-fgColor-disabled: var(--base-color-alpha-red-5-50);
+  --buttonCounter-danger-fgColor-hover: var(--base-color-neutral-0);
+  --buttonCounter-danger-fgColor-rest: var(--base-color-state-red-strong);
+  --buttonCounter-default-bgColor-rest: var(--bgColor-neutral-muted);
+  --buttonCounter-invisible-bgColor-rest: var(--bgColor-neutral-muted);
+  --buttonCounter-outline-bgColor-disabled: var(--base-color-alpha-blue-5-5);
+  --buttonCounter-outline-bgColor-hover: var(--base-color-alpha-neutral-0-20);
+  --buttonCounter-outline-bgColor-rest: var(--base-color-alpha-blue-5-10);
+  --buttonCounter-outline-fgColor-disabled: var(--base-color-alpha-blue-5-50);
+  --buttonCounter-outline-fgColor-hover: var(--base-color-neutral-0);
+  --buttonCounter-outline-fgColor-rest: var(--base-color-blue-6);
+  --buttonCounter-primary-bgColor-rest: var(--base-color-alpha-blue-9-20);
+
+  /* buttonKeybindingHint */
+  --buttonKeybindingHint-danger-bgColor-active: var(--base-color-alpha-neutral-13-40);
+  --buttonKeybindingHint-danger-bgColor-disabled: var(--buttonKeybindingHint-default-bgColor-disabled);
+  --buttonKeybindingHint-danger-bgColor-hover: var(--base-color-alpha-neutral-13-20);
+  --buttonKeybindingHint-danger-bgColor-rest: var(--buttonKeybindingHint-default-bgColor-rest);
+  --buttonKeybindingHint-danger-borderColor-active: var(--buttonKeybindingHint-danger-borderColor-hover);
+  --buttonKeybindingHint-danger-borderColor-disabled: var(--buttonKeybindingHint-default-borderColor-disabled);
+  --buttonKeybindingHint-danger-borderColor-hover: var(--borderColor-translucent);
+  --buttonKeybindingHint-danger-borderColor-rest: var(--buttonKeybindingHint-default-borderColor-rest);
+  --buttonKeybindingHint-danger-fgColor-active: var(--fgColor-onEmphasis);
+  --buttonKeybindingHint-danger-fgColor-disabled: var(--buttonKeybindingHint-default-fgColor-disabled);
+  --buttonKeybindingHint-danger-fgColor-hover: var(--fgColor-onEmphasis);
+  --buttonKeybindingHint-danger-fgColor-rest: var(--buttonKeybindingHint-default-fgColor-rest);
+  --buttonKeybindingHint-default-bgColor-disabled: var(--buttonKeybindingHint-default-bgColor-rest);
+  --buttonKeybindingHint-default-bgColor-rest: var(--base-color-neutral-2);
+  --buttonKeybindingHint-default-borderColor-disabled: var(--control-borderColor-disabled);
+  --buttonKeybindingHint-default-borderColor-rest: var(--borderColor-muted);
+  --buttonKeybindingHint-default-fgColor-disabled: var(--control-fgColor-disabled);
+  --buttonKeybindingHint-default-fgColor-rest: var(--fgColor-muted);
+  --buttonKeybindingHint-inactive-bgColor: var(--base-color-neutral-2);
+  --buttonKeybindingHint-inactive-borderColor: var(--borderColor-muted);
+  --buttonKeybindingHint-inactive-fgColor: var(--button-inactive-fgColor);
+  --buttonKeybindingHint-invisible-bgColor-active: var(--control-transparent-bgColor-active);
+  --buttonKeybindingHint-invisible-bgColor-disabled: var(--button-invisible-bgColor-disabled);
+  --buttonKeybindingHint-invisible-bgColor-hover: var(--control-transparent-bgColor-hover);
+  --buttonKeybindingHint-invisible-bgColor-rest: var(--buttonKeybindingHint-default-bgColor-rest);
+  --buttonKeybindingHint-invisible-borderColor-disabled: var(--control-borderColor-disabled);
+  --buttonKeybindingHint-invisible-borderColor-rest: var(--base-color-transparent);
+  --buttonKeybindingHint-invisible-fgColor-disabled: var(--control-fgColor-disabled);
+  --buttonKeybindingHint-invisible-fgColor-rest: var(--fgColor-muted);
+  --buttonKeybindingHint-primary-bgColor-disabled: var(--base-color-alpha-blue-9-10);
+  --buttonKeybindingHint-primary-bgColor-rest: var(--buttonCounter-primary-bgColor-rest);
+  --buttonKeybindingHint-primary-borderColor-disabled: var(--control-borderColor-disabled);
+  --buttonKeybindingHint-primary-borderColor-rest: var(--borderColor-translucent);
+  --buttonKeybindingHint-primary-fgColor-disabled: var(--button-primary-fgColor-disabled);
+  --buttonKeybindingHint-primary-fgColor-rest: var(--fgColor-onEmphasis);
+
+  /* card */
+  --card-bgColor: var(--bgColor-default);
+
+  /* codeMirror */
+  --codeMirror-activeline-bgColor: var(--bgColor-neutral-muted);
+  --codeMirror-bgColor: var(--bgColor-default);
+  --codeMirror-cursor-fgColor: var(--fgColor-default);
+  --codeMirror-fgColor: var(--fgColor-default);
+  --codeMirror-gutterMarker-fgColor-default: var(--bgColor-default);
+  --codeMirror-gutterMarker-fgColor-muted: var(--fgColor-muted);
+  --codeMirror-gutters-bgColor: var(--bgColor-default);
+  --codeMirror-lineNumber-fgColor: var(--fgColor-muted);
+  --codeMirror-lines-bgColor: var(--bgColor-default);
+  --codeMirror-matchingBracket-fgColor: var(--fgColor-default);
+  --codeMirror-selection-bgColor: var(--borderColor-accent-muted);
+  --codeMirror-syntax-fgColor-comment: var(--base-color-neutral-13);
+  --codeMirror-syntax-fgColor-constant: var(--base-color-blue-6);
+  --codeMirror-syntax-fgColor-entity: var(--base-color-purple-5);
+  --codeMirror-syntax-fgColor-keyword: var(--base-color-red-5);
+  --codeMirror-syntax-fgColor-storage: var(--base-color-red-5);
+  --codeMirror-syntax-fgColor-string: var(--base-color-blue-8);
+  --codeMirror-syntax-fgColor-support: var(--base-color-blue-6);
+  --codeMirror-syntax-fgColor-variable: var(--base-color-orange-6);
+
+  /* color */
+  --color-ansi-black: var(--base-color-neutral-13);
+  --color-ansi-black-bright: var(--base-color-neutral-11);
+  --color-ansi-blue: var(--base-color-blue-5);
+  --color-ansi-blue-bright: var(--base-color-blue-4);
+  --color-ansi-cyan: var(--base-display-color-teal-5);
+  --color-ansi-cyan-bright: var(--base-display-color-teal-4);
+  --color-ansi-gray: var(--base-color-neutral-9);
+  --color-ansi-green: var(--base-color-green-6);
+  --color-ansi-green-bright: var(--base-color-green-5);
+  --color-ansi-magenta: var(--base-color-purple-5);
+  --color-ansi-magenta-bright: var(--base-color-purple-4);
+  --color-ansi-red: var(--base-color-red-5);
+  --color-ansi-red-bright: var(--base-color-red-6);
+  --color-ansi-white: var(--base-color-neutral-9);
+  --color-ansi-white-bright: var(--base-color-neutral-8);
+  --color-ansi-yellow: var(--base-color-yellow-8);
+  --color-ansi-yellow-bright: var(--base-color-yellow-7);
+  --color-prettylights-syntax-brackethighlighter-angle: var(--base-color-neutral-9);
+  --color-prettylights-syntax-brackethighlighter-unmatched: var(--base-color-red-7);
+  --color-prettylights-syntax-carriage-return-bg: var(--base-color-red-5);
+  --color-prettylights-syntax-carriage-return-text: var(--base-color-neutral-1);
+  --color-prettylights-syntax-comment: var(--base-color-neutral-9);
+  --color-prettylights-syntax-constant: var(--base-color-blue-6);
+  --color-prettylights-syntax-constant-other-reference-link: var(--base-color-blue-8);
+  --color-prettylights-syntax-entity: var(--base-color-purple-6);
+  --color-prettylights-syntax-entity-tag: var(--base-color-blue-6);
+  --color-prettylights-syntax-invalid-illegal-bg: var(--bgColor-danger-muted);
+  --color-prettylights-syntax-invalid-illegal-text: var(--fgColor-danger);
+  --color-prettylights-syntax-keyword: var(--base-color-red-5);
+  --color-prettylights-syntax-markup-bold: var(--base-color-neutral-13);
+  --color-prettylights-syntax-markup-changed-bg: var(--base-color-orange-1);
+  --color-prettylights-syntax-markup-changed-text: var(--base-color-orange-6);
+  --color-prettylights-syntax-markup-deleted-bg: var(--base-color-red-0);
+  --color-prettylights-syntax-markup-deleted-text: var(--base-color-red-7);
+  --color-prettylights-syntax-markup-heading: var(--base-color-blue-6);
+  --color-prettylights-syntax-markup-ignored-bg: var(--base-color-blue-6);
+  --color-prettylights-syntax-markup-ignored-text: var(--base-color-neutral-6);
+  --color-prettylights-syntax-markup-inserted-bg: var(--base-color-green-0);
+  --color-prettylights-syntax-markup-inserted-text: var(--base-color-green-6);
+  --color-prettylights-syntax-markup-italic: var(--base-color-neutral-13);
+  --color-prettylights-syntax-markup-list: var(--base-color-yellow-9);
+  --color-prettylights-syntax-meta-diff-range: var(--base-color-purple-5);
+  --color-prettylights-syntax-storage-modifier-import: var(--base-color-neutral-13);
+  --color-prettylights-syntax-string: var(--base-color-blue-8);
+  --color-prettylights-syntax-string-regexp: var(--base-color-green-6);
+  --color-prettylights-syntax-sublimelinter-gutter-mark: var(--base-color-neutral-8);
+  --color-prettylights-syntax-variable: var(--base-color-orange-6);
+
+  /* contribution */
+  --contribution-default-bgColor-0: var(--base-color-neutral-2);
+  --contribution-default-bgColor-1: var(--base-color-green-1);
+  --contribution-default-bgColor-2: var(--base-color-green-2);
+  --contribution-default-bgColor-3: var(--base-color-green-3);
+  --contribution-default-bgColor-4: var(--base-color-green-5);
+  --contribution-default-borderColor-0: var(--base-color-alpha-neutral-13-5);
+  --contribution-default-borderColor-1: var(--contribution-default-borderColor-0);
+  --contribution-default-borderColor-2: var(--contribution-default-borderColor-0);
+  --contribution-default-borderColor-3: var(--contribution-default-borderColor-0);
+  --contribution-default-borderColor-4: var(--contribution-default-borderColor-0);
+  --contribution-halloween-bgColor-1: var(--base-display-color-lemon-1);
+  --contribution-halloween-bgColor-2: var(--base-display-color-yellow-1);
+  --contribution-halloween-bgColor-3: var(--base-display-color-orange-3);
+  --contribution-halloween-bgColor-4: var(--base-color-black);
+  --contribution-winter-bgColor-1: var(--base-color-blue-1);
+  --contribution-winter-bgColor-2: var(--base-color-blue-3);
+  --contribution-winter-bgColor-3: var(--base-color-blue-5);
+  --contribution-winter-bgColor-4: var(--base-color-blue-8);
+
+  /* control */
+  --control-bgColor-active: var(--base-color-neutral-3);
+  --control-bgColor-disabled: var(--bgColor-disabled);
+  --control-bgColor-hover: var(--base-color-neutral-2);
+  --control-bgColor-rest: var(--base-color-neutral-1);
+  --control-bgColor-selected: var(--control-bgColor-rest);
+  --control-borderColor-danger: var(--borderColor-danger-emphasis);
+  --control-borderColor-disabled: var(--borderColor-disabled);
+  --control-borderColor-emphasis: var(--borderColor-emphasis);
+  --control-borderColor-rest: var(--borderColor-default);
+  --control-borderColor-selected: var(--control-bgColor-selected);
+  --control-borderColor-success: var(--borderColor-success-emphasis);
+  --control-borderColor-warning: var(--borderColor-attention-emphasis);
+  --control-checked-bgColor-active: var(--base-color-state-blue-active);
+  --control-checked-bgColor-disabled: var(--fgColor-disabled);
+  --control-checked-bgColor-hover: var(--base-color-state-blue-hover);
+  --control-checked-bgColor-rest: var(--bgColor-accent-emphasis);
+  --control-checked-borderColor-active: var(--control-checked-bgColor-active);
+  --control-checked-borderColor-disabled: var(--control-checked-bgColor-disabled);
+  --control-checked-borderColor-hover: var(--control-checked-bgColor-hover);
+  --control-checked-borderColor-rest: var(--control-checked-bgColor-rest);
+  --control-checked-fgColor-disabled: var(--fgColor-onEmphasis);
+  --control-checked-fgColor-rest: var(--fgColor-onEmphasis);
+  --control-danger-bgColor-active: var(--base-color-alpha-red-0-40);
+  --control-danger-bgColor-hover: var(--bgColor-danger-muted);
+  --control-danger-fgColor-hover: var(--fgColor-danger);
+  --control-danger-fgColor-rest: var(--fgColor-danger);
+  --control-fgColor-disabled: var(--fgColor-disabled);
+  --control-fgColor-placeholder: var(--fgColor-muted);
+  --control-fgColor-rest: var(--base-color-neutral-12);
+  --control-iconColor-rest: var(--fgColor-muted);
+  --control-transparent-bgColor-active: var(--base-color-alpha-neutral-8-15);
+  --control-transparent-bgColor-disabled: var(--bgColor-disabled);
+  --control-transparent-bgColor-hover: var(--base-color-alpha-neutral-8-10);
+  --control-transparent-bgColor-rest: var(--base-color-transparent);
+  --control-transparent-bgColor-selected: var(--base-color-alpha-neutral-8-15);
+  --control-transparent-borderColor-active: var(--base-color-transparent);
+  --control-transparent-borderColor-hover: var(--base-color-transparent);
+  --control-transparent-borderColor-rest: var(--base-color-transparent);
+
+  /* controlKnob */
+  --controlKnob-bgColor-checked: var(--base-color-neutral-0);
+  --controlKnob-bgColor-disabled: var(--control-bgColor-disabled);
+  --controlKnob-bgColor-rest: var(--base-color-neutral-0);
+  --controlKnob-borderColor-checked: var(--control-checked-bgColor-rest);
+  --controlKnob-borderColor-disabled: var(--control-bgColor-disabled);
+  --controlKnob-borderColor-rest: var(--control-borderColor-rest);
+
+  /* controlTrack */
+  --controlTrack-bgColor-active: var(--base-color-neutral-5);
+  --controlTrack-bgColor-disabled: var(--fgColor-disabled);
+  --controlTrack-bgColor-hover: var(--base-color-neutral-4);
+  --controlTrack-bgColor-rest: var(--base-color-neutral-3);
+  --controlTrack-borderColor-disabled: var(--fgColor-disabled);
+  --controlTrack-borderColor-rest: var(--borderColor-default);
+  --controlTrack-fgColor-disabled: var(--fgColor-onEmphasis);
+  --controlTrack-fgColor-rest: var(--base-color-neutral-9);
+
+  /* counter */
+  --counter-bgColor-emphasis: var(--bgColor-neutral-emphasis);
+  --counter-bgColor-muted: var(--bgColor-neutral-muted);
+  --counter-borderColor: var(--base-color-transparent);
+
+  /* dashboard */
+  --dashboard-bgColor: var(--bgColor-default);
+
+  /* data */
+  --data-auburn-color-emphasis: var(--base-display-color-auburn-5);
+  --data-auburn-color-muted: var(--base-display-color-auburn-0);
+  --data-blue-color-emphasis: var(--base-display-color-blue-5);
+  --data-blue-color-muted: var(--base-display-color-blue-0);
+  --data-brown-color-emphasis: var(--base-display-color-brown-5);
+  --data-brown-color-muted: var(--base-display-color-brown-0);
+  --data-coral-color-emphasis: var(--base-display-color-coral-5);
+  --data-coral-color-muted: var(--base-display-color-coral-0);
+  --data-gray-color-emphasis: var(--base-display-color-gray-4);
+  --data-gray-color-muted: var(--base-display-color-gray-0);
+  --data-green-color-emphasis: var(--base-display-color-green-4);
+  --data-green-color-muted: var(--base-display-color-green-0);
+  --data-lemon-color-emphasis: var(--base-display-color-lemon-5);
+  --data-lemon-color-muted: var(--base-display-color-lemon-0);
+  --data-lime-color-emphasis: var(--base-display-color-lime-5);
+  --data-lime-color-muted: var(--base-display-color-lime-0);
+  --data-olive-color-emphasis: var(--base-display-color-olive-5);
+  --data-olive-color-muted: var(--base-display-color-olive-0);
+  --data-orange-color-emphasis: var(--base-display-color-orange-4);
+  --data-orange-color-muted: var(--base-display-color-orange-0);
+  --data-pine-color-emphasis: var(--base-display-color-pine-5);
+  --data-pine-color-muted: var(--base-display-color-pine-0);
+  --data-pink-color-emphasis: var(--base-display-color-pink-5);
+  --data-pink-color-muted: var(--base-display-color-pink-0);
+  --data-plum-color-emphasis: var(--base-display-color-plum-5);
+  --data-plum-color-muted: var(--base-display-color-plum-0);
+  --data-purple-color-emphasis: var(--base-display-color-purple-5);
+  --data-purple-color-muted: var(--base-display-color-purple-0);
+  --data-red-color-emphasis: var(--base-display-color-red-5);
+  --data-red-color-muted: var(--base-display-color-red-0);
+  --data-teal-color-emphasis: var(--base-display-color-teal-4);
+  --data-teal-color-muted: var(--base-display-color-teal-0);
+  --data-yellow-color-emphasis: var(--base-display-color-yellow-4);
+  --data-yellow-color-muted: var(--base-display-color-yellow-0);
+
+  /* diffBlob */
+  --diffBlob-addition-bgColor-line: var(--base-color-green-0);
+  --diffBlob-addition-bgColor-num: var(--base-color-state-green-muted-strong);
+  --diffBlob-addition-bgColor-word: var(--base-color-green-1);
+  --diffBlob-addition-fgColor-num: var(--fgColor-default);
+  --diffBlob-addition-fgColor-text: var(--fgColor-default);
+  --diffBlob-additionLine-bgColor: var(--bgColor-success-muted);
+  --diffBlob-additionLine-fgColor: var(--fgColor-default);
+  --diffBlob-additionNum-bgColor: var(--base-color-green-1);
+  --diffBlob-additionNum-fgColor: var(--fgColor-default);
+  --diffBlob-additionWord-bgColor: var(--base-color-green-1);
+  --diffBlob-additionWord-fgColor: var(--fgColor-default);
+  --diffBlob-deletion-bgColor-line: var(--base-color-red-0);
+  --diffBlob-deletion-bgColor-num: var(--base-color-red-1);
+  --diffBlob-deletion-bgColor-word: var(--base-color-alpha-red-3-40);
+  --diffBlob-deletion-fgColor-num: var(--fgColor-default);
+  --diffBlob-deletion-fgColor-text: var(--fgColor-default);
+  --diffBlob-deletionLine-bgColor: var(--bgColor-danger-muted);
+  --diffBlob-deletionLine-fgColor: var(--fgColor-default);
+  --diffBlob-deletionNum-bgColor: var(--base-color-red-1);
+  --diffBlob-deletionNum-fgColor: var(--fgColor-default);
+  --diffBlob-deletionWord-bgColor: var(--base-color-red-1);
+  --diffBlob-deletionWord-fgColor: var(--fgColor-default);
+  --diffBlob-emptyLine-bgColor: var(--bgColor-muted);
+  --diffBlob-emptyNum-bgColor: var(--bgColor-muted);
+  --diffBlob-expander-iconColor: var(--fgColor-muted);
+  --diffBlob-hunk-bgColor-num: var(--base-color-alpha-blue-3-40);
+  --diffBlob-hunkLine-bgColor: var(--bgColor-accent-muted);
+  --diffBlob-hunkLine-fgColor: var(--fgColor-muted);
+  --diffBlob-hunkNum-bgColor-hover: var(--bgColor-accent-emphasis);
+  --diffBlob-hunkNum-bgColor-rest: var(--base-color-blue-1);
+  --diffBlob-hunkNum-fgColor-hover: var(--fgColor-onEmphasis);
+  --diffBlob-hunkNum-fgColor-rest: var(--fgColor-default);
+
+  /* diffStat */
+  --diffStat-addition-bgColor: var(--bgColor-success-emphasis);
+
+  /* display */
+  --display-auburn-bgColor-emphasis: var(--base-display-color-auburn-5);
+  --display-auburn-bgColor-muted: var(--base-display-color-auburn-0);
+  --display-auburn-borderColor-emphasis: var(--base-display-color-auburn-5);
+  --display-auburn-borderColor-muted: var(--base-display-color-auburn-1);
+  --display-auburn-fgColor: var(--base-display-color-auburn-6);
+  --display-auburn-scale-0: var(--base-display-color-auburn-0);
+  --display-auburn-scale-1: var(--base-display-color-auburn-1);
+  --display-auburn-scale-2: var(--base-display-color-auburn-2);
+  --display-auburn-scale-3: var(--base-display-color-auburn-3);
+  --display-auburn-scale-4: var(--base-display-color-auburn-4);
+  --display-auburn-scale-5: var(--base-display-color-auburn-5);
+  --display-auburn-scale-6: var(--base-display-color-auburn-6);
+  --display-auburn-scale-7: var(--base-display-color-auburn-7);
+  --display-auburn-scale-8: var(--base-display-color-auburn-8);
+  --display-auburn-scale-9: var(--base-display-color-auburn-9);
+  --display-blue-bgColor-emphasis: var(--base-display-color-blue-5);
+  --display-blue-bgColor-muted: var(--base-display-color-blue-0);
+  --display-blue-borderColor-emphasis: var(--base-display-color-blue-5);
+  --display-blue-borderColor-muted: var(--base-display-color-blue-1);
+  --display-blue-fgColor: var(--base-display-color-blue-6);
+  --display-blue-scale-0: var(--base-display-color-blue-0);
+  --display-blue-scale-1: var(--base-display-color-blue-1);
+  --display-blue-scale-2: var(--base-display-color-blue-2);
+  --display-blue-scale-3: var(--base-display-color-blue-3);
+  --display-blue-scale-4: var(--base-display-color-blue-4);
+  --display-blue-scale-5: var(--base-display-color-blue-5);
+  --display-blue-scale-6: var(--base-display-color-blue-6);
+  --display-blue-scale-7: var(--base-display-color-blue-7);
+  --display-blue-scale-8: var(--base-display-color-blue-8);
+  --display-blue-scale-9: var(--base-display-color-blue-9);
+  --display-brown-bgColor-emphasis: var(--base-display-color-brown-5);
+  --display-brown-bgColor-muted: var(--base-display-color-brown-0);
+  --display-brown-borderColor-emphasis: var(--base-display-color-brown-5);
+  --display-brown-borderColor-muted: var(--base-display-color-brown-1);
+  --display-brown-fgColor: var(--base-display-color-brown-6);
+  --display-brown-scale-0: var(--base-display-color-brown-0);
+  --display-brown-scale-1: var(--base-display-color-brown-1);
+  --display-brown-scale-2: var(--base-display-color-brown-2);
+  --display-brown-scale-3: var(--base-display-color-brown-3);
+  --display-brown-scale-4: var(--base-display-color-brown-4);
+  --display-brown-scale-5: var(--base-display-color-brown-5);
+  --display-brown-scale-6: var(--base-display-color-brown-6);
+  --display-brown-scale-7: var(--base-display-color-brown-7);
+  --display-brown-scale-8: var(--base-display-color-brown-8);
+  --display-brown-scale-9: var(--base-display-color-brown-9);
+  --display-coral-bgColor-emphasis: var(--base-display-color-coral-5);
+  --display-coral-bgColor-muted: var(--base-display-color-coral-0);
+  --display-coral-borderColor-emphasis: var(--base-display-color-coral-5);
+  --display-coral-borderColor-muted: var(--base-display-color-coral-1);
+  --display-coral-fgColor: var(--base-display-color-coral-6);
+  --display-coral-scale-0: var(--base-display-color-coral-0);
+  --display-coral-scale-1: var(--base-display-color-coral-1);
+  --display-coral-scale-2: var(--base-display-color-coral-2);
+  --display-coral-scale-3: var(--base-display-color-coral-3);
+  --display-coral-scale-4: var(--base-display-color-coral-4);
+  --display-coral-scale-5: var(--base-display-color-coral-5);
+  --display-coral-scale-6: var(--base-display-color-coral-6);
+  --display-coral-scale-7: var(--base-display-color-coral-7);
+  --display-coral-scale-8: var(--base-display-color-coral-8);
+  --display-coral-scale-9: var(--base-display-color-coral-9);
+  --display-cyan-bgColor-emphasis: var(--base-display-color-cyan-5);
+  --display-cyan-bgColor-muted: var(--base-display-color-cyan-0);
+  --display-cyan-borderColor-emphasis: var(--base-display-color-cyan-5);
+  --display-cyan-borderColor-muted: var(--base-display-color-cyan-1);
+  --display-cyan-fgColor: var(--base-display-color-cyan-6);
+  --display-cyan-scale-0: var(--base-display-color-cyan-0);
+  --display-cyan-scale-1: var(--base-display-color-cyan-1);
+  --display-cyan-scale-2: var(--base-display-color-cyan-2);
+  --display-cyan-scale-3: var(--base-display-color-cyan-3);
+  --display-cyan-scale-4: var(--base-display-color-cyan-4);
+  --display-cyan-scale-5: var(--base-display-color-cyan-5);
+  --display-cyan-scale-6: var(--base-display-color-cyan-6);
+  --display-cyan-scale-7: var(--base-display-color-cyan-7);
+  --display-cyan-scale-8: var(--base-display-color-cyan-8);
+  --display-cyan-scale-9: var(--base-display-color-cyan-9);
+  --display-gray-bgColor-emphasis: var(--base-display-color-gray-5);
+  --display-gray-bgColor-muted: var(--base-display-color-gray-0);
+  --display-gray-borderColor-emphasis: var(--base-display-color-gray-5);
+  --display-gray-borderColor-muted: var(--base-display-color-gray-1);
+  --display-gray-fgColor: var(--base-display-color-gray-6);
+  --display-gray-scale-0: var(--base-display-color-gray-0);
+  --display-gray-scale-1: var(--base-display-color-gray-1);
+  --display-gray-scale-2: var(--base-display-color-gray-2);
+  --display-gray-scale-3: var(--base-display-color-gray-3);
+  --display-gray-scale-4: var(--base-display-color-gray-4);
+  --display-gray-scale-5: var(--base-display-color-gray-5);
+  --display-gray-scale-6: var(--base-display-color-gray-6);
+  --display-gray-scale-7: var(--base-display-color-gray-7);
+  --display-gray-scale-8: var(--base-display-color-gray-8);
+  --display-gray-scale-9: var(--base-display-color-gray-9);
+  --display-green-bgColor-emphasis: var(--base-display-color-green-5);
+  --display-green-bgColor-muted: var(--base-display-color-green-0);
+  --display-green-borderColor-emphasis: var(--base-display-color-green-5);
+  --display-green-borderColor-muted: var(--base-display-color-green-1);
+  --display-green-fgColor: var(--base-display-color-green-6);
+  --display-green-scale-0: var(--base-display-color-green-0);
+  --display-green-scale-1: var(--base-display-color-green-1);
+  --display-green-scale-2: var(--base-display-color-green-2);
+  --display-green-scale-3: var(--base-display-color-green-3);
+  --display-green-scale-4: var(--base-display-color-green-4);
+  --display-green-scale-5: var(--base-display-color-green-5);
+  --display-green-scale-6: var(--base-display-color-green-6);
+  --display-green-scale-7: var(--base-display-color-green-7);
+  --display-green-scale-8: var(--base-display-color-green-8);
+  --display-green-scale-9: var(--base-display-color-green-9);
+  --display-indigo-bgColor-emphasis: var(--base-display-color-indigo-5);
+  --display-indigo-bgColor-muted: var(--base-display-color-indigo-0);
+  --display-indigo-borderColor-emphasis: var(--base-display-color-indigo-5);
+  --display-indigo-borderColor-muted: var(--base-display-color-indigo-1);
+  --display-indigo-fgColor: var(--base-display-color-indigo-6);
+  --display-indigo-scale-0: var(--base-display-color-indigo-0);
+  --display-indigo-scale-1: var(--base-display-color-indigo-1);
+  --display-indigo-scale-2: var(--base-display-color-indigo-2);
+  --display-indigo-scale-3: var(--base-display-color-indigo-3);
+  --display-indigo-scale-4: var(--base-display-color-indigo-4);
+  --display-indigo-scale-5: var(--base-display-color-indigo-5);
+  --display-indigo-scale-6: var(--base-display-color-indigo-6);
+  --display-indigo-scale-7: var(--base-display-color-indigo-7);
+  --display-indigo-scale-8: var(--base-display-color-indigo-8);
+  --display-indigo-scale-9: var(--base-display-color-indigo-9);
+  --display-lemon-bgColor-emphasis: var(--base-display-color-lemon-5);
+  --display-lemon-bgColor-muted: var(--base-display-color-lemon-0);
+  --display-lemon-borderColor-emphasis: var(--base-display-color-lemon-5);
+  --display-lemon-borderColor-muted: var(--base-display-color-lemon-1);
+  --display-lemon-fgColor: var(--base-display-color-lemon-6);
+  --display-lemon-scale-0: var(--base-display-color-lemon-0);
+  --display-lemon-scale-1: var(--base-display-color-lemon-1);
+  --display-lemon-scale-2: var(--base-display-color-lemon-2);
+  --display-lemon-scale-3: var(--base-display-color-lemon-3);
+  --display-lemon-scale-4: var(--base-display-color-lemon-4);
+  --display-lemon-scale-5: var(--base-display-color-lemon-5);
+  --display-lemon-scale-6: var(--base-display-color-lemon-6);
+  --display-lemon-scale-7: var(--base-display-color-lemon-7);
+  --display-lemon-scale-8: var(--base-display-color-lemon-8);
+  --display-lemon-scale-9: var(--base-display-color-lemon-9);
+  --display-lime-bgColor-emphasis: var(--base-display-color-lime-5);
+  --display-lime-bgColor-muted: var(--base-display-color-lime-0);
+  --display-lime-borderColor-emphasis: var(--base-display-color-lime-5);
+  --display-lime-borderColor-muted: var(--base-display-color-lime-1);
+  --display-lime-fgColor: var(--base-display-color-lime-6);
+  --display-lime-scale-0: var(--base-display-color-lime-0);
+  --display-lime-scale-1: var(--base-display-color-lime-1);
+  --display-lime-scale-2: var(--base-display-color-lime-2);
+  --display-lime-scale-3: var(--base-display-color-lime-3);
+  --display-lime-scale-4: var(--base-display-color-lime-4);
+  --display-lime-scale-5: var(--base-display-color-lime-5);
+  --display-lime-scale-6: var(--base-display-color-lime-6);
+  --display-lime-scale-7: var(--base-display-color-lime-7);
+  --display-lime-scale-8: var(--base-display-color-lime-8);
+  --display-lime-scale-9: var(--base-display-color-lime-9);
+  --display-olive-bgColor-emphasis: var(--base-display-color-olive-5);
+  --display-olive-bgColor-muted: var(--base-display-color-olive-0);
+  --display-olive-borderColor-emphasis: var(--base-display-color-olive-5);
+  --display-olive-borderColor-muted: var(--base-display-color-olive-1);
+  --display-olive-fgColor: var(--base-display-color-olive-6);
+  --display-olive-scale-0: var(--base-display-color-olive-0);
+  --display-olive-scale-1: var(--base-display-color-olive-1);
+  --display-olive-scale-2: var(--base-display-color-olive-2);
+  --display-olive-scale-3: var(--base-display-color-olive-3);
+  --display-olive-scale-4: var(--base-display-color-olive-4);
+  --display-olive-scale-5: var(--base-display-color-olive-5);
+  --display-olive-scale-6: var(--base-display-color-olive-6);
+  --display-olive-scale-7: var(--base-display-color-olive-7);
+  --display-olive-scale-8: var(--base-display-color-olive-8);
+  --display-olive-scale-9: var(--base-display-color-olive-9);
+  --display-orange-bgColor-emphasis: var(--base-display-color-orange-5);
+  --display-orange-bgColor-muted: var(--base-display-color-orange-0);
+  --display-orange-borderColor-emphasis: var(--base-display-color-orange-5);
+  --display-orange-borderColor-muted: var(--base-display-color-orange-1);
+  --display-orange-fgColor: var(--base-display-color-orange-6);
+  --display-orange-scale-0: var(--base-display-color-orange-0);
+  --display-orange-scale-1: var(--base-display-color-orange-1);
+  --display-orange-scale-2: var(--base-display-color-orange-2);
+  --display-orange-scale-3: var(--base-display-color-orange-3);
+  --display-orange-scale-4: var(--base-display-color-orange-4);
+  --display-orange-scale-5: var(--base-display-color-orange-5);
+  --display-orange-scale-6: var(--base-display-color-orange-6);
+  --display-orange-scale-7: var(--base-display-color-orange-7);
+  --display-orange-scale-8: var(--base-display-color-orange-8);
+  --display-orange-scale-9: var(--base-display-color-orange-9);
+  --display-pine-bgColor-emphasis: var(--base-display-color-pine-5);
+  --display-pine-bgColor-muted: var(--base-display-color-pine-0);
+  --display-pine-borderColor-emphasis: var(--base-display-color-pine-5);
+  --display-pine-borderColor-muted: var(--base-display-color-pine-1);
+  --display-pine-fgColor: var(--base-display-color-pine-6);
+  --display-pine-scale-0: var(--base-display-color-pine-0);
+  --display-pine-scale-1: var(--base-display-color-pine-1);
+  --display-pine-scale-2: var(--base-display-color-pine-2);
+  --display-pine-scale-3: var(--base-display-color-pine-3);
+  --display-pine-scale-4: var(--base-display-color-pine-4);
+  --display-pine-scale-5: var(--base-display-color-pine-5);
+  --display-pine-scale-6: var(--base-display-color-pine-6);
+  --display-pine-scale-7: var(--base-display-color-pine-7);
+  --display-pine-scale-8: var(--base-display-color-pine-8);
+  --display-pine-scale-9: var(--base-display-color-pine-9);
+  --display-pink-bgColor-emphasis: var(--base-display-color-pink-5);
+  --display-pink-bgColor-muted: var(--base-display-color-pink-0);
+  --display-pink-borderColor-emphasis: var(--base-display-color-pink-5);
+  --display-pink-borderColor-muted: var(--base-display-color-pink-1);
+  --display-pink-fgColor: var(--base-display-color-pink-6);
+  --display-pink-scale-0: var(--base-display-color-pink-0);
+  --display-pink-scale-1: var(--base-display-color-pink-1);
+  --display-pink-scale-2: var(--base-display-color-pink-2);
+  --display-pink-scale-3: var(--base-display-color-pink-3);
+  --display-pink-scale-4: var(--base-display-color-pink-4);
+  --display-pink-scale-5: var(--base-display-color-pink-5);
+  --display-pink-scale-6: var(--base-display-color-pink-6);
+  --display-pink-scale-7: var(--base-display-color-pink-7);
+  --display-pink-scale-8: var(--base-display-color-pink-8);
+  --display-pink-scale-9: var(--base-display-color-pink-9);
+  --display-plum-bgColor-emphasis: var(--base-display-color-plum-5);
+  --display-plum-bgColor-muted: var(--base-display-color-plum-0);
+  --display-plum-borderColor-emphasis: var(--base-display-color-plum-5);
+  --display-plum-borderColor-muted: var(--base-display-color-plum-1);
+  --display-plum-fgColor: var(--base-display-color-plum-6);
+  --display-plum-scale-0: var(--base-display-color-plum-0);
+  --display-plum-scale-1: var(--base-display-color-plum-1);
+  --display-plum-scale-2: var(--base-display-color-plum-2);
+  --display-plum-scale-3: var(--base-display-color-plum-3);
+  --display-plum-scale-4: var(--base-display-color-plum-4);
+  --display-plum-scale-5: var(--base-display-color-plum-5);
+  --display-plum-scale-6: var(--base-display-color-plum-6);
+  --display-plum-scale-7: var(--base-display-color-plum-7);
+  --display-plum-scale-8: var(--base-display-color-plum-8);
+  --display-plum-scale-9: var(--base-display-color-plum-9);
+  --display-purple-bgColor-emphasis: var(--base-display-color-purple-5);
+  --display-purple-bgColor-muted: var(--base-display-color-purple-0);
+  --display-purple-borderColor-emphasis: var(--base-display-color-purple-5);
+  --display-purple-borderColor-muted: var(--base-display-color-purple-1);
+  --display-purple-fgColor: var(--base-display-color-purple-6);
+  --display-purple-scale-0: var(--base-display-color-purple-0);
+  --display-purple-scale-1: var(--base-display-color-purple-1);
+  --display-purple-scale-2: var(--base-display-color-purple-2);
+  --display-purple-scale-3: var(--base-display-color-purple-3);
+  --display-purple-scale-4: var(--base-display-color-purple-4);
+  --display-purple-scale-5: var(--base-display-color-purple-5);
+  --display-purple-scale-6: var(--base-display-color-purple-6);
+  --display-purple-scale-7: var(--base-display-color-purple-7);
+  --display-purple-scale-8: var(--base-display-color-purple-8);
+  --display-purple-scale-9: var(--base-display-color-purple-9);
+  --display-red-bgColor-emphasis: var(--base-display-color-red-5);
+  --display-red-bgColor-muted: var(--base-display-color-red-0);
+  --display-red-borderColor-emphasis: var(--base-display-color-red-5);
+  --display-red-borderColor-muted: var(--base-display-color-red-1);
+  --display-red-fgColor: var(--base-display-color-red-6);
+  --display-red-scale-0: var(--base-display-color-red-0);
+  --display-red-scale-1: var(--base-display-color-red-1);
+  --display-red-scale-2: var(--base-display-color-red-2);
+  --display-red-scale-3: var(--base-display-color-red-3);
+  --display-red-scale-4: var(--base-display-color-red-4);
+  --display-red-scale-5: var(--base-display-color-red-5);
+  --display-red-scale-6: var(--base-display-color-red-6);
+  --display-red-scale-7: var(--base-display-color-red-7);
+  --display-red-scale-8: var(--base-display-color-red-8);
+  --display-red-scale-9: var(--base-display-color-red-9);
+  --display-teal-bgColor-emphasis: var(--base-display-color-teal-5);
+  --display-teal-bgColor-muted: var(--base-display-color-teal-0);
+  --display-teal-borderColor-emphasis: var(--base-display-color-teal-5);
+  --display-teal-borderColor-muted: var(--base-display-color-teal-1);
+  --display-teal-fgColor: var(--base-display-color-teal-6);
+  --display-teal-scale-0: var(--base-display-color-teal-0);
+  --display-teal-scale-1: var(--base-display-color-teal-1);
+  --display-teal-scale-2: var(--base-display-color-teal-2);
+  --display-teal-scale-3: var(--base-display-color-teal-3);
+  --display-teal-scale-4: var(--base-display-color-teal-4);
+  --display-teal-scale-5: var(--base-display-color-teal-5);
+  --display-teal-scale-6: var(--base-display-color-teal-6);
+  --display-teal-scale-7: var(--base-display-color-teal-7);
+  --display-teal-scale-8: var(--base-display-color-teal-8);
+  --display-teal-scale-9: var(--base-display-color-teal-9);
+  --display-yellow-bgColor-emphasis: var(--base-display-color-yellow-5);
+  --display-yellow-bgColor-muted: var(--base-display-color-yellow-0);
+  --display-yellow-borderColor-emphasis: var(--base-display-color-yellow-5);
+  --display-yellow-borderColor-muted: var(--base-display-color-yellow-1);
+  --display-yellow-fgColor: var(--base-display-color-yellow-6);
+  --display-yellow-scale-0: var(--base-display-color-yellow-0);
+  --display-yellow-scale-1: var(--base-display-color-yellow-1);
+  --display-yellow-scale-2: var(--base-display-color-yellow-2);
+  --display-yellow-scale-3: var(--base-display-color-yellow-3);
+  --display-yellow-scale-4: var(--base-display-color-yellow-4);
+  --display-yellow-scale-5: var(--base-display-color-yellow-5);
+  --display-yellow-scale-6: var(--base-display-color-yellow-6);
+  --display-yellow-scale-7: var(--base-display-color-yellow-7);
+  --display-yellow-scale-8: var(--base-display-color-yellow-8);
+  --display-yellow-scale-9: var(--base-display-color-yellow-9);
+
+  /* focus */
+  --focus-outlineColor: var(--borderColor-accent-emphasis);
+
+  /* header */
+  --header-bgColor: var(--base-color-neutral-1);
+  --header-borderColor-divider: var(--base-color-neutral-6);
+  --header-fgColor-default: var(--base-color-neutral-9);
+  --header-fgColor-logo: var(--base-color-neutral-13);
+
+  /* headerSearch */
+  --headerSearch-bgColor: var(--base-color-neutral-0);
+  --headerSearch-borderColor: var(--base-color-neutral-6);
+
+  /* highlight */
+  --highlight-neutral-bgColor: var(--base-color-yellow-0);
+
+  /* label */
+  --label-auburn-bgColor-active: var(--base-display-color-auburn-2);
+  --label-auburn-bgColor-hover: var(--base-display-color-auburn-1);
+  --label-auburn-bgColor-rest: var(--base-display-color-auburn-0);
+  --label-auburn-borderColor: var(--base-color-transparent);
+  --label-auburn-fgColor-active: var(--base-display-color-auburn-8);
+  --label-auburn-fgColor-hover: var(--base-display-color-auburn-7);
+  --label-auburn-fgColor-rest: var(--base-display-color-auburn-6);
+  --label-blue-bgColor-active: var(--base-display-color-blue-2);
+  --label-blue-bgColor-hover: var(--base-display-color-blue-1);
+  --label-blue-bgColor-rest: var(--base-display-color-blue-0);
+  --label-blue-borderColor: var(--base-color-transparent);
+  --label-blue-fgColor-active: var(--base-display-color-blue-8);
+  --label-blue-fgColor-hover: var(--base-display-color-blue-7);
+  --label-blue-fgColor-rest: var(--base-display-color-blue-6);
+  --label-brown-bgColor-active: var(--base-display-color-brown-2);
+  --label-brown-bgColor-hover: var(--base-display-color-brown-1);
+  --label-brown-bgColor-rest: var(--base-display-color-brown-0);
+  --label-brown-borderColor: var(--base-color-transparent);
+  --label-brown-fgColor-active: var(--base-display-color-brown-8);
+  --label-brown-fgColor-hover: var(--base-display-color-brown-7);
+  --label-brown-fgColor-rest: var(--base-display-color-brown-6);
+  --label-coral-bgColor-active: var(--base-display-color-coral-2);
+  --label-coral-bgColor-hover: var(--base-display-color-coral-1);
+  --label-coral-bgColor-rest: var(--base-display-color-coral-0);
+  --label-coral-borderColor: var(--base-color-transparent);
+  --label-coral-fgColor-active: var(--base-display-color-coral-8);
+  --label-coral-fgColor-hover: var(--base-display-color-coral-7);
+  --label-coral-fgColor-rest: var(--base-display-color-coral-6);
+  --label-cyan-bgColor-active: var(--base-display-color-cyan-2);
+  --label-cyan-bgColor-hover: var(--base-display-color-cyan-1);
+  --label-cyan-bgColor-rest: var(--base-display-color-cyan-0);
+  --label-cyan-borderColor: var(--base-color-transparent);
+  --label-cyan-fgColor-active: var(--base-display-color-cyan-8);
+  --label-cyan-fgColor-hover: var(--base-display-color-cyan-7);
+  --label-cyan-fgColor-rest: var(--base-display-color-cyan-6);
+  --label-gray-bgColor-active: var(--base-display-color-gray-2);
+  --label-gray-bgColor-hover: var(--base-display-color-gray-1);
+  --label-gray-bgColor-rest: var(--base-display-color-gray-0);
+  --label-gray-borderColor: var(--base-color-transparent);
+  --label-gray-fgColor-active: var(--base-display-color-gray-8);
+  --label-gray-fgColor-hover: var(--base-display-color-gray-7);
+  --label-gray-fgColor-rest: var(--base-display-color-gray-6);
+  --label-green-bgColor-active: var(--base-display-color-green-2);
+  --label-green-bgColor-hover: var(--base-display-color-green-1);
+  --label-green-bgColor-rest: var(--base-display-color-green-0);
+  --label-green-borderColor: var(--base-color-transparent);
+  --label-green-fgColor-active: var(--base-display-color-green-8);
+  --label-green-fgColor-hover: var(--base-display-color-green-7);
+  --label-green-fgColor-rest: var(--base-display-color-green-6);
+  --label-indigo-bgColor-active: var(--base-display-color-indigo-2);
+  --label-indigo-bgColor-hover: var(--base-display-color-indigo-1);
+  --label-indigo-bgColor-rest: var(--base-display-color-indigo-0);
+  --label-indigo-borderColor: var(--base-color-transparent);
+  --label-indigo-fgColor-active: var(--base-display-color-indigo-8);
+  --label-indigo-fgColor-hover: var(--base-display-color-indigo-7);
+  --label-indigo-fgColor-rest: var(--base-display-color-indigo-6);
+  --label-lemon-bgColor-active: var(--base-display-color-lemon-2);
+  --label-lemon-bgColor-hover: var(--base-display-color-lemon-1);
+  --label-lemon-bgColor-rest: var(--base-display-color-lemon-0);
+  --label-lemon-borderColor: var(--base-color-transparent);
+  --label-lemon-fgColor-active: var(--base-display-color-lemon-8);
+  --label-lemon-fgColor-hover: var(--base-display-color-lemon-7);
+  --label-lemon-fgColor-rest: var(--base-display-color-lemon-6);
+  --label-lime-bgColor-active: var(--base-display-color-lime-2);
+  --label-lime-bgColor-hover: var(--base-display-color-lime-1);
+  --label-lime-bgColor-rest: var(--base-display-color-lime-0);
+  --label-lime-borderColor: var(--base-color-transparent);
+  --label-lime-fgColor-active: var(--base-display-color-lime-8);
+  --label-lime-fgColor-hover: var(--base-display-color-lime-7);
+  --label-lime-fgColor-rest: var(--base-display-color-lime-6);
+  --label-olive-bgColor-active: var(--base-display-color-olive-2);
+  --label-olive-bgColor-hover: var(--base-display-color-olive-1);
+  --label-olive-bgColor-rest: var(--base-display-color-olive-0);
+  --label-olive-borderColor: var(--base-color-transparent);
+  --label-olive-fgColor-active: var(--base-display-color-olive-8);
+  --label-olive-fgColor-hover: var(--base-display-color-olive-7);
+  --label-olive-fgColor-rest: var(--base-display-color-olive-6);
+  --label-orange-bgColor-active: var(--base-display-color-orange-2);
+  --label-orange-bgColor-hover: var(--base-display-color-orange-1);
+  --label-orange-bgColor-rest: var(--base-display-color-orange-0);
+  --label-orange-borderColor: var(--base-color-transparent);
+  --label-orange-fgColor-active: var(--base-display-color-orange-8);
+  --label-orange-fgColor-hover: var(--base-display-color-orange-7);
+  --label-orange-fgColor-rest: var(--base-display-color-orange-6);
+  --label-pine-bgColor-active: var(--base-display-color-pine-2);
+  --label-pine-bgColor-hover: var(--base-display-color-pine-1);
+  --label-pine-bgColor-rest: var(--base-display-color-pine-0);
+  --label-pine-borderColor: var(--base-color-transparent);
+  --label-pine-fgColor-active: var(--base-display-color-pine-8);
+  --label-pine-fgColor-hover: var(--base-display-color-pine-7);
+  --label-pine-fgColor-rest: var(--base-display-color-pine-6);
+  --label-pink-bgColor-active: var(--base-display-color-pink-2);
+  --label-pink-bgColor-hover: var(--base-display-color-pink-1);
+  --label-pink-bgColor-rest: var(--base-display-color-pink-0);
+  --label-pink-borderColor: var(--base-color-transparent);
+  --label-pink-fgColor-active: var(--base-display-color-pink-8);
+  --label-pink-fgColor-hover: var(--base-display-color-pink-7);
+  --label-pink-fgColor-rest: var(--base-display-color-pink-6);
+  --label-plum-bgColor-active: var(--base-display-color-plum-2);
+  --label-plum-bgColor-hover: var(--base-display-color-plum-1);
+  --label-plum-bgColor-rest: var(--base-display-color-plum-0);
+  --label-plum-borderColor: var(--base-color-transparent);
+  --label-plum-fgColor-active: var(--base-display-color-plum-8);
+  --label-plum-fgColor-hover: var(--base-display-color-plum-7);
+  --label-plum-fgColor-rest: var(--base-display-color-plum-6);
+  --label-purple-bgColor-active: var(--base-display-color-purple-2);
+  --label-purple-bgColor-hover: var(--base-display-color-purple-1);
+  --label-purple-bgColor-rest: var(--base-display-color-purple-0);
+  --label-purple-borderColor: var(--base-color-transparent);
+  --label-purple-fgColor-active: var(--base-display-color-purple-8);
+  --label-purple-fgColor-hover: var(--base-display-color-purple-7);
+  --label-purple-fgColor-rest: var(--base-display-color-purple-6);
+  --label-red-bgColor-active: var(--base-display-color-red-2);
+  --label-red-bgColor-hover: var(--base-display-color-red-1);
+  --label-red-bgColor-rest: var(--base-display-color-red-0);
+  --label-red-borderColor: var(--base-color-transparent);
+  --label-red-fgColor-active: var(--base-display-color-red-8);
+  --label-red-fgColor-hover: var(--base-display-color-red-7);
+  --label-red-fgColor-rest: var(--base-display-color-red-6);
+  --label-teal-bgColor-active: var(--base-display-color-teal-2);
+  --label-teal-bgColor-hover: var(--base-display-color-teal-1);
+  --label-teal-bgColor-rest: var(--base-display-color-teal-0);
+  --label-teal-borderColor: var(--base-color-transparent);
+  --label-teal-fgColor-active: var(--base-display-color-teal-8);
+  --label-teal-fgColor-hover: var(--base-display-color-teal-7);
+  --label-teal-fgColor-rest: var(--base-display-color-teal-6);
+  --label-yellow-bgColor-active: var(--base-display-color-yellow-2);
+  --label-yellow-bgColor-hover: var(--base-display-color-yellow-1);
+  --label-yellow-bgColor-rest: var(--base-display-color-yellow-0);
+  --label-yellow-borderColor: var(--base-color-transparent);
+  --label-yellow-fgColor-active: var(--base-display-color-yellow-8);
+  --label-yellow-fgColor-hover: var(--base-display-color-yellow-7);
+  --label-yellow-fgColor-rest: var(--base-display-color-yellow-6);
+
+  /* menu */
+  --menu-bgColor-active: var(--base-color-transparent);
+
+  /* overlay */
+  --overlay-backdrop-bgColor: var(--base-color-alpha-neutral-7-40);
+  --overlay-bgColor: var(--base-color-neutral-0);
+  --overlay-borderColor: var(--base-color-alpha-neutral-6-50);
+
+  /* page */
+  --page-header-bgColor: var(--bgColor-muted);
+
+  /* progressBar */
+  --progressBar-bgColor-accent: var(--bgColor-accent-emphasis);
+  --progressBar-bgColor-attention: var(--bgColor-attention-emphasis);
+  --progressBar-bgColor-danger: var(--bgColor-danger-emphasis);
+  --progressBar-bgColor-done: var(--bgColor-done-emphasis);
+  --progressBar-bgColor-neutral: var(--bgColor-neutral-emphasis);
+  --progressBar-bgColor-severe: var(--bgColor-severe-emphasis);
+  --progressBar-bgColor-sponsors: var(--bgColor-sponsors-emphasis);
+  --progressBar-bgColor-success: var(--bgColor-success-emphasis);
+  --progressBar-track-bgColor: var(--borderColor-default);
+  --progressBar-track-borderColor: var(--base-color-transparent);
+
+  /* reactionButton */
+  --reactionButton-selected-bgColor-hover: var(--base-color-state-blue-muted-hover);
+  --reactionButton-selected-bgColor-rest: var(--base-color-blue-0);
+  --reactionButton-selected-fgColor-hover: var(--base-color-blue-6);
+  --reactionButton-selected-fgColor-rest: var(--fgColor-link);
+
+  /* selectMenu */
+  --selectMenu-bgColor-active: var(--base-color-blue-1);
+  --selectMenu-borderColor: var(--base-color-transparent);
+
+  /* selection */
+  --selection-bgColor: var(--base-color-alpha-blue-5-20);
+
+  /* sideNav */
+  --sideNav-bgColor-selected: var(--base-color-neutral-0);
+
+  /* skeletonLoader */
+  --skeletonLoader-bgColor: var(--base-color-alpha-neutral-8-10);
+
+  /* timelineBadge */
+  --timelineBadge-bgColor: var(--bgColor-muted);
+
+  /* tooltip */
+  --tooltip-bgColor: var(--bgColor-emphasis);
+  --tooltip-fgColor: var(--fgColor-onEmphasis);
+
+  /* topicTag */
+  --topicTag-borderColor: var(--base-color-transparent);
+
+  /* treeViewItem */
+  --treeViewItem-leadingVisual-iconColor-rest: var(--base-color-blue-3);
+
+  /* underlineNav */
+  --underlineNav-borderColor-active: var(--base-color-coral-3);
+  --underlineNav-borderColor-hover: var(--borderColor-muted);
+  --underlineNav-iconColor-rest: var(--fgColor-muted);
+  --underlineNav-iconColor-timelineBadge-bgColor: var(--base-color-neutral-1);
+
+  /* Borders */
+  --border-accent-emphasis: var(--borderWidth-thin) solid var(--borderColor-accent-emphasis);
+  --border-accent-muted: var(--borderWidth-thin) solid var(--borderColor-accent-muted);
+  --border-attention-emphasis: var(--borderWidth-thin) solid var(--borderColor-attention-emphasis);
+  --border-attention-muted: var(--borderWidth-thin) solid var(--borderColor-attention-muted);
+  --border-danger-emphasis: var(--borderWidth-thin) solid var(--borderColor-danger-emphasis);
+  --border-danger-muted: var(--borderWidth-thin) solid var(--borderColor-danger-muted);
+  --border-default: var(--borderWidth-thin) solid var(--borderColor-default);
+  --border-disabled: var(--borderWidth-thin) solid var(--borderColor-disabled);
+  --border-done-emphasis: var(--borderWidth-thin) solid var(--borderColor-done-emphasis);
+  --border-done-muted: var(--borderWidth-thin) solid var(--borderColor-done-muted);
+  --border-emphasis: var(--borderWidth-thin) solid var(--borderColor-emphasis);
+  --border-neutral-emphasis: var(--borderWidth-thin) solid var(--borderColor-neutral-emphasis);
+  --border-severe-emphasis: var(--borderWidth-thin) solid var(--borderColor-severe-emphasis);
+  --border-severe-muted: var(--borderWidth-thin) solid var(--borderColor-severe-muted);
+  --border-sponsors-emphasis: var(--borderWidth-thin) solid var(--borderColor-sponsors-emphasis);
+  --border-sponsors-muted: var(--borderWidth-thin) solid var(--borderColor-sponsors-muted);
+  --border-success-emphasis: var(--borderWidth-thin) solid var(--borderColor-success-emphasis);
+  --border-success-muted: var(--borderWidth-thin) solid var(--borderColor-success-muted);
+  --border-transparent: var(--borderWidth-thin) solid var(--borderColor-transparent);
+  --border-closed-emphasis: var(--borderWidth-thin) solid var(--borderColor-closed-emphasis);
+  --border-closed-muted: var(--borderWidth-thin) solid var(--borderColor-closed-muted);
+  --border-draft-emphasis: var(--borderWidth-thin) solid var(--borderColor-draft-emphasis);
+  --border-muted: var(--borderWidth-thin) solid var(--borderColor-muted);
+  --border-open-emphasis: var(--borderWidth-thin) solid var(--borderColor-open-emphasis);
+  --border-open-muted: var(--borderWidth-thin) solid var(--borderColor-open-muted);
+  --border-translucent: var(--borderWidth-thin) solid var(--borderColor-translucent);
+  --border-upsell-emphasis: var(--borderWidth-thin) solid var(--borderColor-upsell-emphasis);
+  --border-upsell-muted: var(--borderWidth-thin) solid var(--borderColor-upsell-muted);
+  --border-neutral-muted: var(--borderWidth-thin) solid var(--borderColor-neutral-muted);
+  --border-draft-muted: var(--borderWidth-thin) solid var(--borderColor-draft-muted);
+  --focus-outline: var(--outline-focus-width) solid var(--focus-outlineColor);
+
+  /* Shadows */
+  --shadow-inset: inset 0 1px 2px 0 var(--base-color-alpha-shadow-2);
+  --shadow-resting-xsmall: 0 1px 2px 0 var(--base-color-alpha-shadow-2);
+  --shadow-resting-small: 0 1px 2px 0 var(--base-color-alpha-shadow-2), 0 2px 4px 0 var(--base-color-alpha-shadow-1);
+  --shadow-resting-medium: 0 1px 2px 0 var(--base-color-alpha-shadow-4), 0 4px 12px 0 var(--base-color-alpha-shadow-5);
+  --shadow-floating-small: 0 0 0 1px var(--base-color-alpha-shadow-22),
+    0 4px 10px -2px var(--base-color-alpha-shadow-2), 0 6px 20px -2px var(--base-color-alpha-shadow-5);
+  --shadow-floating-medium: 0 0 0 1px var(--base-color-alpha-shadow-22),
+    0 4px 12px -2px var(--base-color-alpha-shadow-4), 0 8px 24px -4px var(--base-color-alpha-shadow-4),
+    0 14px 36px -8px var(--base-color-alpha-shadow-4), 0 24px 56px -12px var(--base-color-alpha-shadow-4);
+  --shadow-floating-large: 0 0 0 1px var(--base-color-alpha-shadow-22),
+    0 20px 48px -6px var(--base-color-alpha-shadow-11);
+  --shadow-floating-xlarge: 0 0 0 1px var(--base-color-alpha-shadow-22),
+    0 28px 64px -8px var(--base-color-alpha-shadow-14);
+  --button-default-shadow-resting: 0 1px 2px 0 var(--base-color-alpha-neutral-13-4);
+  --button-danger-shadow-selected: inset 0 1px 0 0 var(--base-color-alpha-red-9-20);
+  --button-outline-shadow-selected: inset 0 1px 0 0 var(--base-color-alpha-blue-9-20);
+  --button-primary-shadow-selected: inset 0 1px 0 0 var(--base-color-alpha-blue-9-30);
+  --avatar-shadow: 0 0 0 2px var(--base-color-alpha-neutral-0-80);
+  --shadow-floating-legacy: 0 4px 10px -2px var(--base-color-alpha-shadow-2),
+    0 6px 20px -2px var(--base-color-alpha-shadow-5);
+
+  /* Corners */
+  --borderRadius-small: var(--base-borderRadius-small);
+  --borderRadius-medium: var(--base-borderRadius-medium);
+  --borderRadius-large: var(--base-borderRadius-large);
+  --borderRadius-default: var(--borderRadius-medium);
+  --overlay-borderRadius: var(--borderRadius-medium);
+
+  /* Fonts */
+  --fontStack-sansSerif: var(--base-fontStack-text);
+  --fontStack-sansSerifDisplay: var(--base-fontStack-display);
+  --fontStack-system: var(--base-fontStack-text);
+  --text-subtitle-fontFamily: var(--fontStack-sansSerif);
+
+  /* Text sizes */
+  --text-display-size: var(--base-text-size-2xl);
+  --text-title-size-large: var(--base-text-size-xl);
+  --text-title-size-medium: var(--base-text-size-lg-xl);
+  --text-title-size-small: var(--base-text-size-md);
+  --text-subtitle-size: var(--base-text-size-lg);
+  --text-body-size-large: var(--base-text-size-md);
+  --text-body-size-medium: var(--base-text-size-sm);
+  --text-body-size-small: var(--base-text-size-xs);
+  --text-caption-size: var(--base-text-size-xs);
+
+  /* Line heights. Components multiply these, so they have no unit. */
+  --text-display-lineHeight: calc(var(--base-text-lineHeight-64) / var(--base-text-size-2xl-px));
+  --text-title-lineHeight-large: calc(var(--base-text-lineHeight-48) / var(--base-text-size-xl-px));
+  --text-title-lineHeight-medium: calc(var(--base-text-lineHeight-32) / var(--base-text-size-lg-xl-px));
+  --text-title-lineHeight-small: calc(var(--base-text-lineHeight-24) / var(--base-text-size-md-px));
+  --text-subtitle-lineHeight: calc(var(--base-text-lineHeight-32) / var(--base-text-size-lg-px));
+  --text-body-lineHeight-large: calc(var(--base-text-lineHeight-28) / var(--base-text-size-md-px));
+  --text-body-lineHeight-medium: calc(var(--base-text-lineHeight-24) / var(--base-text-size-sm-px));
+  --text-body-lineHeight-small: calc(var(--base-text-lineHeight-20) / var(--base-text-size-xs-px));
+  --text-caption-lineHeight: calc(var(--base-text-lineHeight-20) / var(--base-text-size-xs-px));
+  --text-display-lineBoxHeight: var(--text-display-lineHeight);
+
+  /* Text weights */
+  --text-display-weight: var(--base-text-weight-normal);
+  --text-title-weight-large: var(--base-text-weight-normal);
+  --text-title-weight-medium: var(--base-text-weight-normal);
+  --text-title-weight-small: var(--base-text-weight-semibold);
+  --text-subtitle-weight: var(--base-text-weight-normal);
+  --text-caption-weight: var(--base-text-weight-normal);
+  --text-body-weight: var(--base-text-weight-normal);
+  --text-codeBlock-weight: var(--base-text-weight-normal);
+  --text-codeInline-weight: var(--base-text-weight-normal);
+
+  /* Text shorthands */
+  --text-display-shorthand: var(--text-display-weight) var(--text-display-size) / var(--text-display-lineHeight)
+    var(--fontStack-sansSerifDisplay);
+  --text-title-shorthand-large: var(--text-title-weight-large) var(--text-title-size-large) /
+    var(--text-title-lineHeight-large) var(--fontStack-sansSerifDisplay);
+  --text-title-shorthand-medium: var(--text-title-weight-medium) var(--text-title-size-medium) /
+    var(--text-title-lineHeight-medium) var(--fontStack-sansSerifDisplay);
+  --text-title-shorthand-small: var(--text-title-weight-small) var(--text-title-size-small) /
+    var(--text-title-lineHeight-small) var(--fontStack-sansSerif);
+  --text-subtitle-shorthand: var(--text-subtitle-weight) var(--text-subtitle-size) / var(--text-subtitle-lineHeight)
+    var(--text-subtitle-fontFamily);
+  --text-body-shorthand-large: var(--text-body-weight) var(--text-body-size-large) / var(--text-body-lineHeight-large)
+    var(--fontStack-sansSerif);
+  --text-body-shorthand-medium: var(--text-body-weight) var(--text-body-size-medium) /
+    var(--text-body-lineHeight-medium) var(--fontStack-sansSerif);
+  --text-body-shorthand-small: var(--text-body-weight) var(--text-body-size-small) / var(--text-body-lineHeight-small)
+    var(--fontStack-sansSerif);
+  --text-caption-shorthand: var(--text-caption-weight) var(--text-caption-size) / var(--text-caption-lineHeight)
+    var(--fontStack-sansSerif);
+}
+
+/*
+ * Primer sets a font family only through the text shorthands. These two titles set just a size, so
+ * they would miss the heading font. A Heading with a class or size of its own is left alone, because
+ * Primer and apps use that for small titles, which stay in the text font.
+ */
+:where([data-light-theme='earthy_light']:not([data-color-mode='dark'])) {
+  & [data-component='Heading']:where(:not([data-variant], [class*=' '], [style*='font-size'])) {
+    font: var(--text-title-shorthand-large);
+  }
+
+  /* Browsers give form controls their own font, which some components leave in place */
+  /* stylelint-disable-next-line selector-max-type */
+  & :where(button, input, select, textarea) {
+    font-family: inherit;
+  }
+
+  /* The second attribute makes this stronger than PageHeader's own style, whichever loads last */
+  & [data-component='PH_Title'][data-hidden] {
+    font-family: var(--fontStack-sansSerifDisplay);
+    font-weight: var(--custom-font-weight, var(--text-title-weight-medium));
+  }
+}

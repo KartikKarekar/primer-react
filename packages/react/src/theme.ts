@@ -69,7 +69,12 @@ const theme = {
   radii,
   sizes,
   space,
-  colorSchemes,
+  colorSchemes: {
+    ...colorSchemes,
+    // These values are CSS variables, so Earthy Light takes its colors from themes/earthy-light
+    // eslint-disable-next-line camelcase
+    earthy_light: colorSchemes.light,
+  },
 }
 
 /** @deprecated Use `ThemeProvider` from `@primer/react/next` to migrate away from JavaScript theme values. */
