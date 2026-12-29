@@ -1101,4 +1101,17 @@
     font-family: var(--fontStack-sansSerifDisplay);
     font-weight: var(--custom-font-weight, var(--text-title-weight-medium));
   }
+
+  /* These two are bold through the large title's weight, which is regular in this theme */
+  & :is([data-component='Dialog.Title'], [data-component='Header.Link'])[data-component] {
+    font-weight: var(--base-text-weight-semibold);
+  }
+
+  /* Tables set their own corner and text size instead of using the shared ones */
+  & [data-component='Table'][data-component] {
+    --table-border-radius: var(--borderRadius-medium);
+    --table-font-size: var(--text-body-size-small);
+
+    line-height: var(--text-body-lineHeight-small);
+  }
 }

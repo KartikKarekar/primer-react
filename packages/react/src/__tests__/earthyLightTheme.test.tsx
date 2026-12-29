@@ -2,16 +2,20 @@
 import '../themes/earthy-light/index.css'
 import {render, screen} from '@testing-library/react'
 import {describe, expect, it} from 'vitest'
+import {Table} from '../DataTable'
+import {Dialog} from '../Dialog'
+import Header from '../Header'
 import Heading from '../Heading'
 import {PageHeader} from '../PageHeader'
 import {ThemeProvider} from '../ThemeProvider'
 
-/** Collects the custom properties set by every top-level rule for a light theme. */
+/** Collects the custom properties that a light theme sets on its root, leaving out rules for one component. */
 function getThemeVariables(name: string) {
   const variables = new Map<string, string>()
   for (const sheet of Array.from(document.styleSheets)) {
     for (const rule of Array.from(sheet.cssRules)) {
       if (!(rule instanceof CSSStyleRule) || !rule.selectorText.includes(`[data-light-theme="${name}"]`)) continue
+      if (rule.selectorText.includes('data-component')) continue
       for (const property of Array.from(rule.style)) {
         if (property.startsWith('--')) variables.set(property, rule.style.getPropertyValue(property).trim())
       }
@@ -93,6 +97,38 @@ describe('Earthy Light theme', () => {
       expect(styleOf(name).fontFamily).not.toMatch(/Tiro/)
       expect(styleOf(name).fontWeight).toBe('600')
     }
+  })
+
+  it('keeps dialog titles and header links bold', () => {
+    render(
+      <ThemeProvider dayScheme="earthy_light">
+        <Header>
+          <Header.Link href="#">Home</Header.Link>
+        </Header>
+        <Dialog title="Dialog title" onClose={() => {}} />
+      </ThemeProvider>,
+    )
+
+    expect(getComputedStyle(screen.getByText('Home')).fontWeight).toBe('600')
+    expect(getComputedStyle(screen.getByText('Dialog title')).fontWeight).toBe('600')
+  })
+
+  it('applies its corners and text size to tables', () => {
+    render(
+      <ThemeProvider dayScheme="earthy_light">
+        <Table aria-label="Projects">
+          <Table.Head>
+            <Table.Row>
+              <Table.Header>Name</Table.Header>
+            </Table.Row>
+          </Table.Head>
+        </Table>
+      </ThemeProvider>,
+    )
+
+    expect(getComputedStyle(screen.getByText('Name')).borderTopLeftRadius).toBe('8px')
+    expect(getComputedStyle(screen.getByText('Name')).fontSize).toBe('13px')
+    expect(getComputedStyle(screen.getByText('Name')).lineHeight).toBe('20px')
   })
 
   it('leaves the Primer light theme unchanged', () => {
